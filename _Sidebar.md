@@ -1,6 +1,6 @@
-**Intro**
+**Introduction**
 * [[What is Aerostack?]]
 
 
-**Installation**
+
 
