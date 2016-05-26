@@ -10,7 +10,7 @@ The advantages of using Aerostack are threefold [Sanchez-Lopez et al., 2015; San
 
 - Third, Aerostack allows the developers to easily focus on the working of one or several modules without ambiguity because the modules' utility is clear enough.
 
-##1. Features
+###1. Features
 
 The main features of Aerostack are the following:
 
@@ -34,7 +34,7 @@ The framework uses the Robot Operating System (ROS), a worldwide used API that e
 
 In general, the ROS communication interface has been separated from the main functionality of the modules by means of wrappers. The compatibility with various quadrotor platforms is achieved thanks to the modularity requirement. Since each module is defined by its interface, different platforms can be used with the only requirement of respecting the specified interface. However, if a platform is heterogeneous with respect to every supported platform (i.e. it uses different sensors), the developer can leverage from the modularity requirement to minimize the required work of interfacing it with the rest of the architecture. To achieve this goal, the interface between modules has been specified and each robot agent uses its own configuration files. Each module can be executed in an on-board computer or in ground computers. However, all the computers have to be connected in a local area network (LAN) or in a wireless local area network (WLAN). 
 
-##2. Experience of Use
+###2. Experience of Use
 
 Aerostack is fully operative, validated by simulations and real flight tests for four different types of hardware platforms. Aerostack has been validated to operate with a single drone or with swarms (up to five drones).
 
@@ -50,7 +50,7 @@ Aerostack has been also used as the main framework for other research works such
 
 - Experimenting with Natural User Interfaces for Human-Drone Interaction using hand gestures, speech, body movements and visual cues.
 
-##3. Examples of Applications
+###3. Examples of Applications
 
 Developers can use Aerostack to fly UAV platforms in the following way:
 
@@ -74,7 +74,7 @@ Developers who are familiar with software programming (e.g., C++ language) can u
 
 - Developers can also reuse specific algorithms (e.g., perception algorithms or certain controllers) that are encapsulated in their corresponding C++ classes in Aerostack. Developers can reuse these C++ classes with their algorithms to be part of their own development.
 
-##4. Contributors and Support
+###4. Contributors and Support
 
 The main kernel of Aerostack was initially created and pre-released in 2013 by Vision4UAV (Technical University of Madrid - Spain) based on the experience of this group in aerial robotics and computer vision during more than 20 years. In 2015, with the contribution of other members of the Technical University of Madrid from the Department of Artificial Intelligence, the software was redesigned and extended to create the present version with the name of Aerostack. The first release of Aerostack was in June 2016.
 
