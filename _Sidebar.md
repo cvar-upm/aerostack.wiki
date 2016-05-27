@@ -3,6 +3,6 @@
 * [[Getting Started]]
 
 **Tutorials**
-* [[How to Use the Human Machine Interface]
+* [[How to Use the Human Machine Interface]]
 
 
