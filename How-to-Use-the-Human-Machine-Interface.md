@@ -34,7 +34,7 @@ The figure below shows a sample screen of the user interface with the windows la
 
 [[images/HMIGeneral.png]]
 
-#2. The Control Panel
+##2. The Control Panel
 
 The control panel shows the general state of the UAV and the main control commands. This panel provides a summary of information considered critical that needs to be permanently present on the screen to be easily available to the operator.
  
