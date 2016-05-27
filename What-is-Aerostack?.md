@@ -26,7 +26,7 @@ The main features of Aerostack are the following:
 
 - *Reusable libraries*. The stack uses ROS as the middleware, but we divided all the functionalities into non-ROS libraries and ROS-nodes. That means, all the functionalities and algorithm cores are coded without ROS, in a pure C++ or Python style.
 
-![blocksdiagram](https://cloud.githubusercontent.com/assets/19587149/15575731/a5f9a57e-2354-11e6-8073-141d28442971.png)
+[[images/BlocksDiagram.png]]
 
 The key characteristic of Aerostack is modularity. This allows to create independent modules with specific functionalities which can be exploited once connected to the rest of the architecture. This modularity allows the individual testing of modules, easing the project progress. Also, understanding the modules as input-output systems permits to test in simulation the compatibility of their interfaces with the full system instance at hand.
 
