@@ -2,7 +2,7 @@
 * [[What is Aerostack?]]
 * [[Getting Started]]
 
-**Tutorials**
+**Tutorials (Beginners)**
 * [[How to Use the Human Machine Interface]]
 
 
