@@ -23,7 +23,7 @@ The first and the most important part in choosing a GPS is that it should publis
 
 One can also use the GPS data given by a GPS which is attached to the autopilot of UAV. In this case, the user has to hack the autopilot to publish the appropriate GPS data for the following package which will be subscribing to this data. The figure below shows the USB GPS being used in this example which can be bought from a local electronics store at a low cost.
 
-![SensorGPS.png](https://bitbucket.org/repo/rokr9B/images/1651317976-SensorGPS.png)
+[[images/SensorGPS.png]]
 
 ##2. ROS Module to Get the Data from the GPS Sensor   
 
