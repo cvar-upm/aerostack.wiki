@@ -1,12 +1,12 @@
-To configure a specific Aerostack architecture with a particular set of processes, perform the following steps.
+To configure a launcher of a mission, it is necessary to configure a specific Aerostack architecture with a particular set of processes, doing the following steps.
 
-Go to the folder that contains the launchers. This folder includes examples of .sh files that launch sets of processes for different architecture configurations:
+Go to the folder that contains examples of launchers. This folder includes .sh files that launch sets of processes for different architecture configurations:
 
 ```
-$ cd ${AEROSTACK_STACK}/launchers
+$ cd ${AEROSTACK_STACK}/launchers/examples
 ```
 
-Copy one of these .sh files to create a new .sh file. Edit the content of the new .sh file to add or remove processes. For example, to add the process task_based_mission_planner, add a new call to roslaunch such as the following:
+Select the .sh file that corresponds to an architecture similar to the architecture that you want to to create. Copy the selected file into a new .sh file. Edit the content of the new .sh file to add or remove processes. For example, to add the process task_based_mission_planner, add a new call to roslaunch such as the following:
 
 ```
 gnome-terminal  \
