@@ -13,3 +13,4 @@
 * [[How to Calibrate Controllers]]
 * [[How to Add a New Camera]]
 * [[How to Add a GPS Sensor]]
+* [[How to Use Aerostack for a New Physical Platform]]
