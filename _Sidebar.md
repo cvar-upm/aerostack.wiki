@@ -1,7 +1,8 @@
 **Introduction**
 * [[What is Aerostack?]]
 * [[Getting Started]]
-* [License GLP: Free Software](http://www.gnu.org/licenses/gpl-3.0-standalone.html)
+* [[Aerostack Architecture]]
+* [License](http://www.gnu.org/licenses/gpl-3.0-standalone.html)
 
 **Tutorials (Beginners)**
 * [[How to Use the Human Machine Interface]]
@@ -17,5 +18,4 @@
 * [[How to Use Aerostack for a New Physical Platform]]
 
 **More information**
-* [[Aerostack Architecture]]
 * [[Publications]]
