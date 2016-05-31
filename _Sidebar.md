@@ -6,7 +6,8 @@
 * [[How to Use the Human Machine Interface]]
 * [[How to Configure the Environment of the Robot]]
 * [[How to Write a Mission Specification]]
-* [[How to Configure the Structure of Processes]]
+* [[How to Launch a Mission]]
 
 **Tutorials (Advanced)**
+* [[How to Configure the Structure of Processes]]
 * [[How to Calibrate Controllers?]]
