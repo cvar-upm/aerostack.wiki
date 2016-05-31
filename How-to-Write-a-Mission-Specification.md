@@ -1,22 +1,42 @@
-The operator can write a mission specification using the TML language (task-based mission specification language) specifically designed for Aerostack. TML uses XML syntax.
+The operator can specify the tasks of a mission using the TML language (task-based mission specification language) specifically designed for Aerostack. TML uses XML syntax.
 
-##Specify the Mission
+##Specify the Tasks of the Mission
 
-Follow these steps to specify a new mission for Aerostack:
+Follow these steps to specify the tasks of a mission:
 
-- Write your own mission specification file according to TML syntax (see details below). Save your file with the name *mission_specification_file.xml* (this is the default name, as it is established in the .launch file located within the *launch* directory in the repository *task_based_mission_planner_process*).
+### 1. Copy Configuration Files
 
-- Copy your mission specification file in the directory for configuration files:
+Create a new directory for your configs in *$AEROSTACK_STACK/configs/*:
 
-        $ cp mission_specification_file.xml $AEROSTACK_STACK/configs/drone1/
+	$ mkdir $AEROSTACK_STACK/configs/drone1
+	
+Copy all mission files from one of the example missions (for example *search_in_a_square*):
+
+	$ cp $AEROSTACK_STACK/configs/examples/missions/search_in_a_square/* $AEROSTACK_STACK/configs/drone1/
+		
+Copy all vehicle files according to the vehicle you want to use (for example *ardrone*):
+
+	$ cp $AEROSTACK_STACK/configs/examples/vehicles/ardrone/* $AEROSTACK_STACK/configs/drone1/
+
+### 2. Write your Mission Specification File
+
+Write your own mission specification file according to TML syntax (see details below). Save your file with the name *mission_specification_file.xml* (this is the default name, as it is established in the .launch file located within the *launch* directory in the repository *task_based_mission_planner_process*).
+ 
+Copy your mission specification file in the directory for configuration files:
+
+    $ cp mission_specification_file.xml $AEROSTACK_STACK/configs/drone1/
+
+### 3. Check Syntax Errors
+
+To check if the file has syntax errors, launch the mission planner executing the following command:
         
-- To check if the file has syntax errors, launch the mission planner executing the following command:
-        
-        $ roslaunch task_based_mission_planner_process task_based_mission_planner_process.launch
+    $ roslaunch task_based_mission_planner_process task_based_mission_planner_process.launch
 
 If the xml file does not have any errors, the following message is presented:
 
-        File loaded without errors! Waiting to start ...
+    File loaded without errors! Waiting to start ...
+
+
 
 ##The TML Language
 
