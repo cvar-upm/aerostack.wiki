@@ -19,3 +19,4 @@
 
 **More information**
 * [[Publications]]
+* [Vision4UAV](http://vision4uav.com)
