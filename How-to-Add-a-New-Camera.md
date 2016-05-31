@@ -69,7 +69,7 @@ Note that the format of the calibration file should be same as the above file or
 
 The user has to make a suitable launch file in order to launch the ueyecamera with the proper config file and the calibration file as well as with the proper camera name and camera_id. An example of such a launch file can be found below. 
 
-```
+```xml
 <!-- launches: ueye_cvg node -->
 <launch>
     <arg name="camera_id_num" default="1"/>
