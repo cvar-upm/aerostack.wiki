@@ -10,4 +10,5 @@
 
 **Tutorials (Advanced)**
 * [[How to Configure the Structure of Processes]]
-* [[How to Calibrate Controllers?]]
+* [[How to Calibrate Controllers]]
+* [[How to Add a New Camera]]
