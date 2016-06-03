@@ -20,3 +20,6 @@
 **More information**
 * [[Publications]]
 * [Vision4UAV](http://vision4uav.com)
+    - [Quadrotor stack](http://www.vision4uav.eu/?q=quadrotor_stack "http://www.vision4uav.eu")
+    - [Swarm](http://www.vision4uav.eu/?q=swarm "http://www.vision4uav.eu")
+    - [Imav 2013](http://www.vision4uav.eu/?q=imav13 "http://www.vision4uav.eu")
