@@ -12,6 +12,7 @@
 
 **Tutorials (Advanced)**
 * [[How to Configure the Structure of Processes]]
+* [[How to Setup the Communication Network]]
 * [[How to Calibrate Controllers]]
 * [[How to Add a New Camera]]
 * [[How to Add a GPS Sensor]]
