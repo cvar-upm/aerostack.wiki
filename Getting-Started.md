@@ -67,19 +67,17 @@ To launch and start running the system, the user has to open a new terminal and,
 
         $ roscore
 
-1. Go to the directory which contains the launchers:
+1. In a new terminal window, go to the directory which contains the launchers:
 
         $ cd ${AEROSTACK_STACK}/launchers 
 
-1. Execute the script to open the Aerostack HMI (Human Machine Interface):
+1. Execute the script to launch all processes and the Human Machine Interface:
 
         $ ./ardrone_basic.sh
 
-1. Once the user interface is open, go to Settings -> New Connection (a new window will open) and just select Connect.
+Now, the installation is complete and it is possible to operate with the drone through the user interface controls (see details about the operation control in the chapter about the human machine interface).
 
 [[images/HMIGeneral.png]]
-
-Now, the installation is complete and it is possible to operate with the drone through the user interface controls (see details about the operation control in the chapter about the human machine interface).
 
 To stop and terminate all program executions, it is necessary to perform the following steps in the terminal console:
 
