@@ -1,20 +1,6 @@
-The environment of the robot is specified in a series of configuration files which follow XML syntax. To change the configuration follow these steps.
+The environment of the robot is specified in a series of configuration files which follow XML syntax. These files are located at '$AEROSTACK_STACK/configs/' within a folder selected by the operator called *droneXX* (*XX* = 00, 01, 02, ..). To change the configuration of the environment follow these steps.
 
-## 1. Copy Example Configuration Files
-
-- Create a new directory for your configs in *$AEROSTACK_STACK/configs/*:
-
-		$ mkdir $AEROSTACK_STACK/configs/drone1
-	
-- Copy all mission files from one of the example missions (for example *search_in_a_square*):
-
-		$ cp $AEROSTACK_STACK/configs/examples/missions/search_in_a_square/* $AEROSTACK_STACK/configs/drone1/
-		
-- Copy all vehicle files according to the vehicle you want to use (for example *ardrone*):
-
-		$ cp $AEROSTACK_STACK/configs/examples/vehicles/ardrone/* $AEROSTACK_STACK/configs/drone1/
-
-## 2. Modify the Drone Position and Orientation
+## 1. Modify the Drone Position and Orientation
 
 You have to modify 2 files, making sure the values are consistent:
 
@@ -48,7 +34,7 @@ You have to modify 2 files, making sure the values are consistent:
 The tags x, y and z reflect the position (in meters) relative to the map's origin.
 The yaw, pitch and roll tags reflect the drone's orientation (in degrees). The value yaw = 0.00 places the drone on the Y axis facing the positive direction and incrementing this value means rotating clockwise.
 
-## 3. Obstacle Positioning
+## 2. Obstacle Positioning
 
 Set obstacles by modifying the following two files:
 
@@ -81,7 +67,7 @@ Set obstacles by modifying the following two files:
 </obstaclesInMap>
 ```
 
-## 4. Changing Map Dimensions
+## 3. Changing Map Dimensions
 
 In order to modify the map's dimensions, you need to change 2 files:
 
@@ -134,7 +120,7 @@ In order to modify the map's dimensions, you need to change 2 files:
 </obstaclesInMap>
 ```
 
-## 5. Verify the Changes
+## 4. Verify the Changes
 
 After the environment is configured correctly, you can verify the changes using the RViz interface that presents a 3D image similar to this:
 
