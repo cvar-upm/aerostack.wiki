@@ -73,7 +73,7 @@ To launch and start running the system, the user has to open a new terminal and,
 
 1. Execute the script to open the Aerostack HMI (Human Machine Interface):
 
-        $ ./quadrotor_human_machine_interface.sh
+        $ ./ardrone_basic.sh
 
 1. Once the user interface is open, go to Settings -> New Connection (a new window will open) and just select Connect.
 
