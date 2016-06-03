@@ -79,7 +79,7 @@ Tasks can be organized in a hierarchy. The body of a complex task (i.e., a task 
   </task>
   <task name="wait 20 seconds">
     <action name="WAIT">
-        <argument name=”coordinates” value="20"/>
+        <argument name="duration" value="20"/>
     </action>
   </task>
 </task>
@@ -96,7 +96,7 @@ The linear sequence of task execution can be modified with repetitions and condi
   <task name="move to the first point">
     <condition parameter="OBSERVED_COLOR" comparison="equal" value="green"/>
     <action name="GO_TO_POINT">
-        <argument name="destination" value="(3.0, 4.2, 1.5)"/>
+        <argument name="coordinates" value="(3.0, 4.2, 1.5)"/>
     </action>
   </task>
 </task>
