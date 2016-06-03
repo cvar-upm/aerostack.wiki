@@ -80,7 +80,7 @@ Developers who are familiar with software programming (e.g., C++ language) can u
 
 - Developers can also reuse specific algorithms (e.g., perception algorithms or certain controllers) that are encapsulated in their corresponding C++ classes in Aerostack. Developers can reuse these C++ classes with their algorithms to be part of their own development.
 
-###4. Contributors and Support
+###4. Contributors
 
 The main kernel of Aerostack was initially created and pre-released in 2013 by Vision4UAV (Technical University of Madrid - Spain) based on the experience of this group in aerial robotics and computer vision during more than 20 years. It was firstly introduced and demonstrated during the participation of Vision4UAV in the 2013 International Micro Air Vehicle Indoor Flight Competition [IMAV2013](http://www.imav2013.org/ "2013 International Micro Air Vehicle Indoor Flight Competition") (Toulouse, France). In 2015, with the contribution of other members of the Technical University of Madrid from the Department of Artificial Intelligence, the software was redesigned and extended to create the present version with the name of Aerostack. The first release of Aerostack was in June 2016.
 
@@ -117,3 +117,8 @@ The following list includes Aerostack contributors in alphabetical order (author
 - Ramon Suarez 
 
 In addition to that, the software framework was built with the help of more than 10 software developers at Technical University of Madrid.
+
+###5. Funding Support
+
+The development of Aerostack has been partially supported by the Spanish Ministry of Economy and Competitiveness through the
+project VA4UAV (Visual autonomy for UAV in Dynamic Environments) reference DPI2014-60139-R.
