@@ -2,7 +2,7 @@
 * [[What is Aerostack?]]
 * [[Getting Started]]
 * [[Aerostack Architecture]]
-* [License](http://www.gnu.org/licenses/gpl-3.0-standalone.html)
+* [[License]]
 
 **Tutorials (Beginners)**
 * [[How to Use the Human Machine Interface]]
