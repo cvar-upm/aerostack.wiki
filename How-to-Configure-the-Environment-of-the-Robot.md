@@ -1,4 +1,4 @@
-The environment of the robot is specified in a series of configuration files which follow XML syntax. These files are located at '$AEROSTACK_STACK/configs/' within a folder selected by the operator called *droneXX* (*XX* = 00, 01, 02, ..). To change the configuration of the environment follow these steps.
+The environment of the robot is specified in a series of configuration files which follow XML syntax. These files are located at `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `droneXX` (`XX` = 00, 01, 02, ...). To change the configuration of the environment follow these steps.
 
 ## 1. Modify the Drone Position and Orientation
 
