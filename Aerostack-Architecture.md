@@ -1,6 +1,6 @@
 
 
-This chapter summarizes the main components of the Aerostack architecture and its structural organization.
+This section summarizes the main components of the Aerostack architecture and its structural organization.
 
 ### Main Components
 
