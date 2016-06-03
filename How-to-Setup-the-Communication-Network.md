@@ -3,16 +3,17 @@ To setup the communication network, please read before the related [ROS tutorial
 
 > NOTE: There is no need of a network setup when using an ARDrone as it can be connected directly to the groundstation using WIFI.
 
-Then, follow these steps:
+Then, follow these steps.
 
-- Configure a LAN network connection to communicate ground stations with the rest using ROS. The following image shows one of the used configurations: 
+Configure a LAN network connection to communicate ground stations with the rest using ROS. The following image shows one of the used configurations: 
 
 [[images/ROSNetworkConfig.png]]
 
-- Edit the hosts file, all the computers in the network have to be included in it. The IPs have to be the same that is specified in the configuration of each computer's ROS_NETWORK configuration.
+Edit the hosts file, all the computers in the network have to be included in it. The IPs have to be the same that is specified in the configuration of each computer's ROS_NETWORK configuration. To edit the hosts file, run: 
 
-	- to edit the hosts file, run: sudo gedit /etc/hosts
-	- an example of it is the following: 
+    $ sudo gedit /etc/hosts
+
+An example of the content of this file is the following: 
 
 ```
 127.0.0.1	localhost
@@ -46,4 +47,4 @@ ff02::2 ip6-allrouters
 192.168.0.41	ROS_41
 ```
 
-- Restart your network for the configuration changes to take place.
+Finally, restart your network for the configuration changes to take place.
