@@ -10,3 +10,21 @@ under [certain conditions](http://www.gnu.org/licenses/gpl-3.0-standalone.html)
 You are using this software at your own risk. The authors decline any responsibility for personal injuries and/or property damage.
 
 Some drones supported by this framework ARE NOT TOYS. Even operation by expert users might cause SERIOUS INJURIES to people around. So, please consider flying in a properly screened or isolated flight area.
+
+## Third-Party Libraries
+
+Aerostack uses other third-party open-source libraries:
+
+- Robot Operating System ([ROS](http://ros.org/ "Robot Operating System")), license: `BSD` license, not included in the source of the stack.
+
+- ardrone_autonomy ROS package ([ardrone_autonomy](https://github.com/AutonomyLab/ardrone_autonomy "ardrone_autonomy ROS package")), license: `BSD` license, not included in the source of the stack.
+
+- Open Source Computer Vision library ([OpenCV](http://opencv.org/ "OpenCV")), license: `BSD` license, not included in the source of the stack.
+
+- ArUco: a minimal library for Augmented Reality applications based on OpenCv ([ArUco](http://www.uco.es/investiga/grupos/ava/node/26 "ArUco")), original license: `BSD` license, included as source in the stack in the `lib_aruco` package.
+
+- pugixml library ([pugixml](http://pugixml.org/ "pugixml")), original license: `MIT` license, included as source in the stack in the `lib_pugixml` package.
+
+- newmat11 library, a matrix library in C++ ([newmat11](http://www.robertnz.net/nm11.htm "newmat11, a matrix library in C++")), original license: ([newmat11 license](http://www.robertnz.net/nm11.htm#use "newmat11 library license")), included as source in the stack in the `lib_newmat` package.
+
+- other software libraries used by this stack also uses licenses similar to `BSD` and `MIT` licenses: [ncurses](https://www.gnu.org/software/ncurses/ "GNU ncurses") and [boost](http://www.boost.org "boost c++ libraries").
