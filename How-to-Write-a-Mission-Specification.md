@@ -4,27 +4,13 @@ The operator can specify the tasks of a mission using the TML language (task-bas
 
 Follow these steps to specify the tasks of a mission:
 
-### 1. Copy Configuration Files
+### 1. Locate the Configuration File
 
-Create a new directory for your configs in *$AEROSTACK_STACK/configs/*:
+The task-based mission of the robot is specified in a XML file called *mission_specification_file.xml* (this is the default name, as it is established in the .launch file located within the *launch* directory in the repository *task_based_mission_planner_process*). This files must be located in `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `droneXX` (`XX` = 00, 01, 02, ...).
 
-	$ mkdir $AEROSTACK_STACK/configs/drone1
-	
-Copy all mission files from one of the example missions (for example *search_in_a_square*):
+### 2. Edit your Mission Specification File
 
-	$ cp $AEROSTACK_STACK/configs/examples/missions/search_in_a_square/* $AEROSTACK_STACK/configs/drone1/
-		
-Copy all vehicle files according to the vehicle you want to use (for example *ardrone*):
-
-	$ cp $AEROSTACK_STACK/configs/examples/vehicles/ardrone/* $AEROSTACK_STACK/configs/drone1/
-
-### 2. Write your Mission Specification File
-
-Write your own mission specification file according to TML syntax (see details below). Save your file with the name *mission_specification_file.xml* (this is the default name, as it is established in the .launch file located within the *launch* directory in the repository *task_based_mission_planner_process*).
- 
-Copy your mission specification file in the directory for configuration files:
-
-    $ cp mission_specification_file.xml $AEROSTACK_STACK/configs/drone1/
+Write your own mission specification file according to TML syntax (see details below). 
 
 ### 3. Check Syntax Errors
 
@@ -37,8 +23,7 @@ If the xml file does not have any errors, the following message is presented:
     File loaded without errors! Waiting to start ...
 
 
-
-##The TML Language
+## T he TML Language
 
 The following sections describe how to write in TML language a mission specification. As a complete example, a mission specification file is provided at the end of this document. 
 
