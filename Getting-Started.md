@@ -25,6 +25,8 @@ All the dependencies will be automatically installed during the installation.
 
 The installation follows the same steps needed usually to compile a self-contained ROS stack:
 
+1. Before the installation, you must read and accept the conditions defined by the software [[License]].
+
 1. Download the installation script file:
 
         $ git clone https://bitbucket.org/Vision4UAV/aerostack_installer ~/temp
