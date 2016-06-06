@@ -26,42 +26,42 @@ The HMI includes some procedures used in most of the standard user interfaces to
 
 The HMI presents information at the different levels. This requires the corresponding translation procedures and specific data structures. For example, the HMI keeps a relation between each skill (at mission level) and the corresponding set of running processes (at software level). Operators who are not familiar with software architectures can consult information at mission level, which is more abstract, avoiding specific details of software execution. On the other hand, operators who are interested in software debugging and maintenance can use the software level to get more details about the mission execution.
 
-##1. Windows Layout
+## 1. Windows Layout
 
 The figure below shows a sample screen of the user interface with the windows layout with main parts: the control panel on the upper left side of the image, the dynamics viewer on the lower left side, the windows for detailed content on the right hand side of the screen with  different tabs (parameters, the camera viewer or the performance monitor). At the top, there are drop-down menus (file, view, settings, etc.) to perform additional tasks related to standard procedures such as load and save files, help about user commands, etc. For example, in the settings menu the user can establish the connection between the GUI and the vehicle.
 
-[[images/HMIGeneral.png]]
+<p align="center">[[images/HMIGeneral.png]]</p>
 
-##2. The Control Panel
+## 2. The Control Panel
 
 The control panel shows the general state of the UAV and the main control commands. This panel provides a summary of information considered critical that needs to be permanently present on the screen to be easily available to the operator.
  
-The control panel is divided into three main areas: general state of the vehicle, control parameters and operation commands. The general state of the vehicle shows information such as wireless connection (connected, disconnected), battery charge (percentage of remaining battery charge), flight time (total time the vehicle has been flying), current status (landing, taking off, , etc.), action (name of the current action) and detected errors (the number of detected errors detected during the mission).
+The control panel is divided into three main areas: general state of the vehicle, operation mode and operation commands. The general state of the vehicle shows information such as wireless connection (connected, disconnected), battery charge (percentage of remaining battery charge), flight time (total time the vehicle has been flying), current status (landing, taking off, , etc.), action (name of the current action) and detected errors (the number of detected errors detected during the mission).
  
-In the area of the control parameters, the operator can change the selected vehicle. The operator can also change the operation mode: keyboard teleoperation (the user controls the movements using the keyboard) or guided by mission planner (the mission planner takes the control of the movements). 
+In the central area, the operator can change the operation mode: keyboard teleoperation (the user controls the movements using the keyboard) or guided by mission planner (the mission planner takes the control of the movements). 
 
 If the operation mode is keyboard teleoperation, the area for operation commands shows buttons for different actions: take off, land and stabilize (reset the vehicle position with zero values for rotation angles).
 
-[[images/HMIControlPanelKeyboard.png]]
+<p align="center">[[images/HMIControlPanelKeyboard.png]]</p>
 
 Besides these actions, the operator can control the movements using the following keys (this guide can be shown by clicking at the top of the screen, in the help menu):
 
-[[images/HMIKeyboardGuide.png]]
+<p align="center">[[images/HMIKeyboardGuide.png]]</p>
 
 If the operation mode is guided by the mission planner, the area for operation commands shows a button to start the mission and the mission name.
 
-[[images/HMIControlPanelStartMission.png]]
+<p align="center">[[images/HMIControlPanelStartMission.png]]</p>
 
-Once the operator starts the mission, this area of the window changes with a button that helps to abort the mission. This area also shows the current task in the mission.
+Once the operator starts the mission, this area of the window changes with a button that helps to abort the mission (and hover) or land the vehicle. This area also shows the current task in the mission.
 
-[[images/HMIControlPanelAbortMission.png]]
+<p align="center">[[images/HMIControlPanelAbortMission.png]]</p>
 
 
-##3. The Parameter Viewer
+## 3. The Parameter Viewer
 
 In order to monitor the vehicle’s behavior in detail during a mission, the operator can observe the values of numerical parameters. The operator can display multiple plots of the parameters selected in real time to analyze and compare their values.
 
-[[images/HMIParameterView.png]]
+<p align="center">[[images/HMIParameterView.png]]</p>
  
 This type of view is useful to verify the right operation of certain quantitative sensors. The view is also useful during the development of a particular vehicle configuration to select appropriate components and algorithms. For example, this window can be used to analyze the quality of different perception algorithms that estimate the vehicle’s position.
  
@@ -69,34 +69,40 @@ The window displays a plot for each parameter, identified by distinguishable col
  
 As an additional feature, the window gives the possibility of saving the graphic plots for later use in various file formats (e.g., pdf, postscript).
 
-##4. The Camera Viewer
+## 4. The Camera Viewer
 
 The camera viewer shows pictures and/or video images captured by the aerial vehicle during flight. The camera viewer displays a video streaming of the camera images.
  
 Since the vehicle can use several cameras, the operator can select different display options to visualize the images. For example, the operator can select an option that displays only one camera (e.g., the frontal camera), an option that displays all cameras at the same time, or an option that displays a selected group of cameras.
 
-[[images/CameraViewer.png]]
+<p align="center">[[images/HMICameraViewer.png]]</p>
 
-#5. The Process Monitor
+## 5. The Process Monitor
 
 The process monitor helps the user to supervise the current state of the software system (processes and error messages).
 
-[[images/HMIProcessMonitor.png]]
+<p align="center">[[images/HMIProcessMonitor.png]]</p>
 
 The process viewer (in the performance monitor window) helps the operator to monitor details of the internal behavior of the vehicle at software level. For example, the window displays a list of the existing processes and, for each one, the window shows its state (started, not started, etc.). 
 
 The process monitor also presents error messages with a temporal identifier or timestamp. The system uses this window to centralize and present in a uniform way to the operator all kind of software errors (invalid input data, time out, division by zero, etc.) This is very important to help operators who are familiar with the system architecture to diagnose and debug software errors for software development and maintenance tasks.
 
-#6. The Viewer of Requested Skills
+## 6. The Viewer of Requested Skills
 
 The operator can use the viewer of requested skills to consult and request the activation of specific skills. The GUI shows a list of available skills for the vehicle and indicates for each one its state.
 
 For example, the operator can request a particular skills to be active (e.g., interpret Aruco visual markers) for a vehicle and can request another skills to be inactive (outloud speech the current task). The GUI translates each skill to the corresponding running processes.
 
-[[images/HMIRequestedSkills.png]]
+<p align="center">[[images/HMIRequestedSkills.png]]</p>
 
-#7. The Dynamics of the Vehicle
+## 7. The Mission Reporter
+
+The HMI includes a mission reporter. Using this window, the operator can see the sequence of tasks and actions followed by the vehicle during the execution of a mission.
+
+<p align="center">[[images/HMIMissionReporter.png]]</p>
+
+## 8. The Dynamics of the Vehicle
 
 The GUI includes a viewer that shows the dynamics of the vehicle. This can be used by the operator, for example, to better guide the vehicle during manual operations of the vehicle with the keyboard. The window presents the real time values of the position (x, y, z) and the angles corresponding to roll, pitch and yaw.
 
-[[images/HMIVehicleDynamics.png]]
+<p align="center">[[images/HMIVehicleDynamics.png]]</p>
