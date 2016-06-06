@@ -5,12 +5,10 @@ The Human Machine Interface (HMI) offers to the drone operators a bi-directional
 - The communication from the robotic agent to the operator is needed to monitor its state and the performance of the requested mission. This will allow the operator to actuate in case of a need to redefine or abort the mission. A good user graphical interface simplifies this task.
 
 - The communication from the operator to the robotic agent is needed if a non-rigid behavior is required to accomplish the goal, making it possible to redefine the mission and also to start, stop, abort the mission or repair certain unexpected malfunctions that may occur during the mission execution.
-
-This section describes how the operator can interact with UAV platforms using our graphical user interface (GUI). The GUI allows the interaction with the vehicle, observing states and dynamics. The GUI presents graphical views and images to help the user to understand both the external and internal behavior of the vehicle.
  
-In general, the operator can use a GUI to perform the following types of tasks:
+In general, the operator can use a graphical user interface to perform the following types of tasks:
  
-- Specify the vehicle’s behavior in advance (vehicle set up). Before a mission starts, the operator can specify what kind of behavior the drone must follow by selecting an operation mode (manual, autonomous), configure active capabilities and select a mission to be done.
+- Specify the vehicle’s behavior in advance (vehicle set up). Before a mission starts, the operator can specify what kind of behavior the drone must follow by selecting an operation mode (teleoperated, guided by mission plan), configure active capabilities and select a mission to be done.
 
 - Monitor the vehicle’s behavior during a complex mission. The operator can monitor the state and the performance of a requested mission. Here, a non-rigid behavior is required, making it possible to redefine the mission and also to start, stop, abort the mission or repair certain unexpected malfunctions that may occur during the mission execution. A good graphical user interface simplifies this task.
 
@@ -18,15 +16,15 @@ In general, the operator can use a GUI to perform the following types of tasks:
 
 - Collect data for later use. The operator can also use the GUI to collect relevant data to be used later. This includes, for example, images (photographs, videos) or data from other types of sensors (lidar, temperature, etc.).
 
-Our GUI includes some procedures used in most of the standard user interfaces to operate with aerial vehicles. The GUI also includes other specific features. For example, when an operator monitors the vehicle’s behavior during a mission, we distinguish between different levels of descriptions:
+The HMI includes some procedures used in most of the standard user interfaces to operate with aerial vehicles. The HMI also includes other specific features. For example, when an operator monitors the vehicle’s behavior during a mission, it is possible to distinguish between different levels of descriptions:
  
-- *Mission level*. This level corresponds to the language used to describe the mission goals. Here the operator and the vehicle use the concepts such as the following: mission, name of the mission; task, a particular step of the mission (e.g., go to the building); behavior, a capability of the vehicle (e.g., avoid certain types of obstacles, or interpret visual markers); action, an elementary task that can be performed (e.g., go to a certain point), and event, a situation that can require special attention.
+- *Mission level*. This level corresponds to the language used to describe the mission goals. Here the operator and the vehicle use the concepts such as the following: mission, name of the mission; task, a particular step of the mission (e.g., go to the building); skill, a capability of the vehicle (e.g., avoid certain types of obstacles, or interpret visual markers); action, an elementary task that can be performed (e.g., go to a certain point), and event, a situation that can require special attention.
 
 - *Operation level*. This level corresponds to observed facts or derived facts by the vehicle during its operation. Here the operator uses the following concepts: internal states, (e.g., battery state, armed or disarmed, flying or landed, state of wifi connection, etc.), parameters measured by sensors or computed by specific algorithms (pose, yaw, pitch, roll, etc.), and images obtained from cameras.
 
 - *Software level*. This corresponds to the internal behavior of the vehicle, related to the execution of running processes and internal error messages.
 
-Our GUI presents information at the different levels. This requires the corresponding translation procedures and specific data structures. For example, the GUI keeps a relation between each behavior (at mission level) and the corresponding set of running processes (at software level). Operators who are not familiar with software architectures can consult information at mission level, which is more abstract, avoiding specific details of software execution. On the other hand, operators who are interested in software debugging and maintenance can use the software level to get more details about the mission execution.
+The HMI presents information at the different levels. This requires the corresponding translation procedures and specific data structures. For example, the HMI keeps a relation between each skill (at mission level) and the corresponding set of running processes (at software level). Operators who are not familiar with software architectures can consult information at mission level, which is more abstract, avoiding specific details of software execution. On the other hand, operators who are interested in software debugging and maintenance can use the software level to get more details about the mission execution.
 
 ##1. Windows Layout
 
