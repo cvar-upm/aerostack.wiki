@@ -29,7 +29,7 @@ IMAV 2013:
 
 ###Mission Planning
 
-- Martin Molina, Adrian Diaz-Moreno, David Palacios, Ramon A. Suarez-Fernandez, Jose Luis Sanchez-Lopez, Carlos Sampedro, Hriday Bavle and Pascual Campoy (2016): "Specifying Complex Missions for Aerial Robotics in Dynamic Environments". International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.
+- Martin Molina, Adrian Diaz-Moreno, David Palacios, Ramon A. Suarez-Fernandez, Jose Luis Sanchez-Lopez, Carlos Sampedro, Hriday Bavle and Pascual Campoy (2016): "Specifying Complex Missions for Aerial Robotics in Dynamic Environments". International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.(submitted)
 
 
 ###Controllers
