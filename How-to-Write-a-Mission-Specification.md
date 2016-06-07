@@ -146,7 +146,11 @@ To know the available actions, skills and parameters for TML, consult the follow
 - [[List of Skills for TML]]
 - [[List of Parameters for TML]]
 
-##Complete Example
+## Publication
+
+- Martin Molina, Adrian Diaz-Moreno, David Palacios, Ramon A. Suarez-Fernandez, Jose Luis Sanchez-Lopez, Carlos Sampedro, Hriday Bavle and Pascual Campoy (2016): "Specifying Complex Missions for Aerial Robotics in Dynamic Environments". International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.(submitted)
+
+## Complete Example
 
 This example is a complete specification of a mission in TML language.
 
