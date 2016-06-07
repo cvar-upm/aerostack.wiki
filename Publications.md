@@ -1,4 +1,4 @@
-The functionality of AeroStack is explained in the following papers. Please, refer to them in your work.
+The functionality of Aerostack is explained in the following papers. Please, refer to them in your work.
 
 ###Core Papers
 
