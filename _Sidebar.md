@@ -21,5 +21,5 @@
 **More information**
 * [[Publications]]
 * [Vision4UAV:](http://vision4uav.com)
-    - [Stack pre-release 2013](http://www.vision4uav.eu/?q=quadrotor_stack "http://www.vision4uav.eu")
     - [First prize at IMAV 2013](http://www.vision4uav.eu/?q=swarm "http://www.vision4uav.eu")
+    - [Stack pre-release 2013](http://www.vision4uav.eu/?q=quadrotor_stack "http://www.vision4uav.eu")
