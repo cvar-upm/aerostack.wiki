@@ -50,10 +50,9 @@ Required functionalities: **Self-localize**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
-|	Feature extraction	|	Tracker eye	|	droneTrackerEyeROSModule	|
-|	Motor system |	Visual servoing controller	|
-DroneIBVSControllerROSModule	|
-|	Motor system  |	OpenTLD translator	|	droneOpenTLDTranslatorROSModule	|
+| Feature extraction | Tracker eye | droneTrackerEyeROSModule	|
+| Motor system | Visual servoing control | DroneIBVSControllerROSModule	|
+| Motor system  | OpenTLD translator | droneOpenTLDTranslatorROSModule	|
 
 #### Functionality: Avoid Obstacles
 
