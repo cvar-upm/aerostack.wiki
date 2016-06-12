@@ -96,6 +96,8 @@ The following list includes Aerostack contributors in alphabetical order (author
 
 - Adrian Carrio
 
+- Jean-François Collumeau
+
 - Adrian Diaz-Moreno
 
 - Sergio Dominguez
