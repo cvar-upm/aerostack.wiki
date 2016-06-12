@@ -100,6 +100,8 @@ The following list includes Aerostack contributors in alphabetical order (author
 
 - Sergio Dominguez
 
+- Jorge Martin 
+
 - Martin Molina
 
 - David Palacios
@@ -116,7 +118,23 @@ The following list includes Aerostack contributors in alphabetical order (author
 
 - Ramon Suarez 
 
-In addition to that, the software framework was built with the help of more than 10 software developers at Technical University of Madrid.
+In addition to that, the software framework was also built with the help software programmers at Technical University of Madrid:
+
+- Marcos Bernal
+
+- Laura Garcia
+
+- Oscar Fernandez
+
+- Angel Luis Gonzalez
+
+- Yolanda de la Hoz
+
+- Adrian Navarro
+
+- Enrique Ortiz
+
+- German Quintero
 
 ###5. Funding Support
 
