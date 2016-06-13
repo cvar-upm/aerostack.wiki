@@ -4,15 +4,13 @@ The operator can specify the tasks of a mission using the TML language (task-bas
 
 Follow these steps to specify the tasks of a mission:
 
-### 1. Locate the Configuration File
+### 1. Edit the Mission Specification File
 
-The task-based mission of the robot is specified in a XML file called *mission_specification_file.xml* (this is the default name, as it is established in the .launch file located within the *launch* directory in the repository *task_based_mission_planner_process*). This file must be located in `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `droneXX` (`XX` = 00, 01, 02, ...).
+The task-based mission of the robot is specified in a XML file called `mission_specification_file.xml` (this is the default name, as it is established in the .launch file located within the `launch` directory in the repository `task_based_mission_planner_process`). This file must be located in `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `drone{Id}` (`{Id}` = 00, 01, 02, ...).
 
-### 2. Edit your Mission Specification File
+Write your own mission specification file according to TML syntax (see details below). See a complete example at the end of this page.
 
-Write your own mission specification file according to TML syntax (see details below). 
-
-### 3. Check Syntax Errors
+### 2. Check Syntax Errors
 
 To check if the file has syntax errors, launch the mission planner executing the following command:
         
