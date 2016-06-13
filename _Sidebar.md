@@ -8,7 +8,9 @@
 * [[How to Use the Human Machine Interface]]
 * [[How to Configure the Environment of the Robot]]
 * [[How to Write a Mission Specification]]
-* [[How to Launch a Mission]]
+* [[How to Simulate a Mission]]
+* [[How to Launch a Real Flight]]
+* [[How to Perform a Complete Mission]]
 
 **Tutorials (Advanced)**
 * [[How to Configure the Structure of Processes]]
