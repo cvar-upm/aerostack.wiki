@@ -22,7 +22,7 @@ The `<dimensions>` parameter specifies the size (x, y) in meters of the perimete
 The take-off point should be specified in two files: 
 
 - the file `ekf_state_estimator_config.xml` 
--  the localization initial point in the file `param_localization_obs.xml`
+- the localization initial point in the file `param_localization_obs.xml`
 
 For this example the start point in the x and y coordinates is (1m, 1m). Therefore, both files have this point set to (1, 1) but some changes must be made for each of these files. 
 
@@ -49,7 +49,7 @@ Units:
 
 - Units for tag `<position>`: meters
 
-- Units for tag `<attitude>: degrees (wYcPuR)
+- Units for tag `<attitude>`: degrees (wYcPuR)
 
 **2.2 Aruco Visual Marker Take-off Point**
 
