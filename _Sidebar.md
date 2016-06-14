@@ -1,19 +1,21 @@
 **Introduction**
 * [[What is Aerostack?]]
 * [[Getting Started]]
-* [[Aerostack Architecture]]
 * [[License]]
 
+**Components**
+* [[Aerostack Architecture]]
+* [[Human Machine Interface]]
+* [[TML language for mission planning]]
+
 **Tutorials (Beginners)**
-* [[How to Use the Human Machine Interface]]
+* [[How to Perform a Complete Mission]]
 * [[How to Configure the Environment of the Robot]]
-* [[How to Write a Mission Specification]]
 * [[How to Simulate a Mission]]
 * [[How to Launch a Real Flight]]
-* [[How to Perform a Complete Mission]]
+* [[How to Configure the Structure of Processes]]
 
 **Tutorials (Advanced)**
-* [[How to Configure the Structure of Processes]]
 * [[How to Setup the Communication Network]]
 * [[How to Calibrate Controllers]]
 * [[How to Add a New Camera]]
