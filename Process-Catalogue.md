@@ -1,9 +1,9 @@
 
-This catalog shows the available functionalities provided by Aerostack with the related processes and launchers.
+This catalogue shows the available processes (and their launchers) provided by Aerostack organized according to their functionalities.
 
 #### Functionality: Interface with an Aerial Platform
 
-**Option ARDrone**
+**Option: ARDrone**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
@@ -11,7 +11,7 @@ This catalog shows the available functionalities provided by Aerostack with the 
 
 > NOTE: Other aerial platforms not described here can also be used with Aerostack (e.g., Asctec Pelican, Bebop, etc.).
 
-**Option RViz-Based Simulator**
+**Option: RViz-Based Simulator**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
@@ -26,7 +26,7 @@ This catalog shows the available functionalities provided by Aerostack with the 
 
 #### Functionality: Self-localize
 
-**Option Self-localize by Visual Markers**
+**Option: Self-localize by Visual Markers**
 
 Required functionalities: **Recognize ArUco Visual Markers**
 
@@ -67,13 +67,13 @@ Required functionalities: **Control Trajectory**
 
 Required functionalities: **Avoid Obstacles**, **Follow Image**
 
-**Option Simple Actions**
+**Option: Simple Actions**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
 |	Executive system	|	Manager of actions	|	droneManagerOfActionsROSModule	|
 
-**Option Advanced Actions**
+**Option: Advanced Actions**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
@@ -83,7 +83,7 @@ Required functionalities: **Avoid Obstacles**, **Follow Image**
 
 #### Functionality: Mission Planning
 
-**Option Mission Schedule Processor**
+**Option: Mission Schedule Processor**
 
 Required functionalities: **Execute actions (Option Simple Actions)**
 
@@ -91,7 +91,7 @@ Required functionalities: **Execute actions (Option Simple Actions)**
 | :-------| :------- | :-------- |
 |	Planning system	|	Mission planner	|	droneMissionSheduleProcessorROSModule	|
 
-**Option Task-based Mission Planning**
+**Option: Task-based Mission Planning**
 
 Required functionalities: **Execute actions (Option Advanced Actions)**
 
@@ -102,26 +102,26 @@ Required functionalities: **Execute actions (Option Advanced Actions)**
 
 #### Functionality: User Interface of Ground Control Station
 
-**Option Alphanumeric User Interface**
+**Option: Alphanumeric User Interface**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
 |	Ground control system	|	Graphical User Interface	|	droneInterface_jp_ROSModule	|
 
-**Option Graphical User Interface**
+**Option: Graphical User Interface**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
 |	Ground control system	|	Graphical User Interface	|	human_machine_interface_process	|
 
-**Option Natural User Interface: Speech**
+**Option: Natural User Interface: Speech**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
 |	Ground control station | Speech module	|	droneSpeechROSModule	|
 |	Ground control station 	|	Sound module	|	droneSoundROSModule	|
 
-**Option Natural User Interface: Leap Motion**
+**Option: Natural User Interface: Leap Motion**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
