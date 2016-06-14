@@ -6,7 +6,7 @@
 **Components**
 * [[Aerostack Architecture]]
 * [[Human Machine Interface]]
-* [[TML language for mission planning]]
+* [[TML Language for Mission Planning]]
 
 **Tutorials (Beginners)**
 * [[How to Perform a Complete Mission]]
