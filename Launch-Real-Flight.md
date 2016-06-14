@@ -1,4 +1,4 @@
-This page shows an example that describes how to launch a real flight using an AR Drone:
+To launch a real flight using an AR Drone perform the following steps:
 
 - First, connect the AR Drone to the computer using wifi.
 
@@ -18,5 +18,5 @@ $ cd ${AEROSTACK_STACK}/launchers
 $ ./ardrone_basic.sh
 ```
 
-Then you can use the human machine interface to start the mission (see [[How to Use the Human Machine Interface]]). The AR Drone will execute the mission defined in the config files.
+Then you can use the human machine interface to start the mission (see [[Human Machine Interface]]). The AR Drone will execute the mission defined in the config files.
 
