@@ -6,7 +6,7 @@ The following sections describe how to write in TML language a mission specifica
 
 ###1. Mission
 
-The mission is defined with the tag <mission> and the attribute {name}. For example:
+The mission is defined with the tag `<mission>` and the attribute `name`. For example:
 
 ```xml
 <mission name= "example of mission">
@@ -17,14 +17,14 @@ The body of the mission is separated in two main parts: (1) task tree and (2) ev
 
 ###2. Task Tree
 
-The first part of the mission specification includes a list of tasks organized in a tree that are executed in sequence. Each task is specified using the tag <task> and the attribute {name}. For example:
+The first part of the mission specification includes a list of tasks organized in a tree that are executed in sequence. Each task is specified using the tag `<task>` and the attribute `name`. For example:
 
 ```xml
 <task name= "example of task">
 </task>
 ```
 
-The body of a task can include the tag <action> with the attribute {name} to specify an interpretable action (e.g., TAKE_OFF, LAND, etc.). The body of a task can also include one or several tags <skills> with the attribute {name} to specify the skills to be active. For example:
+The body of a task can include the tag `<action>` with the attribute `name` to specify an interpretable action (e.g., TAKE_OFF, LAND, etc.). The body of a task can also include one or several tags `<skill>` with the attribute `name` to specify the skills to be active. For example:
 
 ```xml
 <task name="track image">
@@ -35,7 +35,7 @@ The body of a task can include the tag <action> with the attribute {name} to spe
 </task>
 ```
 
-An action can include optionally arguments. Arguments use the tag <argument> and the optional attribute {name}. For example:
+An action can include optionally arguments. Arguments use the tag `<argument>` and the optional attribute `name`. For example:
 
 ```xml
 <task name="move to the first point">
@@ -45,7 +45,7 @@ An action can include optionally arguments. Arguments use the tag <argument> and
 </task>
 ```
 
-Tasks can be organized in a hierarchy. The body of a complex task (i.e., a task that use other tasks) can include behaviors that are active during the task execution. The body of a complex task does not include actions. Instead, the body includes one or several simpler tasks that are executed in sequence. For example:
+Tasks can be organized in a hierarchy. The body of a complex task (i.e., a task that use other tasks) can include skills that are active during the task execution. The body of a complex task does not include actions. Instead, the body includes one or several simpler tasks that are executed in sequence. For example:
 
 ```xml
 <task name="move and wait">
@@ -62,7 +62,7 @@ Tasks can be organized in a hierarchy. The body of a complex task (i.e., a task 
 </task>
 ```
 
-The linear sequence of task execution can be modified with repetitions and conditioned executions. The tag <repeat> and the attribute {times} is used to repeat a task several times. The tag <condition> and the attributes {parameter, comparison, value} are used to establish a condition to execute a task. The allowable values for the attribute comparison between numbers are {"equal", "less than", "less than or equal to", "greater than", "greater than or equal to", “not equal to”}. The comparison can be one of {"equal", "not equal to"} when the parameter is a string. The comparison can be "includes" when the parameter is a set of numbers and the value is a number. For example:
+The linear sequence of task execution can be modified with repetitions and conditioned executions. The tag `<repeat>` and the attribute `times` is used to repeat a task several times. The tag `<condition>` and the attributes `parameter`, `comparison`, `value` are used to establish a condition to execute a task. The allowable values for the attribute comparison between numbers are {"equal", "less than", "less than or equal to", "greater than", "greater than or equal to", “not equal to”}. The comparison can be one of {"equal", "not equal to"} when the parameter is a string. The comparison can be "includes" when the parameter is a set of numbers and the value is a number. For example:
 
 ```xml
 <task name="flip and move if green">
@@ -81,14 +81,14 @@ The linear sequence of task execution can be modified with repetitions and condi
 
 ###3. Event handlers
 
-The second part of a mission is the a list of event handlers. This part of the mission specification is defined with the tag <event_handling>:
+The second part of a mission is the a list of event handlers. This part of the mission specification is defined with the tag `<event_handling>`:
 
 ```xml
 <event_handling>
 </event_handling>
 ```
 
-Each event handler describes how to react to a particular event, while the mission planner is waiting the completion of a task. Events are defined with the tag <event> and the attribute {name}. Each event includes a list of conditions (in a conjunctive form), a list of actions and an ending step defined with the tag <termination> and the attribute {mode}. The allowable values for termination are {NEXT_TASK, REPEAT_TASK, ABORT_MISSION, END_MISSION}. For example:
+Each event handler describes how to react to a particular event, while the mission planner is waiting the completion of an action. Events are defined with the tag `<event>` and the attribute `name`. Each event includes a list of conditions (in a conjunctive form), a list of actions and an ending step defined with the tag <termination> and the attribute `mode`. The allowable values for termination are {NEXT_TASK, REPEAT_TASK, ABORT_MISSION, END_MISSION}. For example:
 
 ```xml
 <event_handling>
@@ -107,7 +107,7 @@ Each event handler describes how to react to a particular event, while the missi
 </event_handling>
 ```
 
-Events can use a particular type of condition with the attribute {currentTask}. This is useful to express that the event happens while a particular task is being executing. The task is identified with a sequence of names of task-subtasks separated by "/". For example:
+Events can use a particular type of condition with the attribute `currentTask`. This is useful to express that the event happens while a particular task is being executing. The task is identified with a sequence of names of task-subtasks separated by "/". For example:
 
 ```xml
   <event name="take off failure">
