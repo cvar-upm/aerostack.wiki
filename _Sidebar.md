@@ -15,7 +15,7 @@
     - [[Specify Tasks]]
     - [[Configure Launcher]]
 * Execute the Mission:
-    - [[Simulate Mission]]
+    - [[Launch Simulated Flight]]
     - [[Launch Real Flight]]
 * Mission examples:
     - [[Simulated Quadrotor]]
