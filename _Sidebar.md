@@ -9,7 +9,7 @@
 * [[Human Machine Interface]]
 * [[TML Language]]
 
-**Tutorials (Beginners)**
+**Tutorials** [Beginners]
 * Prepare the Mission:
     - [[Configure Map]]
     - [[Specify Tasks]]
@@ -21,7 +21,7 @@
     - [[Simulated Quadrotor]]
     - [[AR Drone and Visual Markers]]
 
-**Tutorials (Advanced)**
+**Tutorials** [Advanced]
 * [[Setup the Communication Network]]
 * [[Calibrate Controllers]]
 * [[Add a New Camera]]
