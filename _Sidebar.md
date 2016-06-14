@@ -12,7 +12,7 @@
 **Tutorials** [Beginners]
 * Prepare the Mission:
     - [[Configure Map]]
-    - [[Specify Tasks]]
+    - [[Specify Mission Tasks]]
     - [[Configure Launcher]]
 * Execute the Mission:
     - [[Launch Simulated Flight]]
