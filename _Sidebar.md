@@ -7,7 +7,7 @@
 * [[Aerostack Architecture]]
 * [[Process Catalogue]]
 * [[Human Machine Interface]]
-* [[TML Language for Mission Planning]]
+* [[TML Language]]
 
 **Tutorials (Beginners)**
 * Prepare the Mission:
