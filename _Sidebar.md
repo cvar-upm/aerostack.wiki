@@ -11,7 +11,7 @@
 
 **Tutorials (Beginners)**
 * Prepare the Mission:
-    - [[Configure Environment Map]]
+    - [[Configure Map]]
     - [[Specify Tasks]]
     - [[Configure Launcher]]
 * Execute the Mission:
