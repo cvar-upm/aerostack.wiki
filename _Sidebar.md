@@ -9,11 +9,16 @@
 * [[TML Language for Mission Planning]]
 
 **Tutorials (Beginners)**
-* [[How to Perform a Complete Mission]]
-* [[How to Configure the Environment of the Robot]]
-* [[How to Simulate a Mission]]
-* [[How to Launch a Real Flight]]
-* [[How to Configure the Structure of Processes]]
+* Prepare the Mission:
+    - [[Configure the Environment Map]]
+    - [[Specify the Tasks of the Mission]]
+    - [[Configure the Launcher]]
+* Execute the Mission:
+    - [[Simulate the Mission]]
+    - [[Launch the Real Flight]]
+* Mission examples:
+    - [[A simulated quadrotor]]
+    - [[An AR Drone with visual markers]]
 
 **Tutorials (Advanced)**
 * [[How to Setup the Communication Network]]
