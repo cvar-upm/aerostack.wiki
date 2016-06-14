@@ -5,27 +5,28 @@
 
 **Components**
 * [[Aerostack Architecture]]
+* [[Process Catalogue]]
 * [[Human Machine Interface]]
 * [[TML Language for Mission Planning]]
 
 **Tutorials (Beginners)**
 * Prepare the Mission:
-    - [[Configure the Environment Map]]
-    - [[Specify the Tasks of the Mission]]
-    - [[Configure the Launcher]]
+    - [[Configure Environment Map]]
+    - [[Specify Tasks]]
+    - [[Configure Launcher]]
 * Execute the Mission:
-    - [[Simulate the Mission]]
-    - [[Launch the Real Flight]]
+    - [[Simulate Mission]]
+    - [[Launch Real Flight]]
 * Mission examples:
-    - [[A simulated quadrotor]]
-    - [[An AR Drone with visual markers]]
+    - [[Simulated Quadrotor]]
+    - [[AR Drone and Visual Markers]]
 
 **Tutorials (Advanced)**
-* [[How to Setup the Communication Network]]
-* [[How to Calibrate Controllers]]
-* [[How to Add a New Camera]]
-* [[How to Add a GPS Sensor]]
-* [[How to Use Aerostack for a New Physical Platform]]
+* [[Setup the Communication Network]]
+* [[Calibrate Controllers]]
+* [[Add a New Camera]]
+* [[Add a GPS Sensor]]
+* [[Use Aerostack for a New Physical Platform]]
 
 **More information**
 * [[Publications]]
