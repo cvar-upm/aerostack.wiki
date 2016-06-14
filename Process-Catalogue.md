@@ -1,7 +1,7 @@
 
-This catalogue shows the available processes provided by Aerostack organized according to their functionalities. The catalogue shows the launcher and the system corresponding to each process.
+This catalogue shows the available processes provided by Aerostack organized according to their functional roles. The catalogue shows the launcher and the system corresponding to each process.
 
-#### Functionality: Interface with an Aerial Platform
+#### Functional Role: Interface with an Aerial Platform
 
 **Option: ARDrone**
 
@@ -22,17 +22,17 @@ Required launcher:
 |	Simulation system	|	Simulator	|	SimulatorRvizROSModule.launch	|
 
 
-#### Functionality: Recognize ArUco Visual Markers
+#### Functional Role: Recognize ArUco Visual Markers
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
 |	Feature extraction	|	Aruco eye	  |	droneArucoEyeROSModule.launch  	|
 
-#### Functionality: Self-localize
+#### Functional Role: Self-localize
 
 **Option: Self-localize by Visual Markers**
 
-Required functionalities: **Recognize ArUco Visual Markers**
+Required functional roles: **Recognize ArUco Visual Markers**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
@@ -41,16 +41,16 @@ Required functionalities: **Recognize ArUco Visual Markers**
 |	Situation awareness  |	Obstacle distance calculator | droneObstacleDistanceCalculationROSModule.launch	|
 | Situation awareness | Self localizer | droneEKFStateEstimatorROSModule.launch	|
 
-#### Functionality: Control Trajectory
+#### Functional Role: Control Trajectory
 
-Required functionalities: **Self-localize**
+Required functional roles: **Self-localize**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
 |	Motor system	|	Basic actions controller |	droneMidLevelAutopilotROSModule.launch	|
 |	Motor system	|	Trajectory controller	|	droneTrajectoryControllerROSModule.launch	|
 
-#### Functionality: Follow Image
+#### Functional Role: Follow Image
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
@@ -64,7 +64,7 @@ Required launchers:
 
 `${AEROSTACK_STACK}/launchers/ardrone_launch/launch_files/opentld_gui_for_IBVSController.launch`
 
-NOTE: To activate this functionality for the AR Drone it is necessary to copy the files from the config folder:
+NOTE: To activate this functional role for the AR Drone it is necessary to copy the files from the config folder:
 
 `ardrone_camera_bottom.yaml`
 
@@ -74,18 +74,18 @@ to the folder in the home directory:
 
 `.ros/camera_info/` 
 
-#### Functionality: Avoid Obstacles
+#### Functional Role: Avoid Obstacles
 
-Required functionalities: **Control Trajectory**
+Required functional roles: **Control Trajectory**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
 |	Planning system	|	Trajectory planner	|	droneTrajectoryPlanner2dROSModule.launch	|
 |	Planning system	|	Yaw commander	|	droneYawCommanderROSModule.launch	|
 
-#### Functionality: Execute Actions
+#### Functional Role: Execute Actions
 
-Required functionalities: **Avoid Obstacles**, **Follow Image**
+Required functional roles: **Avoid Obstacles**, **Follow Image**
 
 **Option: Simple Actions**
 
@@ -101,11 +101,11 @@ Required functionalities: **Avoid Obstacles**, **Follow Image**
 |	Executive system	|	Manager of actions	|	droneManagerOfActionsROSModule.launch	|
 |	Supervision system|	Action monitor	|	action_monitor_process.launch	|
 
-#### Functionality: Mission Planning
+#### Functional Role: Mission Planning
 
 **Option: Mission Schedule Processor**
 
-Required functionalities: **Execute actions (Option Simple Actions)**
+Required functional roles: **Execute actions (Option Simple Actions)**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
@@ -113,14 +113,14 @@ Required functionalities: **Execute actions (Option Simple Actions)**
 
 **Option: Task-based Mission Planning**
 
-Required functionalities: **Execute actions (Option Advanced Actions)**
+Required functional roles: **Execute actions (Option Advanced Actions)**
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
 |	Planning system	|	Mission planner	| task_based_mission_planner_process.launch	|
 |	Planning system	|	Action specialist	|	action_specialist_process.launch	|
 
-#### Functionality: User Interface of Ground Control Station
+#### Functional Role: User Interface of Ground Control Station
 
 **Option: Alphanumeric User Interface**
 
@@ -151,13 +151,13 @@ Required launcher:
 | :-------| :------- | :-------- |
 |	Ground control station 	|	Leap motion	|	droneLeapMotionDroneControlUserInterfaceROSModule.launch	|
 
-#### Functionality: Swarm Coordination
+#### Functional Role: Swarm Coordination
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
 |	Communication system	|	Communication manager	|	droneCommunicationManagerROSModule.launch	|
 
-#### Functionality: Process Monitoring (Required for All Functionalities)
+#### Functional Role: Process Monitoring (Required for All Functional Roles)
 
 | System |  Process | Launcher  |
 | :-------| :------- | :-------- |
