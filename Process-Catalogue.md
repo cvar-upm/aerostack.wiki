@@ -1,5 +1,5 @@
 
-This catalogue shows the available processes (and their launchers) provided by Aerostack organized according to their functionalities.
+This catalogue shows the available processes provided by Aerostack organized according to their functionalities. The catalogue shows the launcher and the system corresponding to each process.
 
 #### Functionality: Interface with an Aerial Platform
 
@@ -53,6 +53,8 @@ Required functionalities: **Self-localize**
 | Feature extraction | Tracker eye | droneTrackerEyeROSModule	|
 | Motor system | Visual servoing control | DroneIBVSControllerROSModule	|
 | Motor system  | OpenTLD translator | droneOpenTLDTranslatorROSModule	|
+
+> **IMPORTANT:** To activate this functionality for the AR Drone it is necessary to copy the files `ardrone_camera_bottom.yaml` and `ardrone_camera_front.yaml` (which are in the configs folder) to the folder `.ros/camera_info/` (in the home folder).
 
 #### Functionality: Avoid Obstacles
 
