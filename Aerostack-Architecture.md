@@ -25,11 +25,15 @@ The architecture is also consistent with the usual components related to guidanc
 
 Aerostack has been developed as a multi-process architecture supported by ROS (Robotic Operating System). The basic component of the architecture is the process. We distinguish between the intuitive meaning of a process (what represents) and its computational support (how it is implemented). In general, the intuitive meaning of a process is a series of actions taken in order to achieve a particular end. A process acts through time to change certain parameters of objects (e.g., certain physical quantities), consuming resources (e.g., time or space) to convert inputs into outputs. It is important to note that a process has a function, i.e., a purpose or practical use for which the process is designed or exists (the intention or the objective of the process). 
 
-The idea of process is an appropriate concept to describe the components of the architecture of Aerosack. It helps to divide the whole problem of automated support for UAVs into partial functional roles. Each process in Aerostack is named as an active processor with its functional role, for example: mission planner (main function: planning a mission) or obstacle recognizer (main function: recognize obstacles). 
+The idea of process is an appropriate concept to describe the components of the architecture of Aerosack. It helps to divide the whole problem of automated support for UAVs into partial functional roles. Each process in Aerostack is named as an active processor with its main function, for example: mission planner (main function: planning a mission) or obstacle recognizer (main function: recognize obstacles). 
 
 The computational support of a process is designed as an atomic executable unit (a data processor) that receives input data and, as a result of a certain information processing, generates output data. A process in Aerostack corresponds to the concept of a ROS node. The idea of a process is also similar to the concept of an atomic functional block used in SysML with input/output ports. When Aerostack is running for a particular UAV, each process is an executable instance of a program running in a computer (each process can also call subprocesses, child computational processes). 
 
 Processes are grouped in systems. A system is a complex module that includes a set of interconnected processes that provides a common functionality. The idea of system is also similar to the concept of functional block (composite block) used in SysML, with input/output ports.
+
+To consult the available processes provided by Aerostack, consult the following catalogue:
+
+- [[Process Catalogue]]
 
 ### Inter-Process Communication
 
@@ -39,7 +43,7 @@ In general, the inter-process communication (IPC) in multitasking operating syst
 
 - Services. A service is a communication mechanism between processes based on a request-reply scheme. A service is defined by a pair of messages: one for the request and one for the reply.
 
-Next figure shows the graphical notation followed in this document to describe the inter-process communication of data processors of the Aerostack architecture. This notation is based partially on functional block diagrams and SysML (internal block diagrams).
+Next figure shows a graphical notation to describe the inter-process communication of data processors of the Aerostack architecture. This notation is based partially on functional block diagrams and SysML (internal block diagrams).
 
 [[images/Processes.png]]
 
