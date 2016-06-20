@@ -29,7 +29,7 @@ The installation follows the same steps needed usually to compile a self-contain
 
 1. Download the installation script file:
 
-        $ git clone https://bitbucket.org/Vision4UAV/aerostack_installer ~/temp
+        $ git clone https://github.com/Vision4UAV/Aerostack_installer ~/temp
 
 1. Run it in a non-ARM architecture computer: 
 
