@@ -1,34 +1,40 @@
-Aerostack is a multipurpose software framework for autonomous quadrotor multi-robot systems. It can be used by system designers as a template when developing their own systems. Aerostack is general enough to be used in a wide range of applications. Aerostack allows developers to have a flight proven multi-aerial system ready to use so that they can test their algorithms even in an early stage of the project. 
+Aerostack is a multipurpose software framework for aerial robotic systems. 
+
+**Flexible software framework for different applications**
+
+Aerostack can be used by system designers to develop their own systems in a wide range of applications. Aerostack allows developers to have a flight proven multi-aerial system ready to use so that they can test their algorithms even in an early stage of the project. 
+
+**From teleoperation to autonomous flight**
+
+Aerostack can be used for teleoperation flights. In addition, thanks to the numerous packages, a fully autonomous vision-based aerial system can be also set up.
+
+**Multi robot swarm systems**
+
+Aerostack can be used to perform multi-aerial-robot missions. The robots would be connected through WLAN, and they would communicate under the ROS middleware. As an example, one of the uses of Aerostack is to fly a swarm of heterogeneous drones using visual markers for position estimation (together with other sensors) and for obstacle avoidance.
+
+**Hardware independent**
 
 The current distribution supports the usage of mutiple aerial platforms, including, but not limited to:
 
 - Parrot AR Drone 1.0 & 2.0
 - Asctec Pelican
 - Mikrokopter Oktokopter
-- Pixhawk 
+- Pixhawk
 - Bebop
 
-The advantages of using Aerostack are threefold [Sanchez-Lopez et al., 2015; Sanchez-Lopez et al., 2016]: 
+Aerostack runs on conventional laptops and it has also run on onboard computers like mastermind or odroid XU3.
 
-- First, it allows the designers to quickly design an autonomous robotic aerial system for any application, simplifying the systems engineering stage. 
+###1. Operational features
 
-- Second, the Aerostack allows the user to consider all the modules needed for the correct operation of the system, avoiding design errors due to some modules not being taken into account. 
+The main operational features of Aerostack are the following:
 
-- Third, Aerostack allows the developers to easily focus on the working of one or several modules without ambiguity because the modules' utility is clear enough.
+- *Compositional modeling*. Different architectures can be created based on the composition of configurable building blocks provided by Aerostack. 
 
-###1. Features
+- *Open source*. License GPL v3.
 
-The main features of Aerostack are the following:
-
-- *Modularity*, to allow code reuse and for different solutions. For this reason, the Robot Operating System [ROS](http://ros.org/ "Robot Operating System") is used as middleware between modules and across computers. 
-
-- *Compatibility* with various quadrotor platforms through the usage of a well specified interface.
-
-- *Multirobot swarming possibilities*. Capability of realizing multi-aerial-robot missions. The robots would be connected through WLAN, and they would communicate under the ROS middleware.
+- *Distributed processing*. 
 
 - *Flight proven* and capability of running simulations on big parts of the developed architectures.
-
-- *Full Autonomous System*. Thanks to the big amount of packages included in the CVG quadrotor stack, a fully autonomous vision-based aerial system can be set up in very few minutes.
 
 - *Reusable libraries*. The stack uses ROS as the middleware, but we divided all the functionalities into non-ROS libraries and ROS-nodes. That means, all the functionalities and algorithm cores are coded without ROS, in a pure C++ or Python style.
 
@@ -82,7 +88,9 @@ Developers who are familiar with software programming (e.g., C++ language) can u
 
 ###4. Contributors
 
-The main kernel of Aerostack was initially created and pre-released in 2013 by Vision4UAV (Technical University of Madrid - Spain) based on the experience of this group in aerial robotics and computer vision during more than 20 years. It was firstly introduced and demonstrated during the participation of Vision4UAV in the 2013 International Micro Air Vehicle Indoor Flight Competition [IMAV2013](http://www.imav2013.org/ "2013 International Micro Air Vehicle Indoor Flight Competition") (Toulouse, France). In 2015, with the contribution of other members of the Technical University of Madrid from the Department of Artificial Intelligence, the software was redesigned and extended to create the present version with the name of Aerostack. The first release of Aerostack was in June 2016.
+The main kernel of Aerostack was initially created and pre-released in 2013 by Vision4UAV (Technical University of Madrid - Spain) based on the experience of this group in aerial robotics and computer vision during more than 20 years. It was firstly introduced and demonstrated during the participation of Vision4UAV in the 2013 International Micro Air Vehicle Indoor Flight Competition [IMAV2013](http://www.imav2013.org/ "2013 International Micro Air Vehicle Indoor Flight Competition") (Toulouse, France). 
+
+In 2015, with the contribution of other members of the Technical University of Madrid from the Department of Artificial Intelligence, the software was redesigned and extended to create the present version with the name of Aerostack. This new version was the evolution of the previous one from the control-oriented architecture to an intelligent, cognitive and social oriented architecture. The first release of Aerostack, as a mature documented product, was in June 2016.
 
 Currently, a team from the Technical University of Madrid provides support for Aerostack. You can contact the team support at the following address:
 
