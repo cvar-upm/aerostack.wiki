@@ -36,7 +36,7 @@ The vehicle moves in a certain direction (forward, backward, right, left) a give
 | Arguments    |   Format  |  Example |  Comments | 
 | :-----------| :---------| :--------|:--------|
 | direction |{forward, backward, right, left}|`<argument name=”direction” value=”left”/>`|Not implemented yet|
-| distance|Number (meters)|`<argument name=”distance” value=”0,5”/>`|Not implemented yet|			
+| distance|Number (meters)|`<argument name=”distance” value=”0.5”/>`|Not implemented yet|			
 
 **Action** `ROTATE_YAW`
 
