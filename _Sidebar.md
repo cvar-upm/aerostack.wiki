@@ -2,6 +2,7 @@
 * [[What is Aerostack?]]
 * [[Getting Started]]
 * [[License]]
+* [[Aerostack Virtual Machine]]
 
 **Components**
 * [[Aerostack Architecture]]
