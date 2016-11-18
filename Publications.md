@@ -3,7 +3,7 @@ The functionality of Aerostack is explained in the following papers. Please, ref
 ###Core Papers
 
 - Jose Luis Sanchez-Lopez, Ramon A. Suarez Fernandez, Hriday Bavle, Carlos Sampedro,
-Martin Molina, Jesus Pestana and Pascual Campoy (2016): "AEROSTACK: An Architecture and Open-Source Software Framework for Aerial Robotics". ICUAS 2016, Arlington, USA.
+Martin Molina, Jesus Pestana and Pascual Campoy (2016): [AEROSTACK: An Architecture and Open-Source Software Framework for Aerial Robotics](http://oa.upm.es/43927/1/ICUAS16_0103_FI.pdf). ICUAS 2016, Arlington, USA.
 
 - Sanchez-Lopez, J.L.,; Pestana, J.; de la Puente, P.; Campoy, P. (2015): “A reliable Open-source System Architecture for the Fast Designing and Prototyping of Autonomous Multi-UAV Systems: Simulation and Experimentation”. Journal of Intelligent and Robotic Systems. Online: Oct. 2015. Springer Netherlands. Online ISSN: 0921-0296. DOI: 10.1007/s10846-015-0288-x.
 
@@ -29,7 +29,7 @@ IMAV 2013:
 
 ###Mission Planning
 
-- Martin Molina, Adrian Diaz-Moreno, David Palacios, Ramon A. Suarez-Fernandez, Jose Luis Sanchez-Lopez, Carlos Sampedro, Hriday Bavle and Pascual Campoy (2016): "Specifying Complex Missions for Aerial Robotics in Dynamic Environments". International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.
+- Martin Molina, Adrian Diaz-Moreno, David Palacios, Ramon A. Suarez-Fernandez, Jose Luis Sanchez-Lopez, Carlos Sampedro, Hriday Bavle and Pascual Campoy (2016): [Specifying Complex Missions for Aerial Robotics in Dynamic Environments](http://www.imavs.org/papers/2016/270_IMAV2016_Proceedings.pdf). International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.
 
 
 ###Controllers
