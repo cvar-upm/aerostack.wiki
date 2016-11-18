@@ -126,13 +126,17 @@ The following list includes Aerostack contributors in alphabetical order (author
 
 - Jose Luis Sanchez-Lopez 
 
-- Ramon Suarez 
+- Ramon Suarez-Fernandez 
 
 In addition to that, the software framework was also built with the help software programmers at Technical University of Madrid:
 
 - Marcos Bernal
 
+- Alberto Camporredondo
+
 - Laura Garcia
+
+- Guillermo de Fermín
 
 - Oscar Fernandez
 
@@ -145,6 +149,8 @@ In addition to that, the software framework was also built with the help softwar
 - Enrique Ortiz
 
 - German Quintero
+
+- Carlos Valencia
 
 ###5. Funding Support
 
