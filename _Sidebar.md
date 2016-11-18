@@ -24,7 +24,7 @@
 
 **Tutorials** [Advanced]
 * [[Setup the Communication Network]]
-* [[Wi Fi communication with multiple drones]]
+* [[Wi Fi Communication with Multiple Drones]]
 * [[Calibrate Controllers]]
 * [[Add a New Camera]]
 * [[Add a GPS Sensor]]
