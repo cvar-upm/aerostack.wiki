@@ -18,6 +18,7 @@
 * Execute the Mission:
     - [[Launch Simulated Flight]]
     - [[Launch Real Flight]]
+    - [[Practical Tips for Real Flights]]
 * Mission examples:
     - [[Simulated Quadrotor]]
     - [[AR Drone and Visual Markers]]
