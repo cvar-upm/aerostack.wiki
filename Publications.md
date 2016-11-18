@@ -11,6 +11,29 @@ Other related papers:
 
 - J. L. Sanchez-Lopez, J. Pestana, P. de la Puente, R. Suarez-Fernandez, P. Campoy. A System for the Design and Development of Vision-based Multi-robot Quadrotor Swarms. 2014 International Conference on Unmanned Aircraft Systems (ICUAS’14). Orlando (FL, USA). May 27-30, 2014. Pp: 640-648. DOI: 10.1109/ICUAS.2014.6842308.
 
+###Mission Planning
+
+- Martin Molina, Adrian Diaz-Moreno, David Palacios, Ramon A. Suarez-Fernandez, Jose Luis Sanchez-Lopez, Carlos Sampedro, Hriday Bavle and Pascual Campoy (2016): [Specifying Complex Missions for Aerial Robotics in Dynamic Environments](http://www.imavs.org/papers/2016/270_IMAV2016_Proceedings.pdf). International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.
+
+- Carlos Sampedro, Hriday Bavle, Jose Luis Sanchez-Lopez, Ramon A. Suarez Fernandez,  Alejandro Rodriguez-Ramos, Martin Molina, and Pascual Campoy (2016): A Flexible and Dynamic Mission Planning Architecture For UAV Swarm Coordination. ICUAS 2016, Arlington, USA.
+
+###Controllers
+
+- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. F. Mondragon, P. Campoy. A General Purpose Configurable Controller for Indoors and Outdoors GPS-Denied Navigation for Multirotor Unmanned Aerial Vehicles. Journal of Intelligent and Robotic Systems. Jan. 2014. Vol 73, Issue 1-4, pp. 387-400. Springer Netherlands. Print ISSN: 0921-0296. Online ISSN: 1573-0409. DOI: 10.1007/s10846-013-9953-0
+
+- J. Pestana, I. Mellado-Bataller, J. L. Sanchez-Lopez, C. Fu, I. F. Mondragon, P. Campoy. Floor Optical Flow Based Navigation Controller for Multirotor Aerial Vehicles. Robot 2013: First Iberian Robotics Conference (ROBOT 2013). Madrid (Spain). Nov. 28-29, 2013. Book title: Robot 2013: First Iberian Robotics Conference. Book subtitle: Advances in intelligent Systems and Computing. Vol. 253. Published year: 2014. Pp: 91-106. DOI: 10.1007/978-3-319-03653-3_8. Print ISBN: 978-3-319-03652-6. Online ISBN: 978-3-319-03653-3. Publisher: Springer International Publishing.
+
+- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. Fernando Mondragon, P. Campoy. A General Purpose Congurable Navigation Controller for Micro Aerial Multirotor Vehicles. 2013 International Conference on Unmanned Aircraft Systems (ICUAS’13). Atlanta, Georgia (USA). May 28-31, 2013. DOI: 10.1109/ICUAS.2013.6564733. Print ISBN: 978-1-4799-0815-8. Publisher: IEEE. Pages: 557 - 564
+
+###Human Robot Interaction
+
+-  Ramon A. Suarez Fernandez, Jose Luis Sanchez-Lopez,  Carlos Sampedro, Hriday Bavle, Martin Molina, and Pascual Campoy (2016): Natural User Interfaces for Human-Drone Multi-Modal Interaction. ICUAS 2016, Arlington, USA.
+
+###Visual Servoing
+
+- J. Pestana, J. L. Sanchez-Lopez, S. Saripalli, P. Campoy. Computer Vision Based General Object Following for GPS-denied Multirotor Unmanned Vehicles. 2014 American Control Conference (ACC 14). Portland (OR, USA). Jun. 4-6, 2014. Pp: 1886-1891. ISSN: 0743-1619. DOI: 10.1109/ACC.2014.6858831.
+
+- J. Pestana, J. L. Sanchez-Lopez, S. Saripalli, P. Campoy. Vision based GPS-denied Object tracking and Following for Unmanned Aerial Vehicles. The 2013 (11th) IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR 2013). Linköping (Sweden). Oct 21-26, 2013. Best Paper Award Finalist. Pages: 1-6. Print ISBN: 978-1-4799-0879-0. DOI: 10.1109/SSRR.2013.6719359
 
 ###Competitions
 
@@ -25,24 +48,3 @@ IMAV 2013:
 - J. Pestana, J. L. Sanchez-Lopez, P. de la Puente, A. Carrio, P. Campoy. A Vision-based Quadrotor Swarm for the participation in the 2013 International Micro Air Vehicle Competition. 2014 International Conference on Unmanned Aircraft Systems (ICUAS’14). Orlando (FL, USA). May 27-30, 2014. Pp: 617-622. DOI: 10.1109/ICUAS.2014.6842305.
 
 - J. L. Sanchez-Lopez, J. Pestana, P. de la Puente, A. Carrio, P. Campoy. Visual Quadrotor Swarm for the IMAV 2013 Indoor Competition. Robot 2013: First Iberian Robotics Conference (ROBOT 2013). Madrid (Spain). Nov. 28-29, 2013. Book title: Robot 2013: First Iberian Robotics Conference. Book subtitle: Advances in intelligent Systems and Computing. Vol. 253. Published year: 2014. Pp: 55-63. DOI: 10.1007/978-3-319-03653-3_5. Print ISBN: 978-3-319-03652-6. Online ISBN: 978-3-319-03653-3. Publisher: Springer International Publishing.
-
-
-###Mission Planning
-
-- Martin Molina, Adrian Diaz-Moreno, David Palacios, Ramon A. Suarez-Fernandez, Jose Luis Sanchez-Lopez, Carlos Sampedro, Hriday Bavle and Pascual Campoy (2016): [Specifying Complex Missions for Aerial Robotics in Dynamic Environments](http://www.imavs.org/papers/2016/270_IMAV2016_Proceedings.pdf). International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.
-
-
-###Controllers
-
-- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. F. Mondragon, P. Campoy. A General Purpose Configurable Controller for Indoors and Outdoors GPS-Denied Navigation for Multirotor Unmanned Aerial Vehicles. Journal of Intelligent and Robotic Systems. Jan. 2014. Vol 73, Issue 1-4, pp. 387-400. Springer Netherlands. Print ISSN: 0921-0296. Online ISSN: 1573-0409. DOI: 10.1007/s10846-013-9953-0
-
-- J. Pestana, I. Mellado-Bataller, J. L. Sanchez-Lopez, C. Fu, I. F. Mondragon, P. Campoy. Floor Optical Flow Based Navigation Controller for Multirotor Aerial Vehicles. Robot 2013: First Iberian Robotics Conference (ROBOT 2013). Madrid (Spain). Nov. 28-29, 2013. Book title: Robot 2013: First Iberian Robotics Conference. Book subtitle: Advances in intelligent Systems and Computing. Vol. 253. Published year: 2014. Pp: 91-106. DOI: 10.1007/978-3-319-03653-3_8. Print ISBN: 978-3-319-03652-6. Online ISBN: 978-3-319-03653-3. Publisher: Springer International Publishing.
-
-- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. Fernando Mondragon, P. Campoy. A General Purpose Congurable Navigation Controller for Micro Aerial Multirotor Vehicles. 2013 International Conference on Unmanned Aircraft Systems (ICUAS’13). Atlanta, Georgia (USA). May 28-31, 2013. DOI: 10.1109/ICUAS.2013.6564733. Print ISBN: 978-1-4799-0815-8. Publisher: IEEE. Pages: 557 - 564
-
-
-###Visual Servoing
-
-- J. Pestana, J. L. Sanchez-Lopez, S. Saripalli, P. Campoy. Computer Vision Based General Object Following for GPS-denied Multirotor Unmanned Vehicles. 2014 American Control Conference (ACC 14). Portland (OR, USA). Jun. 4-6, 2014. Pp: 1886-1891. ISSN: 0743-1619. DOI: 10.1109/ACC.2014.6858831.
-
-- J. Pestana, J. L. Sanchez-Lopez, S. Saripalli, P. Campoy. Vision based GPS-denied Object tracking and Following for Unmanned Aerial Vehicles. The 2013 (11th) IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR 2013). Linköping (Sweden). Oct 21-26, 2013. Best Paper Award Finalist. Pages: 1-6. Print ISBN: 978-1-4799-0879-0. DOI: 10.1109/SSRR.2013.6719359
