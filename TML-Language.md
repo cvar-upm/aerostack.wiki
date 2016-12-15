@@ -125,7 +125,7 @@ To know the available actions, skills and parameters for TML, consult the follow
 
 ## Publication
 
-- Martin Molina, Adrian Diaz-Moreno, David Palacios, Ramon A. Suarez-Fernandez, Jose Luis Sanchez-Lopez, Carlos Sampedro, Hriday Bavle and Pascual Campoy (2016): "Specifying Complex Missions for Aerial Robotics in Dynamic Environments". International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.(submitted)
+- Martin Molina, Adrian Diaz-Moreno, David Palacios, Ramon A. Suarez-Fernandez, Jose Luis Sanchez-Lopez, Carlos Sampedro, Hriday Bavle and Pascual Campoy (2016): "[Specifying Complex Missions for Aerial Robotics in Dynamic Environments](http://oa.upm.es/43926/1/270_IMAV2016_Proceedings.pdf)". International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.(submitted)
 
 ## Complete Example
 
