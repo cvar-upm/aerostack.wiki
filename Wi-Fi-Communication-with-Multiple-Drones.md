@@ -22,6 +22,7 @@ vi bin/set_IP_ch.sh #Copy the script and close vi
 chmod +x bin/set_IP_ch.sh
 set_IP_ch.sh 192.168.1.1 <CHANNEL>
 ```
+**NOTE:** Since the drones are MAC-locked by default, when connecting a new computer to a drone, you should press the reset button on the drone to erase the previous computer's MAC address. The button is located under the battery, and you will need a paper clip or similar to press it.
 
 ### Many to one
 In this case, you should use a router or a computer with a wifi hostpot to which the drones will connect to. To do this, you have to edit the drone's configuration to connect to your router. For detailed instructions see: [Multiple AR Drones](https://github.com/AutonomyLab/ardrone_autonomy/wiki/Multiple-AR-Drones)
