@@ -12,6 +12,12 @@ You must publish the previous message for each drone you are using.
 
 If the flight requires aruco-based positioning, be sure that you use the topics ```ArucoSlam_EstimatedPose``` and ```ArucoSlam_EstimatedSpeeds``` in your launcher, instead of ```EstimatedPose_droneGMR_wrt_GFF``` and ```EstimatedSpeed_droneGMR_wrt_GFF```.
 
+**NOTE:** If you are experiencing problems with the drone's localization, consider increasing the density of Aruco visual markers. 
+
+### Points for the Trajectory Planner
+
+The trayectory planner uses a set of randomly generated points that can be modified in the file ```configFile.xml```. If you find that trajectory calculation is too slow you can try decreasing this value to reduce the calculation cost. However, keep in mind that decreasing it too much might cause the trajectory planner not to find trajectories in certain situations.
+
 ### Collect data about flight
 
 To record the data of the flight you just have to run the following script before starting the mission. 
@@ -35,3 +41,23 @@ Run the script like this:
 ./rosbag-multidrone.sh outfile.bag <DRONE_ID_1> <DRONE_ID_2> ... <DRONE_ID_N>
 ```
 Where DRONE_ID is the number id of the drone.
+
+### Battery levels
+Keep in mind that the lower the battery level is, the lower the power the drones' rotor will generate. In order to avoid that kind of problem, it is very recommended to change the battery when it has 30 percent or less.
+
+### Aerostack reboot
+Whenever the drone is disconnected (because of a battery change or a similar reason), it is highly reccommended to restart Aerostack and roscore to prevent unexpected behaviour.
+
+If any of the processes crash, it is necessary to restart Aerostack to ensure everything is loaded correctly.
+
+### OpenTLD GUI for Visual Servoing
+When you are using the OpenTLD GUI you have to press the F5 button to refresh the image o the screen, select the area you want the drone to follow and then press and hold (just for few seconds) the ENTER key. Then the drone will start following the selected area. 
+
+### Emergency mode
+This state is used by the AR Drone to stop each of the rotors. This can be useful if the drone stops responding or it runs into an obstacle. To enter emergency mode you have two ways:
+
+- Grab the drone with your hands and flip it so it faces downwards. Useful when the drone stops responding and you have no other way to land.
+
+- Use the Command Line Interface and press the SPACE key.
+
+To exit Emergency mode, you can press the SPACE key again. You will not be able to start a mission until you exit Emergency mode.
