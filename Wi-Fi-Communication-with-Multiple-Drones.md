@@ -79,7 +79,7 @@ Edit the file $AEROSTACK_STACK/launchers/ardrone_indoors.launch and add ```args=
 Now look for the ArDrone Autonomy section of your launcher and add the following parameter: ```drone_ip:=$DRONE_IP```.
 
 ##### Ultrasound frequency 
-* In order to avoid the drones repelling each other when in proximity, the following parameter should be modified in the _ardrone\_indoors.launch_ file located in _launchers/ardrone\_launch_
+In order to avoid the drones repelling each other when they are in proximity, the following parameter should be modified in the _ardrone\_indoors.launch_ file located in _launchers/ardrone\_launch_
 ```xml
 <param name="ultrasound_freq" value="8" />
 ```
