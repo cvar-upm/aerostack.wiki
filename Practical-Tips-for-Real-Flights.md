@@ -18,6 +18,21 @@ If the flight requires aruco-based positioning, be sure that you use the topics 
 
 The trajectory planner uses a set of randomly generated points that can be modified in the file ```configFile.xml```. If you find that trajectory calculation is too slow you can try decreasing this value to reduce the calculation cost. However, keep in mind that decreasing it too much might cause the trajectory planner not to find trajectories in certain situations.
 
+In the file _configFile.xml_ located in the _configs/droneN_ directory, you can specify the number of points used by the Trajectory Planner's algorithm to calculate trajectories. A high number will result in better trajectories, but will impact performance. To increase the probability of a good trajectory without too low performance, you can add a subzone with additional nodes for a difficult area. This can also work if you want to increase the probability of generating trajectories that pass through a certain area, since the Trajectory Planner favours trajectories with a higher number of nodes.
+```xml
+<config>
+    <numNodes>3500</numNodes>
+    <neigbourhood>5</neigbourhood>
+
+    <subzone>
+        <numNodes>500</numNodes>
+        <initPoint>4.0 0.0</initPoint>
+        <size>2.0 3.0</size>
+    </subzone>
+</config>
+```
+In this example, we add an extra 500 nodes to a 2m by 3m zone in (4, 0) where there is a narrow window that can make trajectory calculation more difficult.
+
 ### Collect data about flight
 
 To record the data of the flight you just have to run the following script before starting the mission. 
@@ -61,3 +76,20 @@ This state is used by the AR Drone to stop each of the rotors. This can be usefu
 - Use the Command Line Interface and press the SPACE key.
 
 To exit Emergency mode, you can press the SPACE key again. You will not be able to start a mission until you exit Emergency mode.
+
+### Avoid duplicate identifiers
+It is important to check that identifiers for poles, walls or landmarks in the map are unique. If you use the same identifier for different objects in the map, the trajectory planner cannot work properly and could crash.
+
+### Efficient communication
+To check if the connection to the drone is stable and fast enough, you can run the command ``` rostopic hz /drone0/camera/front/image_raw ```. It should display frequencies of around 30Hz. If this is not the case, you should consider changing the drone's channel to a less occupied one (this can be done with a parameter in the launcher).
+
+### Visual servoing processes
+If visual servoing produces unxpected behaviour, double check that the following processes have been started (with ``` rosnode list ```):
+* /droneN/droneIBVSController
+* /droneN/open\_tld\_translator
+* /droneN/ros\_tld\_tracker\_node
+* /droneN/ros\_tld\_gui\_node
+* /droneN/trackerEye
+
+### Distance between markers
+The range for which the ARDrone's camera can detect Aruco markers is about 3 meters, so poles and landmarks should be placed in a way that the drone always detects at least 1 Aruco marker and can correctly estimate its position.
