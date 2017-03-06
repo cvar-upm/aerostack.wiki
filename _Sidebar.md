@@ -16,7 +16,6 @@
     - [[Specify Mission Tasks]]
     - [[Configure Launcher]]
 * Execute the Mission:
-    - [[Launch Simulated Flight]]
     - [[Launch Real Flight]]
     - [[Practical Tips for Real Flights]]
 * Mission examples:
