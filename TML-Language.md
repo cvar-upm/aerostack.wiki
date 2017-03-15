@@ -4,7 +4,7 @@ The operator can specify the tasks of a mission using the TML language (task-bas
 
 The following sections describe how to write in TML language a mission specification. As a complete example, a mission specification file is provided at the end of this document. 
 
-###1. Mission
+### 1. Mission
 
 The mission is defined with the tag `<mission>` and the attribute `name`. For example:
 
@@ -15,7 +15,7 @@ The mission is defined with the tag `<mission>` and the attribute `name`. For ex
 
 The body of the mission is separated in two main parts: (1) task tree and (2) event handlers.  
 
-###2. Task Tree
+### 2. Task Tree
 
 The first part of the mission specification includes a list of tasks organized in a tree that are executed in sequence. Each task is specified using the tag `<task>` and the attribute `name`. For example:
 
@@ -79,7 +79,7 @@ The linear sequence of task execution can be modified with repetitions and condi
 </task>
 ```
 
-###3. Event handlers
+### 3. Event handlers
 
 The second part of a mission is the a list of event handlers. This part of the mission specification is defined with the tag `<event_handling>`:
 
