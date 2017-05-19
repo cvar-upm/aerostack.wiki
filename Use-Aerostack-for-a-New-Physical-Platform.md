@@ -1,6 +1,6 @@
 Adding a new physical platform basically means adding a new autopilot system which is not supported by the Aerostack. Sometimes the autopilot comes with a fixed platform like the Ardrone or sometimes it is only the autopilot and the user has to build the platform for the autopilot like Pixhawk. The following example demonstrates how the Pixhawk autopilot was added to the Aerostack. 
 
-##1. Basic Steps for Setting up Communication Between Aerostack and Pixhawk
+## 1. Basic Steps for Setting up Communication Between Aerostack and Pixhawk
 
 When adding a new physical platform the most important thing to have a ROS package of the autopilot being added to the Aerostack. This ROS Package is used for communication between the  Autopilot with the Aerostack. As mentioned before the Aerostack is modular and hence in order to communicate with the Aerostack the Autopilot ROS package needs an Interface in order to convert the data coming from the Autopilot in units required by the Aerostack and also to convert the commands sent by the Aerostack in units required by the Autopilot. If the user is successful is making an interface for the Autopilot, the rest of the code for the controllers remains the same, and then its just a matter of tuning the controllers to fly the Autopilot with the Aerostack. 
 
@@ -8,7 +8,7 @@ In case of Pixhawk, the ROS package used for communication is the Mavros which i
 
 The basic things that the Aerostack requires from any autopilot are the IMU data (rotation angles) and the battery voltage data and for sending commands from the Aerostack, the autopilot should except roll, pitch, dyaw (change in yaw) and throttle commands.
 
-##2. Getting the Rotation Angles from the Pixhawk Using Macros
+## 2. Getting the Rotation Angles from the Pixhawk Using Macros
 
 The Aerostack accepts rotation angles in NED (North, East and Down)  frame of reference for more information about the frame of reference used in Aerostack please refer to documentation/coordinate_frame/Multirotor_coordinate_frames.txt. It requires the rotations in euler angles and the angles should be in degrees and not in radians. 
 
@@ -44,7 +44,7 @@ Hence the driverPixhawkROSModule converts the rotations published by mavros into
 
 The above code takes the rotations given by mavros in quaternion converts them into roll, pitch and yaw angles. This angles are then converted from ENU frame of reference to NED frame of reference and also converted from radians to degrees. The yaw angle which is in the range of -180 to +180 degrees is then converted in the range of 0 to 360 degrees. These angles are then finally published to the Aerostack. 
 
-##3. Getting the Battery Voltage from the Pixhawk Using Macros
+## 3. Getting the Battery Voltage from the Pixhawk Using Macros
 
 Mavros provides the current battery voltage using which the current battery percentage can be calculated. This percentage is then displayed on the user interface used for flying, which can be very important during a mission or normal flight to determine if the mission or flight can be carried out with a given percentage of battery. The code below determines how to convert the battery voltage to percentage required by the Aerostack.
 
@@ -66,7 +66,7 @@ Mavros provides the current battery voltage using which the current battery perc
 
 The above code is used to convert the battery voltage to battery percentage for a 4 cell battery and hence the lower voltage limit is 14.8V and higher voltage limit is 16.8V. If using a 3 cell battery the lower voltage limit should be 11.0V and higher voltage limit should be 12.6V.
 
-##4. Sending Commands to the Pixhawk Using Macros
+## 4. Sending Commands to the Pixhawk Using Macros
 
 There are several ways of sending commands to the pixhawk using mavros, by giving a certain position using position setpoints or directly setting the attitude and altitude using attitude setpoints.
 
