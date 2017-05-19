@@ -2,10 +2,11 @@ The functionality of Aerostack is explained in the following papers. Please, ref
 
 ### Core Papers
 
-- Jose Luis Sanchez-Lopez, Ramon A. Suarez Fernandez, Hriday Bavle, Carlos Sampedro,
-Martin Molina, Jesus Pestana and Pascual Campoy (2016): [AEROSTACK: An Architecture and Open-Source Software Framework for Aerial Robotics](http://oa.upm.es/43927/1/ICUAS16_0103_FI.pdf). ICUAS 2016, Arlington, USA.
+- J.L. Sanchez-Lopez, M. Molina, H. Bavle, C. Sampedro, R. A. Suarez-Fernandez, P. Campoy. (2017). A Multi-Layered Component-Based Approach for the Development of Aerial Robotic Systems: The Aerostack Framework. Journal of Intelligent & Robotic Systems, 1-27.
 
-- Sanchez-Lopez, J.L.,; Pestana, J.; de la Puente, P.; Campoy, P. (2015): “A reliable Open-source System Architecture for the Fast Designing and Prototyping of Autonomous Multi-UAV Systems: Simulation and Experimentation”. Journal of Intelligent and Robotic Systems. Online: Oct. 2015. Springer Netherlands. Online ISSN: 0921-0296. DOI: 10.1007/s10846-015-0288-x.
+- J. L. Sanchez-Lopez, R. A. Suarez-Fernandez, H. Bavle, C. Sampedro, M. Molina, J. Pestana, P. Campoy (2016): [AEROSTACK: An Architecture and Open-Source Software Framework for Aerial Robotics](http://oa.upm.es/43927/1/ICUAS16_0103_FI.pdf). ICUAS 2016, Arlington, USA.
+
+- J.L. Sanchez-Lopez, J. Pestana, P. de la Puente, P. Campoy (2015): “A reliable Open-source System Architecture for the Fast Designing and Prototyping of Autonomous Multi-UAV Systems: Simulation and Experimentation”. Journal of Intelligent and Robotic Systems. Online: Oct. 2015. Springer Netherlands. Online ISSN: 0921-0296. DOI: 10.1007/s10846-015-0288-x.
 
 Other related papers:
 
@@ -13,9 +14,9 @@ Other related papers:
 
 ### Mission Planning
 
-- Martin Molina, Adrian Diaz-Moreno, David Palacios, Ramon A. Suarez-Fernandez, Jose Luis Sanchez-Lopez, Carlos Sampedro, Hriday Bavle and Pascual Campoy (2016): [Specifying Complex Missions for Aerial Robotics in Dynamic Environments](http://www.imavs.org/papers/2016/270_IMAV2016_Proceedings.pdf). International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.
+- M. Molina, A. Diaz-Moreno, D. Palacios, R. A. Suarez-Fernandez, J.L. Sanchez-Lopez, C. Sampedro, H. Bavle, P. Campoy (2016): [Specifying Complex Missions for Aerial Robotics in Dynamic Environments](http://www.imavs.org/papers/2016/270_IMAV2016_Proceedings.pdf). International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.
 
-- Carlos Sampedro, Hriday Bavle, Jose Luis Sanchez-Lopez, Ramon A. Suarez Fernandez,  Alejandro Rodriguez-Ramos, Martin Molina, and Pascual Campoy (2016): A Flexible and Dynamic Mission Planning Architecture For UAV Swarm Coordination. ICUAS 2016, Arlington, USA.
+- C. Sampedro, H. Bavle, J. L. Sanchez-Lopez, R. A. Suarez-Fernandez,  A. Rodriguez-Ramos, M. Molina, and P. Campoy (2016): [A Flexible and Dynamic Mission Planning Architecture For UAV Swarm Coordination](http://oa.upm.es/43929/1/ICUAS16_0200_FI.pdf). ICUAS 2016, Arlington, USA.
 
 ### Controllers
 
@@ -27,7 +28,7 @@ Other related papers:
 
 ### Human Robot Interaction
 
--  Ramon A. Suarez Fernandez, Jose Luis Sanchez-Lopez,  Carlos Sampedro, Hriday Bavle, Martin Molina, and Pascual Campoy (2016): Natural User Interfaces for Human-Drone Multi-Modal Interaction. ICUAS 2016, Arlington, USA.
+-  R.A. Suarez Fernandez, J. L. Sanchez-Lopez,  C. Sampedro, H. Bavle, M. Molina, and P. Campoy (2016): [Natural User Interfaces for Human-Drone Multi-Modal Interaction](http://oa.upm.es/43928/1/ICUAS16_0195_FI.pdf). ICUAS 2016, Arlington, USA.
 
 ### Visual Servoing
 
@@ -39,7 +40,7 @@ Other related papers:
 
 IARC 2014:
 
-- J. L. Sanchez-Lopez, J. Pestana, J.-F. Collumeau, R. Suarez-Fernandez, P. Campoy, M. Molina. A Vision Based Aerial Robot solution for the Mission 7 of the International Aerial Robotics Competition. Unmanned Aircraft Systems (ICUAS), 2015 International Conference on. Denver, (CO, USA). 9-12 June 2015. Pp: 1391 – 1400. Print ISBN: 978-1-4799-6009-5. DOI: 10.1109/ICUAS.2015.7152435
+- J. L. Sanchez-Lopez, J. Pestana, J.-F. Collumeau, R. Suarez-Fernandez, P. Campoy, M. Molina. [A Vision Based Aerial Robot solution for the Mission 7 of the International Aerial Robotics Competition](http://oa.upm.es/42823/1/INVE_MEM_2015_231476.pdf). Unmanned Aircraft Systems (ICUAS), 2015 International Conference on. Denver, (CO, USA). 9-12 June 2015. Pp: 1391 – 1400. Print ISBN: 978-1-4799-6009-5. DOI: 10.1109/ICUAS.2015.7152435
 
 IMAV 2013:
 
