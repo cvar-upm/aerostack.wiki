@@ -115,22 +115,35 @@ Research assistants:
 - Ramon Suarez-Fernandez 
 
 Software developers:
-- Rafael Artiñano
-- Marcos Bernal
-- Alberto Camporredondo
-- Adrian Diaz-Moreno
-- Laura Garcia
-- Guillermo de Fermín
-- Oscar Fernandez
-- Angel Luis Gonzalez
-- Yolanda de la Hoz
-- Jorge Martin 
-- Adrian Navarro
-- Enrique Ortiz
-- David Palacios
-- Jorge Pascual
-- German Quintero
-- Carlos Valencia
+- Jorge Martin [2013-2014]
+- Marcos Bernal [2014-2015]
+- Yolanda de la Hoz [2014-2015]
+- Enrique Ortiz [2015]
+- Adrian Navarro [2015]
+- Angel Luis Gonzalez [2015]
+- Laura Garcia [2015]
+- Oscar Fernandez [2015]
+- Adrian Diaz-Moreno [2015-2016]
+- David Palacios [2015-2016]
+- German Quintero [2016]
+- Guillermo de Fermín [2016-2017]
+- Alberto Camporredondo [2016-2017]
+- Carlos Valencia [2016-2017]
+- Jorge Pascual [2017]
+- Rafael Artiñano [2017]
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### 5. Funding Support
 
