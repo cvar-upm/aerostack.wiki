@@ -105,9 +105,9 @@ Professors:
 - Paloma de la Puente 
 
 Research assistants:
+- Hriday Bavle (Aerostack administrator)
 - Adrian Carrio
 - Jean-François Collumeau
-- Hriday Bavle (Aerostack administrator)
 - Jesus Pestana Puerta 
 - Alejandro Rodríguez Ramos
 - Carlos Sampedro 
