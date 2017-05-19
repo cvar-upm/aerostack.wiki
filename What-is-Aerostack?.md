@@ -107,11 +107,11 @@ Professors:
 Research assistants:
 - Adrian Carrio
 - Jean-François Collumeau
-- Hriday Bavle (project administrator)
+- Hriday Bavle (Aerostack administrator)
 - Jesus Pestana Puerta 
 - Alejandro Rodríguez Ramos
 - Carlos Sampedro 
-- Jose Luis Sanchez-Lopez (project administrator)
+- Jose Luis Sanchez-Lopez (Aerostack administrator)
 - Ramon Suarez-Fernandez 
 
 Software developers:
