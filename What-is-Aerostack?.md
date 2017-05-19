@@ -96,60 +96,40 @@ Currently, a team from the Technical University of Madrid provides support for A
 
 - aerostack.vision4uav@gmail.com
 
-The following list includes Aerostack contributors in alphabetical order (authors of the international publications related to Aerostack):
+The following list includes Aerostack contributors:
 
-- Hriday Bavle 
-
-- Pascual Campoy 
-
-- Adrian Carrio
-
-- Jean-François Collumeau
-
-- Adrian Diaz-Moreno
-
+Professors:
+- Pascual Campoy
 - Sergio Dominguez
-
-- Jorge Martin 
-
-- Martin Molina
-
-- David Palacios
-
-- Jesus Pestana Puerta 
-
+- Martin Molina (project administrator)
 - Paloma de la Puente 
 
+Research assistants:
+- Adrian Carrio
+- Jean-François Collumeau
+- Hriday Bavle (project administrator)
+- Jesus Pestana Puerta 
 - Alejandro Rodríguez Ramos
-
 - Carlos Sampedro 
-
-- Jose Luis Sanchez-Lopez 
-
+- Jose Luis Sanchez-Lopez (project administrator)
 - Ramon Suarez-Fernandez 
 
-In addition to that, the software framework was also built with the help software programmers at Technical University of Madrid:
-
+Software developers:
+- Rafael Artiñano
 - Marcos Bernal
-
 - Alberto Camporredondo
-
+- Adrian Diaz-Moreno
 - Laura Garcia
-
 - Guillermo de Fermín
-
 - Oscar Fernandez
-
 - Angel Luis Gonzalez
-
 - Yolanda de la Hoz
-
+- Jorge Martin 
 - Adrian Navarro
-
 - Enrique Ortiz
-
+- David Palacios
+- Jorge Pascual
 - German Quintero
-
 - Carlos Valencia
 
 ### 5. Funding Support
