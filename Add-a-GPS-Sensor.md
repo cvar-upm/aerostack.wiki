@@ -18,14 +18,15 @@ The following steps have to performed in order to add a GPS sensor in the Aerost
 
 A detailed explanation of all this steps is given below step by step. 
 
-##1. Choosing a GPS Sensor 
+## 1. Choosing a GPS Sensor
+ 
 The first and the most important part in choosing a GPS is that it should publish NMEA sentences, because all the packages developed in ROS for GPS modules assume that the GPS module sends NMEA sentences. 
 
 One can also use the GPS data given by a GPS which is attached to the autopilot of UAV. In this case, the user has to hack the autopilot to publish the appropriate GPS data for the following package which will be subscribing to this data. The figure below shows the USB GPS being used in this example which can be bought from a local electronics store at a low cost.
 
 [[images/SensorGPS.png]]
 
-##2. ROS Module to Get the Data from the GPS Sensor   
+## 2. ROS Module to Get the Data from the GPS Sensor   
 
 There is already a package available in ROS which listens to the NMEA sentences given by the GPS sensor and converts them into appropriate latitude and longitude values. The ROS package can be found under this link:
 
@@ -54,7 +55,7 @@ A launch file can be made to launch the node of this package which is as follows
 
 This file launches the ‘nmea_serial_driver’ node with the name ‘nmea_navsat_driver_node’ from the package ‘nmea_navsat_driver’. The param port defines the port at which the GPS is connected and the baud which should always be kept at 4800 in case of this GPS.
 
-##3. ROS Module Which Provides Position in UTM Coordinates
+## 3. ROS Module Which Provides Position in UTM Coordinates
 
 This is also a standard ros package which can be downloaded from github:
 
@@ -83,7 +84,7 @@ A launch file can be made to launch the node of this package which is as follows
 
 This file launches the ‘utm_odometry_node’ with a name ‘gps_umd’ from the package ‘gps_common’. 
 
-##4. ROS Interface/Translator for the Received GPS Data
+## 4. ROS Interface/Translator for the Received GPS Data
 
 This package converts the position data given by the utm_odometry_node into data which is required by the Aerostack. At first, for the Aerostack the X axis should always be pointing towards the north and the Y axis towards the east but in case of utm_odometry_node the X axis points towards the east and Y axis points towards the north. Hence when this package receives data from the utm_odometry_node it first changes the axis as shown in the following code below. This piece of code is a callback function in this package which is called when this package receives the data from the utm_odometry_node.  
 
@@ -147,7 +148,7 @@ bool GPSOdomROSModule::GlobalToLocal(droneMsgsROS::dronePose *current)
  
 The variable map_origin has the data when the GPS started sending data. The current data is then subtracted from the map_origin data to get distances with respect to the start point. 
 
-##5. Publishing the GPS Data to Aerostack
+## 5. Publishing the GPS Data to Aerostack
 
 The translated data given by a sensor now has to be processed by a suitable module in the Aerostack. In case of the GPS data the x, y and z positions need to be given to  EKF_Module to get a better pose estimate from it. 
 
