@@ -47,7 +47,7 @@ Next figure shows a graphical notation to describe the inter-process communicati
 
 [[images/Processes.png]]
 
-###References
+### References
 
 - Arkin, R. C., Riseman, E. M., and Hansen, A. (1987): “AuRA: An Architecture for Vision- Based Robot Navigation,” proceedings of the DARPA Image Understanding Work-shop, Los Angeles, CA, February, pp. 417–413.
 
