@@ -6,7 +6,7 @@ Aerostack supports all types of ueye cameras with usb. There are ROS packages in
 1. Generating a camera calibration file 
 1. Launching the ueyecamera node
 
-##1. Installing the Ueyecamera Driver
+## 1. Installing the Ueyecamera Driver
 
 The most important thing in order to add a new camera to the stack is installing the drivers for the ueyecamera. Note that installing the ueyecamera drivers is mandatory when installing the Aerostack because without the ueyecamera drivers the Aerostack will never be build. But just in case if the ueyecamera drivers are not installed here is how it can be done. 
 
@@ -16,7 +16,7 @@ The link to download the ueyecamera can be found here
 
 The user has to install the drivers for linux. The installing instructions for installing the ueyecamera drivers is properly mentioned in a text file which comes along with the drivers. 
 
-##2. Getting the camera_id
+## 2. Getting the camera_id
 
 After installing the ueyecamera drivers, the user has to check the camera_id of the connected ueyecamera. Which can be done as follows. Open the Gnome terminal and type the command ueyecameramanager and a window will open showing all the connected cameras to the computer.
 
@@ -24,7 +24,7 @@ The figure below shows an example of the ueyecameramanager connected with one ca
 
 [[images/CameraManager.png]]
 
-##3. Generating a Suitable Config File
+## 3. Generating a Suitable Config File
 
 The config file is an important file, using which the user can define all the properties of the camera, for example the parameters like the brightness, frame rate, exposure and many more. In order to set these parameters the camera needs to be opened first. It can be done by right clicking on the available camera in the screen shown in the above figure. 
 
@@ -32,7 +32,7 @@ After opening the camera, all the camera parameters can be set as desired by the
 
 Also there are some default config files for the ueye cameras which are already there inside DRONE_STACK/Configs/drone_id. small_camera_RGB24_HUB.ini is one such config file which is already being generated with certain camera parameters. It completely depends on the user to choose as to which camera config is the best. 
 
-##4.  Generating a Camera Calibration File
+## 4.  Generating a Camera Calibration File
 
 The camera calibration file contains the necessary camera calibration data like the focal length, projection matrix etc of the camera. The camera calibration file can be generated using the ROS camera calibration package which can be found in the link below:
 
@@ -65,7 +65,7 @@ projection_matrix:
  
 Note that the format of the calibration file should be same as the above file or the ueye package in the Aerostack will fail to start. The camera calibration file has to be saved with the same camera name which is will be used by the user in the launch file to launch the camera. For example, if the name of the camera is front, the name of the calibration file has to be front.yaml. 
 
-##5. Launching the Ueyecamera Node
+## 5. Launching the Ueyecamera Node
 
 The user has to make a suitable launch file in order to launch the ueyecamera with the proper config file and the calibration file as well as with the proper camera name and camera_id. An example of such a launch file can be found below. 
 
