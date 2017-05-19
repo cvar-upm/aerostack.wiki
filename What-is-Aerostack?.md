@@ -101,7 +101,7 @@ The following list includes Aerostack contributors:
 Professors:
 - Pascual Campoy
 - Sergio Dominguez
-- Martin Molina (project administrator)
+- Martin Molina
 - Paloma de la Puente 
 
 Research assistants:
