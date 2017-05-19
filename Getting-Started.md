@@ -1,6 +1,6 @@
 This section shows with a simple example how to install Aerostack and control manually the flight of a drone. 
 
-##1. Hardware Configuration
+## 1. Hardware Configuration
 
 In this example we assume that the following hardware is used:
 
@@ -10,7 +10,7 @@ In this example we assume that the following hardware is used:
 
 [[images/ARDrone.png]]
 
-##2. Software Installation
+## 2. Software Installation
 
 Aerostack has been tested in a computer with the following software:
 
@@ -57,7 +57,7 @@ Sometimes, you will need to install new dependencies or update the old dependenc
 
 > NOTE: Be sure that you are connected to Internet when you compile Aerostack. This is because certain packages (e.g., opentld) need to be updated from remote repositories.
 
-##3. A First Flight
+## 3. A First Flight
 
 To launch and start running the system, the user has to open a new terminal and, then, perform the following tasks:
 
