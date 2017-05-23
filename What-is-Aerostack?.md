@@ -99,20 +99,19 @@ Currently, a team from the Technical University of Madrid provides support for A
 The following list includes Aerostack contributors:
 
 Professors:
-- Pascual Campoy
-- Sergio Dominguez
-- Martin Molina
-- Paloma de la Puente 
+- [Pascual Campoy](http://www.vision4uav.eu/?q=pascual)
+- [Martin Molina](https://martinmolinagonzalez.wordpress.com)
+- [Paloma de la Puente](http://www.upm.es/observatorio/vi/index.jsp?pageac=investigador.jsp&idInvestigador=12067) 
 
 Research assistants:
-- Hriday Bavle (Aerostack administrator)
+- Hriday Bavle (**Aerostack administrator**)
 - Adrian Carrio
 - Jean-François Collumeau
 - Jesus Pestana Puerta 
-- Alejandro Rodríguez Ramos
+- Alejandro Rodriguez Ramos
 - Carlos Sampedro 
-- Jose Luis Sanchez-Lopez (Aerostack administrator)
-- Ramon Suarez-Fernandez 
+- Jose Luis Sanchez-Lopez (**Aerostack Administrator**)
+- Ramon Suarez-Fernandez
 
 Software developers:
 - Jorge Martin [2013-2014]
