@@ -6,7 +6,7 @@
 
 **Components**
 * [[Aerostack Architecture]]
-* [[Process Catalogue]]
+* [[Catalog of Available Processes]]
 * [[Human Machine Interface]]
 * [[TML Language]]
 
