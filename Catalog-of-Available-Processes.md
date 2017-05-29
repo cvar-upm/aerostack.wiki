@@ -1,6 +1,6 @@
-This catalog shows the available processes provided by Aerostack organized according to desired robot capabilities. The catalog also shows the launcher and the system corresponding to each process.
+This catalog shows the available processes provided by Aerostack organized according to robot capabilities. The catalog also shows the launcher and the system corresponding to each process. In order to have a desired capability for a particular robot, the developer must select the launchers of processes described in this page.
 
-#### Capability: Operation with an aerial platform
+### Capability: Operation with an aerial platform
 
 **Option: Operation with Parrot AR Drone 2.0**
 
@@ -21,37 +21,35 @@ This option also requires the launcher:
 | Simulator | Simulation system	| SimulatorRvizROSModule.launch	|
 
 
-#### Capability: Aruco visual markers recognition
+### Capability: Aruco visual markers recognition
 
 | Process |  System | Launcher  |
 | :-------| :------- | :-------- |
 | Aruco eye | Feature extraction | droneArucoEyeROSModule.launch |
 
-#### Capability: Self-localization
+### Capability: Self-localization
 
 **Option: Self-localization by Aruco visual markers**
 
 Required capability: **Aruco visual markers recognition**
 
 | Process | System | Launcher  |
-
 | :-------| :------- | :-------- |
 | Visual markers localizer | Situation awareness	|droneVisualMarkersLocalizerROSModule.launch	|
 | Obstacle detector visual marks	|Situation awareness	|droneObstacleProcessor2dVisualMarksROSModule.launch	|
 | Obstacle distance calculator | Situation awareness	|droneObstacleDistanceCalculationROSModule.launch	|
 | Self localizer | Situation awareness	|droneEKFStateEstimatorROSModule.launch	|
 
-#### Capability: Setpoint-based flight control
+### Capability: Setpoint-based flight control
 
 Required capability: **Self-localization**
 
 | Process | System |  Launcher  |
-
 | :-------| :------- | :-------- |
 |	Basic actions controller |	Motor system	|	droneMidLevelAutopilotROSModule.launch	|
 |	Trajectory controller	|	Motor system	|	droneTrajectoryControllerROSModule.launch	|
 
-#### Capability: Vision-based flight control
+### Capability: Vision-based flight control
 
 | Process | System |  Launcher  |
 | :-------| :------- | :-------- |
@@ -75,7 +73,7 @@ to the folder in the home directory:
 
 `.ros/camera_info/` 
 
-#### Capability: Path planning
+### Capability: Path planning
 
 Required capability: **Setpoint-based flight control**
 
@@ -84,7 +82,7 @@ Required capability: **Setpoint-based flight control**
 |	Trajectory planner	|	Planning system	|	droneTrajectoryPlanner2dROSModule.launch	|
 |	Yaw commander	|	Planning system	|	droneYawCommanderROSModule.launch	|
 
-#### Capability: Action execution
+### Capability: Action execution
 
 Required capabilities: **Path planning**, **Setpoint-based flight control**, **Vision-based flight control**
 
@@ -102,7 +100,7 @@ Required capabilities: **Path planning**, **Setpoint-based flight control**, **V
 |	Manager of actions	|	Executive system	|	droneManagerOfActionsROSModule.launch	|
 |	Action monitor	|	Supervision system|	action_monitor_process.launch	|
 
-#### Capability: Mission plan interpretation
+### Capability: Mission plan interpretation
 
 **Option: Mission schedule processor**
 
@@ -121,7 +119,7 @@ Required features: **Action execution (Option: Execution of advanced actions)**
 |	Mission planner	| Planning system	|	task_based_mission_planner_process.launch	|
 |	Action specialist	|	Planning system	|	action_specialist_process.launch	|
 
-#### Capability: User interface of ground control station
+### Capability: User interface of ground control station
 
 **Option: Alphanumeric user interface**
 
@@ -152,13 +150,15 @@ Required launcher:
 | :-------| :------- | :-------- |
 |		Leap motion	|Ground control station 	|	droneLeapMotionDroneControlUserInterfaceROSModule.launch	|
 
-#### Capability: Swarm Coordination
+### Capability: Swarm Coordination
 
 | Process | System |  Launcher  |
 | :-------| :------- | :-------- |
 |		Communication manager	| Communication system	|	droneCommunicationManagerROSModule.launch	|
 
-#### Capability: Process monitoring (always required)
+### Capability: Process monitoring
+
+This capability must be always active.
 
 |  Process | System | Launcher  |
 | :-------| :------- | :-------- |
