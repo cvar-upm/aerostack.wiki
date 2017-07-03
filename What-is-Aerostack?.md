@@ -42,7 +42,7 @@ The main operational features of Aerostack are the following:
 
 The key characteristic of Aerostack is modularity. This allows to create independent modules with specific functionalities which can be exploited once connected to the rest of the architecture. This modularity allows the individual testing of modules, easing the project progress. Also, understanding the modules as input-output systems permits to test in simulation the compatibility of their interfaces with the full system instance at hand.
 
-The framework uses the Robot Operating System (ROS), a worldwide used API that eases the management of communication between the software modules of our system. The framework is fully compatible with the last ROS version (ROS Indigo) and its new building tool Catkin. The framework modules were programmed in C++ and Python. 
+The framework uses the Robot Operating System (ROS) that eases the management of communication between the software modules of our system. The framework modules are programmed in C++ and Python. 
 
 In general, the ROS communication interface has been separated from the main functionality of the modules by means of wrappers. The compatibility with various quadrotor platforms is achieved thanks to the modularity requirement. Since each module is defined by its interface, different platforms can be used with the only requirement of respecting the specified interface. However, if a platform is heterogeneous with respect to every supported platform (i.e. it uses different sensors), the developer can leverage from the modularity requirement to minimize the required work of interfacing it with the rest of the architecture. To achieve this goal, the interface between modules has been specified and each robot agent uses its own configuration files. Each module can be executed in an on-board computer or in ground computers. However, all the computers have to be connected in a local area network (LAN) or in a wireless local area network (WLAN). 
 
@@ -102,7 +102,7 @@ Aerostack administrators:
 - Jose Luis Sanchez-Lopez
 - Hriday Bavle
 
-Professors:
+Research professors:
 - [Pascual Campoy](http://www.vision4uav.eu/?q=pascual)
 - [Martin Molina](https://martinmolinagonzalez.wordpress.com)
 - [Paloma de la Puente](http://www.upm.es/observatorio/vi/index.jsp?pageac=investigador.jsp&idInvestigador=12067) 
