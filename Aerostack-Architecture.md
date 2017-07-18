@@ -31,7 +31,7 @@ The computational support of a process is designed as an atomic executable unit 
 
 Processes are grouped in systems. A system is a complex module that includes a set of interconnected processes that provides a common functionality. The idea of system is also similar to the concept of functional block (composite block) used in SysML, with input/output ports.
 
-To consult the available processes provided by Aerostack, consult the following catalogue:
+To consult the available processes provided by Aerostack, consult the following catalog:
 
 - [[Catalog of Available Processes]]
 
