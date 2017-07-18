@@ -4,7 +4,7 @@ Aerostack has been used for building autonomous aerial systems in complex and dy
 
 ### Multipurpose software framework
 
-Aerostack is versatile for building different system configurations with various degrees of autonomy.
+Aerostack is versatile for building different system configurations with various degrees of autonomy:
 
 - **From teleoperation to autonomous flight**. Aerostack can be used for teleoperation flights but it can also be used, for example, for building fully autonomous vision-based aerial systems.
 
@@ -22,8 +22,6 @@ Aerostack is versatile for building different system configurations with various
 
 ### Operational features
 
-
-
 The main operational features of Aerostack are the following:
 
 - **Library of components for aerial robotics**. Aerostack provides a library of software components for aerial robotics programmed in C++ and Python. The components are flight-proven and ready to use and the library is open to add new components. 
@@ -34,31 +32,19 @@ The main operational features of Aerostack are the following:
 
 - **Open source**. License GPL v3.
 
-- **Partial validation**. Capability of running simulations to validate parts of the developed architectures.
-
 - **Reusable components**. Aerostack uses ROS as the middleware, but we divided all the functionalities into non-ROS libraries and ROS-nodes. That means, all the functionalities and algorithm cores are coded without ROS, in a pure C++ or Python style.
 
 [[images/BlocksDiagram.png]]
 
-In general, the ROS communication interface has been separated from the main functionality of the modules by means of wrappers. The compatibility with various quadrotor platforms is achieved thanks to the modularity requirement. Since each module is defined by its interface, different platforms can be used with the only requirement of respecting the specified interface. However, if a platform is heterogeneous with respect to every supported platform (i.e. it uses different sensors), the developer can leverage from the modularity requirement to minimize the required work of interfacing it with the rest of the architecture. To achieve this goal, the interface between modules has been specified and each robot agent uses its own configuration files. Each module can be executed in an on-board computer or in ground computers. However, all the computers have to be connected in a local area network (LAN) or in a wireless local area network (WLAN). 
-
 ### Experience of Use
 
-Aerostack is fully operative, validated by simulations and real flight tests for four different types of hardware platforms. Aerostack has been validated to operate with a single drone or with swarms (up to five drones).
+Aerostack is fully operative, validated by simulations and real flight tests for different types of hardware platforms. Aerostack has been used as a tool in the following situations:
 
-Aerostack has been used from its first pre-release, in the development of different projects (e.g., infrastructure inspection, air quality analysis, etc.) and UAS competitions such as IMAV 2013, and IARC 2014, with successful results. 
+- Develop new applications in aerial robotics in problems such as infrastructure/surface inspection and air quality analysis.
+- Create and test new methods in aerial robotics such as the following: using computer vision to track any object with an autonomous UAS, using a coordinator to accomplish high-level missions requested by the user with an autonomous swarm of UAS, experimenting with Natural User Interfaces for Human-Drone Interaction using hand gestures, speech, body movements and visual cues, etc.
+- Participate in UAS competitions such as IMAV 2013, and IARC 2014, IMAV 2016 with successful results. 
 
-In addition, Aerostack has been employed in shows and exhibitions for both general and specialized public, highlighting the European Night of the Researchers which was attended by more than 400 people.
-
-Aerostack has been also used as the main framework for other research works such as:
- 
-- Using computer vision to track any object with an autonomous UAS.
-
-- Using a coordinator to accomplish high-level missions requested by the user with an autonomous swarm of UAS.
-
-- Experimenting with Natural User Interfaces for Human-Drone Interaction using hand gestures, speech, body movements and visual cues.
-
-### Examples of Applications
+### Types of Applications
 
 Developers can use Aerostack to fly UAV platforms in the following way:
 
@@ -86,7 +72,7 @@ Developers who are familiar with software programming (e.g., C++ language) can u
 
 The main kernel of Aerostack was initially created and pre-released in 2013 by Vision4UAV (Technical University of Madrid - Spain) based on the experience of this group in aerial robotics and computer vision during more than 20 years. It was firstly introduced and demonstrated during the participation of Vision4UAV in the 2013 International Micro Air Vehicle Indoor Flight Competition [IMAV2013](http://www.imav2013.org/ "2013 International Micro Air Vehicle Indoor Flight Competition") (Toulouse, France). 
 
-In 2015, with the contribution of other members of the Technical University of Madrid from the Department of Artificial Intelligence, the software was redesigned and extended to create the present version with the name of Aerostack. This new version was the evolution of the previous one from the control-oriented architecture to an intelligent, cognitive and social oriented architecture. The first release of Aerostack, as a mature documented product, was in June 2016.
+In 2015, with the contribution of other members of the Technical University of Madrid from the Department of Artificial Intelligence, the software was redesigned and extended to create the present version with the name of Aerostack (AErial RObotics STACK). This new version was the evolution from a previous control-oriented architecture to a more structured multi-layered architecture following hybrid paradigms (e.g., with deliberative and reactive layers) and social coordination. The first release of Aerostack (Version 1.0, Gregal distribution), as a mature documented product, was in June 2016.
 
 Currently, a team from the Technical University of Madrid provides support for Aerostack. You can contact the team support at the following address:
 
