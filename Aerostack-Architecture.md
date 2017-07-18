@@ -33,7 +33,7 @@ Processes are grouped in systems. A system is a complex module that includes a s
 
 To consult the available processes provided by Aerostack, consult the following catalogue:
 
-- [[Process Catalogue]]
+- [[Catalog of Available Processes]]
 
 ### Inter-Process Communication
 
