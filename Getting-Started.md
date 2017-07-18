@@ -20,8 +20,8 @@ Aerostack has been tested in a computer with the following software:
 
 However Aerostack should also work on any other mainstream Linux distributions. The code requires a compiler that is compatible with the C++11 standard. 
 
-Aerostack requires some additional libraries like boost and ncurses (among others), as well as some ROS packages dependencies like: ardrone_autonomy, opencv2, roscpp, image_transport, sensor_msgs and std_srvs (among others).
-All the dependencies will be automatically installed during the installation.
+Aerostack requires additional libraries like: boost and ncurses (among others). Aerostack has ROS packages dependencies like: ardrone_autonomy, opencv2, roscpp, image_transport, sensor_msgs and std_srvs (among others).
+All the dependencies are automatically installed during the installation process.
 
 The installation follows the same steps needed usually to compile a self-contained ROS stack:
 
