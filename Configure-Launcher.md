@@ -1,4 +1,6 @@
-To configure a launcher of a mission, it is necessary to select a particular set of Aerostack processes. Each basic functionality (e.g., recognize ArUco visual markers, self-localization, mission planning, etc.) is provided by a set of processes. To configure the launcher, perform the following steps.
+The launcher is a file that specifies the set of processes that will be executed for a particular aerial robot system and and a specific mission to be done.
+
+To configure a launcher, it is necessary to select a particular set of Aerostack processes. Each basic functionality (e.g., recognize ArUco visual markers, self-localization, mission planning, etc.) is provided by a set of processes. To configure the launcher, perform the following steps.
 
 Go to the folder that contains examples of launchers. This folder includes .sh files that launch sets of processes for different architecture configurations:
 
