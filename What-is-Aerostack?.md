@@ -1,12 +1,14 @@
 Aerostack is a software framework that helps developers design and build the control architecture of aerial robotic systems, integrating multiple heterogeneous computational solutions (e.g., computer vision algorithms, motion controllers, self localization and mapping methods, planning algorithms, etc.). 
 
-Aerostack has been used for building autonomous aerial systems in complex and dynamic environments and it has also been proved to be a useful research tool for aerial robotics to test new methods. Aerostack was created to be available for communities of researchers and developers and it is currently an active open-source project (with license GPL) with periodic software releases. 
+Aerostack is is useful for building autonomous aerial systems in complex and dynamic environments and it is also a useful research tool for aerial robotics to test new algorithms and architectures.
+
+Aerostack was created to be available for communities of researchers and developers and it is currently an active open-source project (with license GPL) with periodic software releases. 
 
 ### Multipurpose software framework
 
 Aerostack is versatile for building different system configurations with various degrees of autonomy:
 
-- **From teleoperation to autonomous flight**. Aerostack can be used for teleoperation flights but it can also be used, for example, for building fully autonomous vision-based aerial systems.
+- **From teleoperation to autonomous flight**. Aerostack can be used for teleoperation flights (with manual control) but it can also be used for building autonomous robot systems to perform aerial missions without operator assistance.
 
 - **Single robots or multi-robot systems**. Aerostack can be used to fly a swarm of heterogeneous drones to perform multi-aerial-robot missions. It has been validated to operate with up to five drones simultaneously.
 
@@ -24,9 +26,9 @@ Aerostack is versatile for building different system configurations with various
 
 The main operational features of Aerostack are the following:
 
-- **Library of components for aerial robotics**. Aerostack provides a library of software components for aerial robotics programmed in C++ and Python. The components are flight-proven and ready to use and the library is open to add new components. 
+- **Library of software components for aerial robotics**. Aerostack provides a library of software components for aerial robotics programmed in C++ and Python. The components are flight-proven and ready to use and the library is open to add new components. For example, these components use general algorithms of aerial robotics for motion control, feature extraction (e.g., with computer vision algorithms), self localization and mapping, motion planning, etc.
 
-- **Compositional modeling**. Aerostack also provides an architectural pattern with a combination scheme, based on the composition of configurable building blocks, to develop different specific architectures. 
+- **Compositional modeling**. Aerostack provides an architectural pattern with a combination scheme, based on the composition of configurable building blocks, to develop different specific architectures. 
 
 - **Distributed processing**. Distributed processing is supported by the middleware ROS (Robot Operating System). Each software component can be executed in an on-board computer or in ground computers connected in a local area network (LAN) or in a wireless local area network (WLAN), communicated using ROS.
 
@@ -38,7 +40,7 @@ The main operational features of Aerostack are the following:
 
 ### Experience of Use
 
-Aerostack is fully operative, validated by simulations and real flight tests for different types of hardware platforms. Aerostack has been used as a tool in the following situations:
+Aerostack is fully operative, validated by real flight tests and simulations for different types of hardware platforms. Aerostack has been used as a tool in the following situations:
 
 - Develop new applications in aerial robotics in problems such as infrastructure/surface inspection and air quality analysis.
 - Create and test new methods in aerial robotics such as the following: using computer vision to track any object with an autonomous UAS, using a coordinator to accomplish high-level missions requested by the user with an autonomous swarm of UAS, experimenting with Natural User Interfaces for Human-Drone Interaction using hand gestures, speech, body movements and visual cues, etc.
