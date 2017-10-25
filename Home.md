@@ -6,4 +6,4 @@
 
 <p align="center">[[images/CoverPage.png]]</p>
 
-[Aerostack wiki as PDF file]([[images/wiki_aerostack_gregale.pdf]])
+[Aerostack wiki as PDF file](https://github.com/Vision4UAV/Aerostack.wiki.git/images/wiki_aerostack_gregale.pdf)
