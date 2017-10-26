@@ -15,7 +15,7 @@ The size of the map is defined in `configFile.xml`. For example:
 
 The `<dimensions>` parameter specifies the size (x, y) in meters of the perimeter of the flight zone. The `<initPoint>` specifies where the origin to the perimeter of the map will be. This parameter can be set in any value and has to be taken into account when placing the obstacles in the map. In this example the map size is 4m x 6m and the init point is set to (0,0).
 
-[[images/MapDimensions.png]]
+[[Files/MapDimensions.png]]
 
 ### 2.Defining the Take-off Point
 
@@ -160,7 +160,7 @@ This example uses three poles as known obstacles to navigate through and avoid. 
 
 Where the desired location of the obstacles is (3.0,2.0), (1.0,2.0) and (2.0, 5.0).
 
-[[images/MapObstacles.png]]
+[[Files/MapObstacles.png]]
 
 **4.1 Visual Markers for Landmarks (for Self-Localization)**
 
@@ -218,4 +218,4 @@ For this purpose, run the following command:
 
 It should presents a 3D image similar to this:
 
-[[images/MapComplete.png]]
+[[Files/MapComplete.png]]
