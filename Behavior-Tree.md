@@ -8,7 +8,7 @@ A behavior tree is defined by a hierarchy of nodes. During the execution of a be
 
 Leaf nodes are used to execute simple actions. The types of leaf nodes are the following:
 
-- **Behavior**: A behavior node specifies a particular behavior that Aerostack can execute, such as TAKE_OFF, LAND or GO_TO_POINT. It succeeds if the goal of the behavior is correctly accomplished, otherwise it fails. There's two types of behaviors the operator can choose from: recurrent and non-recurrent behaviors. The latest are those that have ending conditions, such as TAKE_OFF, which ends when the drone has reached a certain height. Recurrent behaviors will not stop their execution unless the operator demands it by creating a node which deactivates said behavior.
+- **Behavior**: A behavior node specifies a particular behavior that Aerostack can execute, such as TAKE_OFF, LAND or GO_TO_POINT. It succeeds if the goal of the behavior is correctly accomplished, otherwise it fails. There's two types of behaviors the operator can choose from: recurrent and non-recurrent behaviors. The latest are those that have ending conditions, such as TAKE_OFF, which ends when the drone has reached a certain height. Recurrent behaviors will not stop their execution unless the operator demands it by creating a node which deactivates said behavior. To know the available list of behaviors, consult the following link: [[catalog of behaviors]].
 
 - **Add belief**: This node adds a belief expression to the belief memory. It succeeds if the belief is correctly added, otherwise fails.
 
