@@ -112,7 +112,7 @@ Each event handler describes how to react to a particular event, while the missi
 
 To know the available behaviors the robot can perform, consult the following list:
 
-- [Catalog of Behaviors]
+- [[Catalog of Behaviors]]
 
 ## Publication
 
