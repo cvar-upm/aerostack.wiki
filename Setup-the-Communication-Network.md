@@ -7,7 +7,7 @@ Then, follow these steps.
 
 Configure a LAN network connection to communicate ground stations with the rest using ROS. The following image shows one of the used configurations: 
 
-<p align="center">[[images/ROSNetworkConfig.png]]</p>
+<p align="center">[[Files/ROSNetworkConfig.png]]</p>
 
 Edit the hosts file, all the computers in the network have to be included in it. The IPs have to be the same that is specified in the configuration of each computer's ROS_NETWORK configuration. To edit the hosts file, run: 
 
