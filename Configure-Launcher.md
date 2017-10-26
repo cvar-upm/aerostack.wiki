@@ -21,4 +21,4 @@ roslaunch task_based_mission_planner_process task_based_mission_planner_process.
 
 To know the available functionalities and processes provided by Aerostack, see the following catalogue:
 
-- [[Catalog of Available Processes]] 
+- [[Catalog of Processes]] 
