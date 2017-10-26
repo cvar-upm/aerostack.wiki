@@ -8,15 +8,15 @@ In this example we assume that the following hardware is used:
 
 - A computer with wifi connection.
 
-[[images/ARDrone.png]]
+[[Files/ARDrone.png]]
 
 ## 2. Software Installation
 
 Aerostack has been tested in a computer with the following software:
 
-- Linux operating system Ubuntu 14.04 (64 bit).
+- Linux operating system Ubuntu 16.04 (64 bit).
 
-- Robot Operating System (ROS), Jade distribution.
+- Robot Operating System (ROS), Kinetic distribution.
 
 However Aerostack should also work on any other mainstream Linux distributions. The code requires a compiler that is compatible with the C++11 standard. 
 
@@ -79,7 +79,7 @@ To launch and start running the system, the user has to open a new terminal and,
 
 Now, the installation is complete and it is possible to operate with the drone through the user interface controls (see details about the operation control in the chapter about the human machine interface).
 
-[[images/HMIGeneral.png]]
+[[Files/GUIEnvironmentViewer.png]]
 
 To stop and terminate all program executions, it is necessary to perform the following steps in the terminal console:
 
