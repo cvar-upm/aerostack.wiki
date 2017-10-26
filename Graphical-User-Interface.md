@@ -133,11 +133,9 @@ The environment viewer provides a 2D graphical representation of the environment
 
 The operator can edit the environment map by pressing the 'Edit' button. To consult more details about how to edit an environment map, please read the following page:
 
-- [How to create an environment map](https://bitbucket.org/Vision4UAV/aerostack/wiki/How%20to%20create%20an%20environment%20map)
+- [[How to create an environment map]]
 
-This window may also show information about behavior trees. This is presented when the operation mode (in the control panel) is set with the value 'guided by behavior trees'. To consult how to edit a behavior tree, please read the following page:
-
-- [How to specify mission plans with behavior trees](https://bitbucket.org/Vision4UAV/aerostack/wiki/Mission%20plans%20in%20behavior%20trees)
+This window may also show information about behavior trees. This is presented when the operation mode (in the control panel) is set with the value 'guided by behavior trees'. 
 
 ## The execution viewer
 
