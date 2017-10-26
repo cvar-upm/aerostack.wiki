@@ -1,3 +1,10 @@
+
+This catalog shows the available behaviors provided by Aerostack. They are presented according to the following categories: 
+- Motion behaviors
+- Behaviors for environment understanding
+- Behaviors for communication
+- Behaviors for data recording
+
 ## Motion behaviors
 
 **Behavior** `TAKE_OFF`
