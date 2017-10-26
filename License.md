@@ -1,6 +1,6 @@
 **Aerostack** - A Software Framework for Aerial Robotic Systems
 
-Copyright (C) 2016 Technical University of Madrid
+Copyright (C) 2017 Technical University of Madrid
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
@@ -12,7 +12,7 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 You are using this software at your own risk. The authors decline any responsibility for personal injuries and/or property damage.
 
-Some drones supported by this framework ARE NOT TOYS. Even operation by expert users might cause SERIOUS INJURIES to people around. So, please consider flying in a properly screened or isolated flight area.
+Some drones supported by this framework ARE NOT TOYS. Even operation by expert users might cause SERIOUS INJURIES to people around. So, please be sure that you fly in a properly screened or isolated flight area.
 
 ## Third-Party Libraries
 
