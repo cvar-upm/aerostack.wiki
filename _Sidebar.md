@@ -3,7 +3,6 @@
 * [[Getting Started]]
 * [[License]]
 * [[List of distributions]]
-* [[Aerostack Virtual Machine]]
 
 **Components**
 * [[Aerostack Architecture]]
