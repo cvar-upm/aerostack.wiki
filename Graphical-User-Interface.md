@@ -61,9 +61,7 @@ If the operation mode is guided by a Python mission, the area for operation comm
 
 [[Files/HMIControlPanelStartMission.png]]
 
-The operator can select a text file with the mission plan specified in Python language. Consult the following link to know how to specify a mission plan in this language:
-
-- [How to specify a mission plan in Python language](https://raw.githubusercontent.com/wiki/Vision4UAV/Aerostack/Python%20Language.md)
+The operator can select a text file with the mission plan specified in [[Python Language]] (consult the previous link to know how to specify a mission plan in this language).
 
 Once the operator starts the mission, the control panel shows the available commands. The operator can choose to perform an emergency land by pressing the "Emergency land" button or to stop the execution of the mission by pressing the "Abort mission" button but keep in mind this action will not land the robot. Pressing either one of these buttons will allow the user to select another Python mission file or to re-start the current mission.
 
@@ -73,7 +71,7 @@ Once the operator starts the mission, the control panel shows the available comm
 
 The operator can use the TML language to guide the mission execution. TML is a mission specification language designed specifically for Aerostack using a task-based approach. See the following link to know how to specify a mission in this language:
 
-- [TML language](https://bitbucket.org/Vision4UAV/aerostack/wiki/TML%20language) 
+- [[TML Language]]
 
 Follow these steps to specify the tasks of a mission:
 
@@ -105,9 +103,7 @@ When this button is pressed, it will change itself to a "Emergency land" button 
 
 [[Files/GUIControlPanelBTExecuting.png]]
 
-Consult the following link to know details about behavior trees: 
-
-- [How to specify mission plans with behavior trees](https://bitbucket.org/Vision4UAV/aerostack/wiki/Mission%20plans%20in%20behavior%20trees)
+The operator can specify a mission as a [[Behavior Tree]] (consult the previous link to know how to specify a mission plan with a behavior tree).
 
 ## The parameter viewer
 
