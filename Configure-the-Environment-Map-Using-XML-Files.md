@@ -1,4 +1,4 @@
-The environment map of the robot is specified in a series of configuration files which follow XML syntax. These files are located at `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `drone{Id}` (`{Id}` = 00, 01, 02, ...). The `Id` parameter is the identification of the drone used for the mission, which is specified in the launch file used. To change the configuration of the environment map follow these steps.
+The environment map of the robot can be specified in a series of configuration files which follow XML syntax. These files are located at `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `drone{Id}` (`{Id}` = 00, 01, 02, ...). The `Id` parameter is the identification of the drone used for the mission, which is specified in the launch file used. To change the configuration of the environment map follow these steps.
 
 ### 1.Defining the Size of the Map 
 
