@@ -6,8 +6,8 @@
 
 **Components**
 * [[Aerostack Architecture]]
-* [[Catalog of Processes]]
 * [[Graphical User Interface]]
+* [[Catalog of Behaviors]]
 
 **Mission Plan Specification**
 * [[TML Language]]
