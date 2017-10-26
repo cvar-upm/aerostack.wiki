@@ -1,4 +1,4 @@
-The operator can specify a mission using three alternative options:
+The operator can specify a mission plan using three alternative options:
 - TML language (a special-purpose language of Aerostack for mission plans).
 - Behavior tree (with a graphical editor).
 - Phyton language (with a library of functions).
