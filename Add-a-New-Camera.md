@@ -22,7 +22,7 @@ After installing the ueyecamera drivers, the user has to check the camera_id of 
 
 The figure below shows an example of the ueyecameramanager connected with one camera and with all its properties. The camera_id can then be seen under the cam ID section.
 
-[[images/CameraManager.png]]
+[[Files/CameraManager.png]]
 
 ## 3. Generating a Suitable Config File
 
