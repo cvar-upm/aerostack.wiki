@@ -1,5 +1,7 @@
 This catalog shows the available processes provided by Aerostack organized according to robot capabilities. The catalog also shows the launcher and the system corresponding to each process. In order to have a desired capability for a particular robot, the developer must select the launchers of processes described in this page.
 
+> IMPORTANT NOTE: The list of available processes of this catalog is still incomplete and needs to be updated. 
+
 ### Capability: Operation with an aerial platform
 
 **Option: Operation with Parrot AR Drone 2.0**
