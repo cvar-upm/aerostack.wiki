@@ -112,7 +112,7 @@ Each event handler describes how to react to a particular event, while the missi
 
 To know the available behaviors the robot can perform, consult the following list:
 
-- [List of Behaviors](https://bitbucket.org/Vision4UAV/aerostack/wiki/List%20of%20behaviors)
+- [Catalog of Behaviors]
 
 ## Publication
 
