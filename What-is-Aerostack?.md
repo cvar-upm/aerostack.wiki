@@ -83,8 +83,8 @@ Currently, a team from the Technical University of Madrid provides support for A
 The following list includes Aerostack contributors:
 
 Aerostack administrators:
-- Jose Luis Sanchez-Lopez
 - Hriday Bavle
+- Alberto Camporredondo
 
 Research professors:
 - [Pascual Campoy](http://www.vision4uav.eu/?q=pascual)
@@ -97,6 +97,7 @@ Research assistants:
 - Jesus Pestana Puerta 
 - Alejandro Rodriguez Ramos
 - Carlos Sampedro 
+- Jose Luis Sanchez-Lopez
 - Ramon Suarez-Fernandez
 
 Software developers:
