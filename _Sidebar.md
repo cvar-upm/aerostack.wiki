@@ -8,7 +8,7 @@
 **Components**
 * [[Aerostack Architecture]]
 * [[Catalog of Available Processes]]
-* [[Human Machine Interface]]
+* [[Graphical User Interface]]
 * [[TML Language]]
 
 **Tutorials** [Beginners]
