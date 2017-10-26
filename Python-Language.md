@@ -1,6 +1,6 @@
 The operator can specify the tasks of a mission using Python language (based on Python 2) using certain predefined functions for mission plan execution. To be used by Aerostack, the specification must follow certain conventions that are explained below.
 
-## 1. Hello World
+### 1. Hello World
 
 The most basic mission one can perform is the following:
 
@@ -11,7 +11,7 @@ def runMission():
 
 As you can observe, this file only contains a function definition. The function `runMission()` is a special function that will get executed when the mission is started. This mission simply prints 'Hello World!' on the console, but nothing else.
 
-## 2. Simplest working example
+### 2. Simplest working example
 
 The simplest mission one can do with the robot (taking off and landing) is the following:
 
@@ -27,7 +27,7 @@ As you can see, for this example it is necessary to import the `executive_engine
 
 - [List of Behaviors](https://bitbucket.org/Vision4UAV/aerostack/wiki/List%20of%20behaviors)
 
-## 3. Recurrent behaviors
+### 3. Recurrent behaviors
 
 Recurrent behaviors don't terminate until they are inhibited, so they mustn't be executed with the function `executeBehavior()`, or they will block the program with and endless loop. In order to activate a behavior without waiting for its termination, the function `activateBehavior()` is provided. To inhibit a recurrent behavior, use the function `inhibitBehavior()`.
 
@@ -44,7 +44,7 @@ def runMission():
 ```
 
 
-## 4. Accessing the belief memory
+### 4. Accessing the belief memory
 
 In order to add and remove beliefs from the belief memory the functions `addBelief()` and `removeBelief()` are provided.
 To consult the belief memory, two functions are provided: `consultBelief()` and `trueBelief()`. The latter simply returns true or false, while the first returns a boolean and a dictionary with the variables unified if it was successful.
@@ -68,7 +68,7 @@ def runMission():
 ```
 
 
-## 5. Complete example
+### 5. Complete example
 
 This example is a complete specification of a mission in Python language.
 
