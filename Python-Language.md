@@ -25,7 +25,7 @@ def runMission():
 
 As you can see, for this example it is necessary to import the `executive_engine_api` package in order to use its `executeBehavior()` function. This function executes any behavior and waits for it to complete. It returns a string with the termination status. The available behaviors can be found here:
 
-- [List of Behaviors](https://bitbucket.org/Vision4UAV/aerostack/wiki/List%20of%20behaviors)
+- [[Catalog of behaviors]]
 
 ### 3. Recurrent behaviors
 
