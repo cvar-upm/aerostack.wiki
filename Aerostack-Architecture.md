@@ -35,7 +35,7 @@ Aerostack provides a library of reusable processes for aerial robotics. The libr
 
 To consult the available processes provided by Aerostack, consult the following catalog:
 
-- [[Catalog of Available Processes]]
+- [[Catalog of Processes]]
 
 ### References
 
