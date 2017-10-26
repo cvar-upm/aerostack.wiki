@@ -9,8 +9,10 @@
 * [[Aerostack Architecture]]
 * [[Catalog of Available Processes]]
 * [[Graphical User Interface]]
+
+**Mission Plan Specification**
 * [[TML Language]]
-* [[Mission Plan in Python Language]]
+* [[Python Language]]
 
 **Tutorials** [Beginners]
 * Prepare the Mission:
