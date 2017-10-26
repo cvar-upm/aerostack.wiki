@@ -6,7 +6,7 @@
 
 **Components**
 * [[Aerostack Architecture]]
-* [[Catalog of Available Processes]]
+* [[Catalog of Processes]]
 * [[Graphical User Interface]]
 
 **Mission Plan Specification**
