@@ -1,4 +1,4 @@
-In the following link you can download a Virtual Machine (Virtual Box VM) with Aerostack installed: https://drive.google.com/open?id=0BziAte9fn_WzQk41cTJaYk85dlE
+In the following link you can download a Virtual Machine (Virtual Box VM) with Aerostack 1.0 (Gregale) installed: https://drive.google.com/open?id=0BziAte9fn_WzQk41cTJaYk85dlE
 
 Features:
 - Architecture: x64
