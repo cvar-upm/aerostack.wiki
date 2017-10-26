@@ -18,5 +18,5 @@ $ cd ${AEROSTACK_STACK}/launchers
 $ ./ardrone_basic.sh
 ```
 
-Then you can use the human machine interface to start the mission (see [[Human Machine Interface]]). The AR Drone will execute the mission defined in the config files.
+Then you can use the human machine interface to start the mission (see [[Graphical User Interface]]). The AR Drone will execute the mission defined in the config files.
 
