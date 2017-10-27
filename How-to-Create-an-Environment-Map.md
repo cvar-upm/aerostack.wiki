@@ -48,4 +48,4 @@ To use the map in a mission, just press the button 'Accept', and the configurati
 
 This is a video example:
 
-[[Files/VideoMapConfiguration.mp4]]
+- [Example video](https://raw.githubusercontent.com/wiki/Vision4UAV/Aerostack/images/VideoMapConfiguration.mp4)
