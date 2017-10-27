@@ -46,6 +46,8 @@ The map creation tool allows the user to save a file with all the current inform
 
 To use the map in a mission, just press the button 'Accept', and the configuration files will be overwritten. In addition, the program will ask the user to restart Aerostack to make the changes available to use.
 
-This is a video example:
+## Example
+
+Here you can download a video showing an example of map environment configuration:
 
 - [Example video](https://raw.githubusercontent.com/wiki/Vision4UAV/Aerostack/Files/VideoMapConfiguration.mp4)
