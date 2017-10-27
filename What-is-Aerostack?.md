@@ -115,6 +115,7 @@ Software developers:
 - Guillermo de Fermín [2016-2017]
 - Alberto Camporredondo [2016-2017]
 - Carlos Valencia [2016-2017]
+- Pedro Frau Amar [2017]
 - Jorge Pascual [2017]
 - Rafael Artiñano [2017]
 - Daniel Rabasco [2017]
