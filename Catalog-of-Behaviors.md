@@ -2,8 +2,6 @@
 This catalog shows the available behaviors provided by Aerostack. They are presented according to the following categories: 
 - Motion behaviors
 - Behaviors for environment understanding
-- Behaviors for communication
-- Behaviors for data recording
 
 ## Motion behaviors
 
@@ -86,40 +84,3 @@ The robot checks if a condition is satisfied. The result is true if the conditio
 | OBSTACLE_DISTANCE |number|OBSTACLE_DISTANCE: 0.5| Not implemented yet|	
 | VOICE_COMMAND|text|VOICE_COMMAND: "land"| Not implemented yet|
 
-
-## Behaviors for communication
-
-
-**Behavior** `NOTIFY_OPERATOR`
-
-The robot sends a message to be received by the operator. **Type:** goal-based behavior.
-
-| Arguments    |   Format  |  Example |  Comments | 
-| :-----------| :---------| :--------|:--------|
-| MESSAGE |text| MESSAGE: "hello world"|Not implemented yet|	
-
-**Behavior** `REQUEST_OPERATOR_ASSISTANCE`
-
-This behavior presents (e.g., through a pop-up window) a text message and a list of suggested behaviors to execute. The operator selects one of the options and the system executes the selected behavior. Then, the system presents again the same window until the operator selects the option "continue mission" or "cancel mission". If the operator does not select any behavior, the system continue the mission after waiting a number of seconds. **Type:** goal-based behavior.
-
-| Arguments    |   Format  |  Example |  Comments | 
-| :-----------| :---------| :--------|:--------|
-| MESSAGE |text| MESSAGE: "hello world"|Not implemented yet|
-| BEHAVIORS |list of behaviors| |Not implemented yet|
-
-
-**Behavior** `REQUEST_OPERATOR_OBJECT_IMAGE`
-
-The robot asks the operator to mark with the mouse a rectangle to select a partial image on a window corresponding to an object. **Type:** goal-based behavior.
-
-## Behaviors for data recording
-
-**Behavior** `RECORD_IMAGE_CLASSSIFICATION`
-
-This behavior stores the current category detected in the image. The category can be stored in the belief memory together with the pose of the drone using for example the following predicates: 
-
-object(o101, hole)
-observedFromPosition(o101, (2,3,4))
-image(o101, image101.png).
-
-If the image has several categories, all the categories are stored. Once the category is stored, it is important not to repeat the classification to avoid asking the operator again about the same category.
