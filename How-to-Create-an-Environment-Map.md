@@ -45,3 +45,7 @@ Whenever you choose to restart Aerostack the latest map exported to the Aerostac
 The map creation tool allows the user to save a file with all the current information of the map by pressing the 'Export' button. Likewise, the 'Import' button allows the user to select a file created by the tool in order to load a map created earlier.
 
 To use the map in a mission, just press the button 'Accept', and the configuration files will be overwritten. In addition, the program will ask the user to restart Aerostack to make the changes available to use.
+
+This is a video example:
+
+[[Files/VideoMapConfiguration.mp4]]
