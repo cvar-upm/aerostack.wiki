@@ -36,7 +36,7 @@ The main operational features of Aerostack are the following:
 
 - **Reusable components**. Aerostack uses ROS as the middleware, but we divided all the functionalities into non-ROS libraries and ROS-nodes. That means, all the functionalities and algorithm cores are coded without ROS, in a pure C++ or Python style.
 
-[[images/BlocksDiagram.png]]
+[[Files/BlocksDiagram.png]]
 
 ### Experience of Use
 
