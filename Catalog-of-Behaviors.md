@@ -23,8 +23,8 @@ The robot keeps moving at a constant speed in some direction (forward, backward,
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
-| DIRECTION |{FORWARD, BACKWARD, LEFT, RIGHT}|DIRECTION: FORWARD |			
-| SPEED |number (m/sec)|SPEED: 12|
+| direction |{FORWARD, BACKWARD, LEFT, RIGHT}|direction: FORWARD |			
+| speed |number (m/sec)|speed: 12|
 
 **Behavior** `ROTATE`
 
@@ -32,8 +32,8 @@ The robot rotates some degrees in a certain axis (yaw). **Type:** goal-based beh
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|			
-| ANGLE |number (degrees)|ANGLE: 90|
-| RELATIVE_ANGLE |number (degrees)|RELATIVE_ANGLE: 90|
+| angle |number (degrees)|angle: 90|
+| relative_angle |number (degrees)|relative_angle: 90|
 
 **Behavior** `WAIT`
 
@@ -41,8 +41,8 @@ The robot keeps doing the action while waiting for timeout or seeing a certain v
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
-| TIMEOUT| number(seconds) | TIMEOUT:30 |			
-| UNTIL_OBSERVED_VISUAL_MARKER | number (visual marker id)|UNTIL_OBSERVED_VISUAL_MARKER: 1|
+| timeout| number(seconds) | timeout: 30 |			
+| until_observed_visual_marker | number (visual marker id)|until_observed_visual_marker: 1|
 
 **Behavior** `FOLLOW_OBJECT_IMAGE`
 
@@ -54,8 +54,8 @@ The vehicle goes to a given poin avoiding obstacles. The trajectory follows hori
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
-| COORDINATES |Tuple of 3 numbers x, y, z (meters)|COORDINATES: (1.23, 2, 0.5)|	
-| RELATIVE_COORDINATES |Tuple of 3 numbers x, y, z (meters)|RELATIVE_COORDINATES: (1.23, 2, 0.5)|			 
+| coordinates |Tuple of 3 numbers x, y, z (meters)|coordinates: [1.23, 2, 0.5]|	
+| relative_coordinates |Tuple of 3 numbers x, y, z (meters)|relative_coordinates: [1.23, 2, 0.5]|			 
 
 
 ## Behaviors for environment understanding
@@ -79,8 +79,8 @@ The robot checks if a condition is satisfied. The result is true if the conditio
 
 | Arguments    |   Format  |  Example |  Comments | 
 | :-----------| :---------| :--------|:--------|
-| MARKER_IS_OBSERVED |integer| MARKER_IS_OBSERVED: 3||			
-| HOVERING |Boolean (TRUE/FALSE)|HOVERING: TRUE| Not implemented yet|			 
-| OBSTACLE_DISTANCE |number|OBSTACLE_DISTANCE: 0.5| Not implemented yet|	
-| VOICE_COMMAND|text|VOICE_COMMAND: "land"| Not implemented yet|
+| marker_is_observed |integer| marker_is_observed: 3||			
+| hovering |Boolean (TRUE/FALSE)|hovering: TRUE| Not implemented yet|			 
+| obstacle_distance |number|obstacle_distance: 0.5| Not implemented yet|	
+| voice_command |text|voice_command: "land"| Not implemented yet|
 
