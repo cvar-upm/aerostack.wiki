@@ -10,9 +10,9 @@ Leaf nodes are used to execute simple actions. The types of leaf nodes are the f
 
 - **Behavior**: A behavior node specifies a particular behavior that Aerostack can execute, such as TAKE_OFF, LAND or GO_TO_POINT. To know the available list of behaviors, consult the following link: [[catalog of behaviors]]. If the behavior type is goal-based, this node succeeds when the behavior goal is accomplished. If the behavior type is recurrent, this node succeeds if the behavior is correctly initiated (or if it is correctly deactivated).
 
-- **Add belief**: This node adds a belief expression to the belief memory. It succeeds if the belief is correctly added, otherwise fails.
+- **Add belief**: This node adds a belief expression to the [[memory of beliefs]]. It succeeds if the belief is correctly added, otherwise fails.
 
-- **Remove belief**: This node removes a belief expression from the belief memory. It succeeds if the belief is correctly removed, otherwise fails.
+- **Remove belief**: This node removes a belief expression from the [[memory of beliefs]]. It succeeds if the belief is correctly removed, otherwise fails.
 
 - **Query**: A query node corresponds to a question that is verified in the [[memory of beliefs]]. The question is formulated with a belief expression with a set of predicates that, optionally, can include variables. This node succeeds if the belief expression is true, otherwise it fails. Queries are useful to help control the mission workflow. 
 
