@@ -40,7 +40,7 @@ The operator can specify a mission plan using the behavior tree editor of the gr
 
 Keep in mind the behavior trees are not saved within the Aerostack configuration files. This means that a behavior tree is not persistent between different executions of Aerostack. If the operator wants to save his progress when editing a tree or doesn't want to lose the tree he just created, he can save the tree onto a *.yaml* file using the 'Export' button. Likewise you can import any tree using the 'Import' button.
 
-The following steps describe how to create a behavior tree:
+The following steps describe how to create a behavior tree.
 
 - Change the operation mode to 'Guided by behavior trees' in the control panel. 
 
@@ -60,19 +60,39 @@ The following steps describe how to create a behavior tree:
 
 [[Files/GUIBTGuideStep4_2.png]]
 
-- When the user creates a node corresponding to a behavior, the user can write specific arguments. For example, if the user creates a node corresponding to the behavior GO_TO_POINT, the user can write the arguments in the corresponding box of the window as follows: 
-
-```
-coordinates: (5, 4.2, 0.7)
-```
-
-- In the window that lets you see and edit the behavior tree there's a space reserved to edit and see variables. They may be used alongside query nodes to have dynamic arguments. Those variables can be edited whenever the tree is not being executed. For example, the operator can create a variable called 'home' and set it to the initial robot's position coordinates with a query. Then use this variable as an argument of a GO_TO_POINT node instead of typing those coordinates. 
-
 - The operator can save the behavior tree in an external file (a *.yaml* file) by pressing the 'Export' button. Likewise, an existing external file corresponding to a mission that was previously saved, can be imported by pressing the 'Import' button. 
 
 - Finally, the user clicks 'Accept' button to exit from the edition mode and the behavior tree is ready to be executed.
 
 [[Files/GUIBTGuideStep5.png]]
+
+## Arguments, belief expressions and variables
+
+When the user creates a node corresponding to a behavior, the user can write specific arguments. For example, if the user creates a node corresponding to the behavior GO_TO_POINT, the user can write the arguments in the corresponding box of the window as follows: 
+
+```
+coordinates: (5, 4.2, 0.7)
+```
+
+When the user creates a node corresponding to a query, the user can write the specific belief expression. For example the user can create a query node called "Save current position" with the belief expression: 
+
+```
+position(self,(?X,?Y,?Z))
+```
+
+In this belief expression, X, Y, and Z are variables that store the coordinates corresponding to the current position. The question mark (?) indicates that such variables are substituted by the values found in the belief memory. 
+
+These variables can be used later in other behaviors or queries. For example the user can write a behavior node GO_TO_POINT with the following argument:
+
+```
+coordinates: (+X, +Y, +Z)
+```
+
+The sign plus (+) as a prefix of the variable name indicates that the variable is substituted by the value that the variable has in this moment.
+
+The GUI shows a specific window box (below the behavior tree) with the list of variables used by the behavior tree and the values. 
+
+## Complete example
 
 Here's an example of a complex mission with different types of intermediate nodes.
 
