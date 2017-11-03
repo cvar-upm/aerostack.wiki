@@ -14,7 +14,7 @@ Leaf nodes are used to execute simple actions. The types of leaf nodes are the f
 
 - **Remove belief**: This node removes a belief expression from the belief memory. It succeeds if the belief is correctly removed, otherwise fails.
 
-- **Query**: A query node corresponds to a question that is verified in the belief memory. The question is formulated with a belief expression with a set of predicates that, optionally, can include variables. This node succeeds if the belief expression is true, otherwise it fails. Queries are useful to help control the mission workflow. 
+- **Query**: A query node corresponds to a question that is verified in the [[memory of beliefs]. The question is formulated with a belief expression with a set of predicates that, optionally, can include variables. This node succeeds if the belief expression is true, otherwise it fails. Queries are useful to help control the mission workflow. 
 
 Intermediate nodes are used to control the execution of child nodes. The types of intermediate nodes are the following:
 
@@ -74,7 +74,7 @@ When the user creates a node corresponding to a behavior, the user can write spe
 coordinates: [5, 4.2, 0.7]
 ```
 
-When the user creates a node corresponding to a query, the user can write the specific belief expression. For example the user can create a query node called "Save current position" with the belief expression: 
+When the user creates a node corresponding to a query for the [[memory of beliefs]], the user can write the specific belief expression. For example the user can create a query node called "Save current position" with the belief expression: 
 
 ```
 position(self,(?X,?Y,?Z))
