@@ -7,7 +7,8 @@
 **Components**
 * [[Aerostack Architecture]]
 * [[Graphical User Interface]]
-* [[Catalog of Behaviors]]
+* [[Catalog of Behaviors]] 
+* [[Memory of Beliefs]]
 
 **Mission Plan Specification**
 * [[TML Language]]
