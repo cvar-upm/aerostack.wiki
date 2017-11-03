@@ -71,7 +71,7 @@ The following steps describe how to create a behavior tree.
 When the user creates a node corresponding to a behavior, the user can write specific arguments. For example, if the user creates a node corresponding to the behavior GO_TO_POINT, the user can write the arguments in the corresponding box of the window as follows: 
 
 ```
-coordinates: (5, 4.2, 0.7)
+coordinates: [5, 4.2, 0.7]
 ```
 
 When the user creates a node corresponding to a query, the user can write the specific belief expression. For example the user can create a query node called "Save current position" with the belief expression: 
@@ -85,7 +85,7 @@ In this belief expression, X, Y, and Z are variables that store the coordinates 
 These variables can be used later in other behaviors or queries. For example the user can write a behavior node GO_TO_POINT with the following argument:
 
 ```
-coordinates: (+X, +Y, +Z)
+coordinates: [+X, +Y, +Z]
 ```
 
 The sign plus (+) as a prefix of the variable name indicates that the variable is substituted by the value that the variable has in this moment.
