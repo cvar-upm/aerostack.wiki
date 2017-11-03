@@ -8,7 +8,7 @@ A behavior tree is defined by a hierarchy of nodes. During the execution of a be
 
 Leaf nodes are used to execute simple actions. The types of leaf nodes are the following:
 
-- **Behavior**: A behavior node specifies a particular behavior that Aerostack can execute, such as TAKE_OFF, LAND or GO_TO_POINT. It succeeds if the goal of the behavior is correctly accomplished, otherwise it fails. There's two types of behaviors the operator can choose from: recurrent and non-recurrent behaviors. The latest are those that have ending conditions, such as TAKE_OFF, which ends when the drone has reached a certain height. Recurrent behaviors will not stop their execution unless the operator demands it by creating a node which deactivates said behavior. To know the available list of behaviors, consult the following link: [[catalog of behaviors]].
+- **Behavior**: A behavior node specifies a particular behavior that Aerostack can execute, such as TAKE_OFF, LAND or GO_TO_POINT. To know the available list of behaviors, consult the following link: [[catalog of behaviors]]. If the behavior type is goal-based, this node succeeds when the behavior goal is accomplished. If the behavior type is recurrent, this node succeeds if the behavior is correctly initiated (or if it is correctly deactivated).
 
 - **Add belief**: This node adds a belief expression to the belief memory. It succeeds if the belief is correctly added, otherwise fails.
 
@@ -32,17 +32,13 @@ Intermediate nodes are used to control the execution of child nodes. The types o
 
 - **Succeeder**: This node executes its child node and, no matter what is the result of the execution, it always succeeds. 
 
-Below the widget that lets you see and edit the Behavior Tree there's a space reserved to edit and see the current variables. Those variables are not beliefs and can be edited whenever the tree is not being executed. They are commonly used alongside query nodes to have dynamic arguments. 
-
-For example, the operator can create a variable called 'home' and set it to the initial robot's position coordinates with a query. Then use this variable as an argument of a GO_TO_POINT node instead of typing those coordinates. 
-
-## Editing a Behavior tree
+## Editing a behavior tree
 
 The operator can specify a mission plan using the behavior tree editor of the graphical user interface of Aerostack. Details about the graphical user interface can be consulted here:
 
 - [[Graphical user interface]]
 
-Keep in mind the Behavior Trees are not saved within the Aerostack configuration files. This means that a Behavior Tree is not persistent between different executions of Aerostack. If the operator wants to save his progress when editing a tree or doesn't want to lose the tree he just created, he can save the tree onto a *.yaml* file using the 'Export' button. Likewise you can import any tree using the 'Import' button.
+Keep in mind the behavior trees are not saved within the Aerostack configuration files. This means that a behavior tree is not persistent between different executions of Aerostack. If the operator wants to save his progress when editing a tree or doesn't want to lose the tree he just created, he can save the tree onto a *.yaml* file using the 'Export' button. Likewise you can import any tree using the 'Import' button.
 
 The following steps describe how to create a behavior tree:
 
@@ -64,12 +60,20 @@ The following steps describe how to create a behavior tree:
 
 [[Files/GUIBTGuideStep4_2.png]]
 
+- When the user creates a node corresponding to a behavior, the user can write specific arguments. For example, if the user creates a node corresponding to the behavior GO_TO_POINT, the user can write the arguments in the corresponding box of the window as follows: 
+
+```
+coordinates: (5, 4.2, 0.7)
+```
+
+- In the window that lets you see and edit the behavior tree there's a space reserved to edit and see variables. They may be used alongside query nodes to have dynamic arguments. Those variables can be edited whenever the tree is not being executed. For example, the operator can create a variable called 'home' and set it to the initial robot's position coordinates with a query. Then use this variable as an argument of a GO_TO_POINT node instead of typing those coordinates. 
+
 - The operator can save the behavior tree in an external file (a *.yaml* file) by pressing the 'Export' button. Likewise, an existing external file corresponding to a mission that was previously saved, can be imported by pressing the 'Import' button. 
 
 - Finally, the user clicks 'Accept' button to exit from the edition mode and the behavior tree is ready to be executed.
 
 [[Files/GUIBTGuideStep5.png]]
 
-Here's an example of a complex mission created with the Behavior Trees package.
+Here's an example of a complex mission with different types of intermediate nodes.
 
 [[Files/GUIComplexBTExample.png]]
