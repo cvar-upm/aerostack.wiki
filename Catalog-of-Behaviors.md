@@ -1,7 +1,11 @@
 
-This catalog shows the available behaviors provided by Aerostack. They are presented according to the following categories: 
-- Motion behaviors
-- Behaviors for environment understanding
+This catalog shows the available behaviors provided by Aerostack. They are presented according to the following categories: motion behaviors, and behaviors for environment understanding.
+
+It is important to note that there are two types of behaviors: 
+
+- **Goal-based behaviors**. These behaviors are defined to reach a final state (attain a goal). For example, the behavior TAKE_OFF ends when the drone has reached a certain height. 
+
+- **Recurrent behaviors**. These behaviors perform an activity recurrently or maintain a desired state (for example, the behavior PAY_ATTENTION_TO_VISUAL_MARKERS).
 
 ## Motion behaviors
 
@@ -83,4 +87,3 @@ The robot checks if a condition is satisfied. The result is true if the conditio
 | hovering |Boolean (TRUE/FALSE)|hovering: TRUE| Not implemented yet|			 
 | obstacle_distance |number|obstacle_distance: 0.5| Not implemented yet|	
 | voice_command |text|voice_command: "land"| Not implemented yet|
-
