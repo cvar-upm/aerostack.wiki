@@ -1,5 +1,3 @@
-# How to Program a New Process for Aerostack
-
 Any process (ROS node) that belongs to Aerostack must be correctly supervised by the process monitor. In order to facilitate this supervision, the process must be subclass of [[the class RobotProcess]] and it must be programmed following certain conventions. This section describes with an example how to program a new process for Aerostack in C++ language. 
 
 ### Example Description
