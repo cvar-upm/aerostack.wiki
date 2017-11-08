@@ -7,6 +7,10 @@ It is important to note that there are two types of behaviors:
 
 - **Recurrent behaviors**. These behaviors perform an activity recurrently or maintain a desired state (for example, the behavior PAY_ATTENTION_TO_VISUAL_MARKERS).
 
+You can consult the following link to know how to add your own behaviors:
+
+- [[How to program a new behavior]]
+
 ## Motion behaviors
 
 **Behavior** `TAKE_OFF`
