@@ -1,6 +1,6 @@
 The class RobotProcess has been designed to support the development of processes in Aerostack. The following sections describe the main features provided by this class.
 
-##1. Alive Signal for Process Monitoring
+## 1. Alive Signal for Process Monitoring
 
 The supervision system in Aerostack monitors the correct execution processes. To facilitate this, each process generates automatically a periodic alive signal that allows the supervision system to detect unexpected stops.
 
@@ -8,7 +8,7 @@ The class RobotProcess provides the mechanism to generate the alive signal. This
 
 [[Files/ProcessMonitor.png]]
 
-##2. Controlling the Process Execution
+## 2. Controlling the Process Execution
 
 The class RobotProcess provides a set of services that allow to control the execution of the process by other processes (start, restart, stop, pause and continue). 
 
@@ -84,7 +84,7 @@ The class RobotProcess defines also a set of specific functions, with the prefix
 
 - *ownContinue*(): This function continue the process execution by subscribing again ROS topics and services (specific for this process).
 
-##3. Centralized Error Notification 
+## 3. Centralized Error Notification 
 
 The class RobotProcess provides the function notifyError() to notify errors to the supervision system. This function needs four parameters: *error_type*, *error_reference_code*, *error_location* and *error_description*. For example:
 
@@ -126,7 +126,7 @@ To handle safeguard errors, C++ exceptions should be used. An exception brings t
     }
 ```
 
-##4. The class DroneModule
+## 4. The class DroneModule
 
 The class DroneModule has a similar purpose as the class RobotProcess. However the class DroneModule is a simplified and previous version that was implemented for old processes. New processes are now implemented as subclasses of RobotProcess. The class DroneModule is still part of the software architecture to provide compatibility with old processes that keep their original C++ implementation.
 
