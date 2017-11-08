@@ -28,6 +28,7 @@
     - [[AR Drone and Visual Markers]]
 
 **Tutorials** [Advanced]
+* [[How to program a new behavior]]
 * [[Setup the Communication Network]]
 * [[Wi Fi Communication with Multiple Drones]]
 * [[Calibrate Controllers]]
