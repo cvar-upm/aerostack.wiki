@@ -28,7 +28,7 @@ In general, the execution of a process has the following characteristics:
 
 - Other possible changes of the flow execution (not implemented yet). The normal execution of the process can also be changed with the following types of actions: (1) pause a period of time, i.e., stop the execution keeping the current state of the memory and, after a period of time, continue the execution, (2) recover fault, i.e., recover from a detected fault, (3) update memory state, i.e., set a given state as the current memory state.
 
-[[StateTransitionDiagram.png]]
+[[Files/StateTransitionDiagram.png]]
 
 The states of a process are the following:
 
