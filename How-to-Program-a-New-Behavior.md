@@ -1,4 +1,4 @@
-Aerostack includes a behavior-based execution system that helps simplify the configuration of robots' mission plans. Each behavior is implemented as a separate process (see [[how to program a new process for Aerostack]]) that uses the class BehaviorProcess that, in its turn, is subclass of [[the class RobotProcess]].
+Aerostack includes a behavior-based execution system that helps simplify the configuration of robots' mission plans. Each behavior is implemented as a separate process (see [[how to program a new process]]) that uses the class BehaviorProcess that, in its turn, is subclass of [[the class RobotProcess]].
 
 ## Steps to create a new behavior
 
