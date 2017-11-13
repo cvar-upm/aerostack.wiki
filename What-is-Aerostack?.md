@@ -40,7 +40,7 @@ The main operational features of Aerostack are the following:
 
 ### Experience of Use
 
-Aerostack is fully operative, validated by real flight tests and simulations for different types of hardware platforms. Aerostack has been used as a tool in the following situations:
+Aerostack has been tested by real flight tests and simulations for different types of hardware platforms. Aerostack has been used as a tool in the following situations:
 
 - Develop new applications in aerial robotics in problems such as infrastructure/surface inspection and air quality analysis.
 - Create and test new methods in aerial robotics such as the following: using computer vision to track any object with an autonomous UAS, using a coordinator to accomplish high-level missions requested by the user with an autonomous swarm of UAS, experimenting with Natural User Interfaces for Human-Drone Interaction using hand gestures, speech, body movements and visual cues, etc.
@@ -50,9 +50,9 @@ Aerostack is fully operative, validated by real flight tests and simulations for
 
 Developers can use Aerostack to fly UAV platforms in the following way:
 
-- Perform tele-operated flights controlled by user commands using the Human Machine Interface. Examples of user commands are: take off, move forward, move backward, turn, move up, move down, land, etc. The user operates with the keyboard and the mouse of the ground station computer to control the flight of the UAV.
+- Perform tele-operated flights controlled by user commands using a graphical user interface. Examples of user commands are: take off, move forward, move backward, land, etc. The user operates with the keyboard and the mouse of the ground station computer to control the flight of the UAV.
 
-- Tracking a selected object by visual contact. The user can select the object to track by selecting camera images using the Human Machine Interface.
+- Tracking a selected object by visual contact. The user can select the object to track by selecting camera images using the graphical user interface.
 
 - Following a specific mission plan, defined by the user as a set of waypoints or a set of tasks to be performed in a specific spatial area, with certain limits defined by the user.
 
@@ -74,7 +74,7 @@ Developers who are familiar with software programming (e.g., C++ language) can u
 
 The main kernel of Aerostack was initially created and pre-released in 2013 by Vision4UAV (Technical University of Madrid - Spain) based on the experience of this group in aerial robotics and computer vision during more than 20 years. It was firstly introduced and demonstrated during the participation of Vision4UAV in the 2013 International Micro Air Vehicle Indoor Flight Competition [IMAV2013](http://www.imav2013.org/ "2013 International Micro Air Vehicle Indoor Flight Competition") (Toulouse, France). 
 
-In 2015, with the contribution of other members of the Technical University of Madrid from the Department of Artificial Intelligence, the software was redesigned and extended to create the present version with the name of Aerostack (AErial RObotics STACK). This new version was the evolution from a previous control-oriented architecture to a more structured multi-layered architecture following hybrid paradigms (e.g., with deliberative and reactive layers) and social coordination. The first release of Aerostack (Version 1.0, Gregale distribution), as a mature documented product, was in June 2016.
+In 2015, with the contribution of other members of the Technical University of Madrid from the Department of Artificial Intelligence, the software was redesigned and extended to create the present version with the name of Aerostack (AErial RObotics STACK). This new version was the evolution from a previous control-oriented architecture to a more structured multi-layered architecture following hybrid paradigms (e.g., with deliberative and reactive layers) and social coordination. The first release of Aerostack (Version 1.0, Gregale distribution) was in June 2016.
 
 Currently, a team from the Technical University of Madrid provides support for Aerostack. You can contact the team support at the following address:
 
