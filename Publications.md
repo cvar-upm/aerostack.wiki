@@ -1,4 +1,4 @@
-The functionality of Aerostack is explained in the following papers. Please, refer to them in your work.
+Details about the functionality of Aerostack can be found in the following papers. 
 
 ### Core Papers
 
@@ -14,6 +14,8 @@ Other related papers:
 
 ### Mission Planning
 
+- M. Molina, R. A. Suarez-Fernandez, C. Sampedro, J. L. Sanchez-Lopez, P. Campoy, (2017): [TML: a language to specify aerial robotic missions for the framework Aerostack](https://doi.org/10.1108/IJICC-03-2017-0025). International Journal of Intelligent Computing and Cybernetics, Vol. 10 Issue: 4, pp.491-512. 
+
 - M. Molina, A. Diaz-Moreno, D. Palacios, R. A. Suarez-Fernandez, J.L. Sanchez-Lopez, C. Sampedro, H. Bavle, P. Campoy (2016): [Specifying Complex Missions for Aerial Robotics in Dynamic Environments](http://www.imavs.org/papers/2016/270_IMAV2016_Proceedings.pdf). International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.
 
 - C. Sampedro, H. Bavle, J. L. Sanchez-Lopez, R. A. Suarez-Fernandez,  A. Rodriguez-Ramos, M. Molina, and P. Campoy (2016): [A Flexible and Dynamic Mission Planning Architecture For UAV Swarm Coordination](http://oa.upm.es/43929/1/ICUAS16_0200_FI.pdf). ICUAS 2016, Arlington, USA.
@@ -27,6 +29,8 @@ Other related papers:
 - J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. Fernando Mondragon, P. Campoy. A General Purpose Congurable Navigation Controller for Micro Aerial Multirotor Vehicles. 2013 International Conference on Unmanned Aircraft Systems (ICUAS’13). Atlanta, Georgia (USA). May 28-31, 2013. DOI: 10.1109/ICUAS.2013.6564733. Print ISBN: 978-1-4799-0815-8. Publisher: IEEE. Pages: 557 - 564
 
 ### Human Robot Interaction
+
+- M. Molina, P. Frau, D. Maravall, J.L. Sanchez-Lopez, H. Bable, P. Campoy (2017): [Human-Robot Cooperation in Surface Inspection Aerial Missions](http://www.imavs.org/papers/2017/135_imav2017_proceedings.pdf). The International Micro Air Vehicle Conference and Competition, IMAV 2017, Toulouse, France.
 
 -  R.A. Suarez Fernandez, J. L. Sanchez-Lopez,  C. Sampedro, H. Bavle, M. Molina, and P. Campoy (2016): [Natural User Interfaces for Human-Drone Multi-Modal Interaction](http://oa.upm.es/43928/1/ICUAS16_0195_FI.pdf). ICUAS 2016, Arlington, USA.
 
