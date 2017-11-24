@@ -5,7 +5,7 @@ This section summarizes the main components of the Aerostack architecture and it
 
 The next figure shows the main functional components of the architecture. This design follows the hybrid reactive/deliberative paradigm, i.e., an architecture that integrates both a deliberative and reactive approaches [Arkin et al., 1987]. Our design includes several layers: physical, reactive, executive, deliberative and social. 
 
-The thre layers reactive-executive-deliberative are based on the popular hybrid design known as the three layer architecture [Gat ,1998] that organizes algorithms according to whether they contain no internal state (reactive layer), contain state reflecting memories about the past (executive layer) or contain state reflecting predictions about the future (deliberative layer). 
+The three layers reactive-executive-deliberative are based on the popular hybrid design known as the three-layer architecture [Gat ,1998] that organizes algorithms according to whether they contain no internal state (reactive layer), contain state reflecting memories about the past (executive layer) or contain state reflecting predictions about the future (deliberative layer). 
 
 [[Files/Architecture.png]]
 
