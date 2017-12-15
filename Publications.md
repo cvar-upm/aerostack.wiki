@@ -34,6 +34,14 @@ Other related papers:
 
 -  R.A. Suarez Fernandez, J. L. Sanchez-Lopez,  C. Sampedro, H. Bavle, M. Molina, and P. Campoy (2016): [Natural User Interfaces for Human-Drone Multi-Modal Interaction](http://oa.upm.es/43928/1/ICUAS16_0195_FI.pdf). ICUAS 2016, Arlington, USA.
 
+### Sensoring and estimation
+
+- H. Bavle, J. L. Sanchez-Lopez, A. Rodriguez-Ramos, C. Sampedro, P. Campoy, "A flight altitude estimator for multirotor uavs in dynamic and unstructured indoor environments", International Conference on Unmanned Aircraft Systems (ICUAS) 2017.
+
+- Jose Luis Sanchez-Lopez, Victor Arellano-Quintana, Marco Tognon, Pascual Campoy, Antonio Franchi. Visual Marker based Multi-Sensor Fusion State Estimation. IFAC World Congress, Jul 2017, Toulouse, France. Proceedings of the 20th IFAC World Congress, 6p., 2017.
+
+- A. Rodríguez-Ramos, C. Sampedro, A. Carrio, H. Bavle, R. A. Suarez-Fernandez, Z. Milosevic, P. Campoy, P. Z. Peng, D. F. Lin, "A monocular pose estimation strategy for uav autonomous navigation in gnss-denied environments", International Micro Air Vechicle Competition and Conference 2016, pp. 22-27, 2016.
+
 ### Visual Servoing
 
 - J. Pestana, J. L. Sanchez-Lopez, S. Saripalli, P. Campoy. Computer Vision Based General Object Following for GPS-denied Multirotor Unmanned Vehicles. 2014 American Control Conference (ACC 14). Portland (OR, USA). Jun. 4-6, 2014. Pp: 1886-1891. ISSN: 0743-1619. DOI: 10.1109/ACC.2014.6858831.
@@ -41,6 +49,10 @@ Other related papers:
 - J. Pestana, J. L. Sanchez-Lopez, S. Saripalli, P. Campoy. Vision based GPS-denied Object tracking and Following for Unmanned Aerial Vehicles. The 2013 (11th) IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR 2013). Linköping (Sweden). Oct 21-26, 2013. Best Paper Award Finalist. Pages: 1-6. Print ISBN: 978-1-4799-0879-0. DOI: 10.1109/SSRR.2013.6719359
 
 ### Competitions
+
+IMAV 2016:
+
+- C. Sampedro, H. Bavle, A. Rodriguez-Ramos, A. Carrio, R. A. Suárez Fernández, J. L. Sanchez-Lopez, P. Campoy, "A fully-autonomous aerial robotic solution for the 2016 international micro air vehicle competition", Unmanned Aircraft Systems (ICUAS) 2017 International Conference on, 2017.
 
 IARC 2014:
 
