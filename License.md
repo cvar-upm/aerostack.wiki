@@ -12,7 +12,9 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 You are using this software at your own risk. The authors decline any responsibility for personal injuries and/or property damage.
 
-Some drones supported by this framework ARE NOT TOYS. Even operation by expert users might cause SERIOUS INJURIES to people around. So, please be sure that you fly in a properly screened or isolated flight area.
+Some drones supported by this framework ARE NOT TOYS. Even operation by expert users might cause SERIOUS INJURIES to people around. Therefore, be sure that you fly in a properly screened or isolated flight area.
+
+Some components of this software were developed as part of research work in an academic context in the form of prototypes with LIMITED VALIDATION. If you plan to use this software in a final application, be sure that you perform an additional EXHAUSTIVE VALIDATION procedure.
 
 ## Third-Party Libraries
 
