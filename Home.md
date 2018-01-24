@@ -1,7 +1,12 @@
-<html>
-<head>
-<meta name="google-site-verification" content="hzeqacGpckt3YSs9ybB5bedufVvWOO6zzOGBKwsyiaA" />
-</head> 
-</html>
+
 
 <p align="center">[[Files/CoverPage.png]]</p>
+
+<p align="center">Example mission using Aerostack:</p>
+
+<p align="center">
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=t2mJftbBHWc
+" target="_blank"><img src="http://img.youtube.com/vi/t2mJftbBHWc/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="480" height="360" border="1" /></a>
+</p>
+
