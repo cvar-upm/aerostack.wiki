@@ -1,17 +1,6 @@
 The operator can specify the tasks of a mission using Python language (based on Python 2) using certain predefined functions for mission plan execution. To be used by Aerostack, the specification must follow certain conventions that are explained below.
 
-### 1. Hello World
-
-The most basic mission one can perform is the following:
-
-```python
-def runMission():
-  print('Hello World!')
-```
-
-As you can observe, this file only contains a function definition. The function `runMission()` is a special function that will get executed when the mission is started. This mission simply prints 'Hello World!' on the console, but nothing else.
-
-### 2. Simplest working example
+### 1. Simple example
 
 The simplest mission one can do with the robot (taking off and landing) is the following:
 
@@ -23,11 +12,11 @@ def runMission():
   api.executeBehavior('LAND')
 ```
 
-As you can see, for this example it is necessary to import the `executive_engine_api` package in order to use its `executeBehavior()` function. This function executes any behavior and waits for it to complete. It returns a string with the termination status. The available behaviors can be found here:
+The function `runMission()` is a special function that will get executed when the mission is started. As you can see, for this example it is necessary to import the `executive_engine_api` package in order to use its `executeBehavior()` function. This function executes any behavior and waits for it to complete. It returns a string with the termination status. The available behaviors can be found here:
 
 - [[Catalog of behaviors]]
 
-### 3. Recurrent behaviors
+### 2. Recurrent behaviors
 
 Recurrent behaviors don't terminate until they are inhibited, so they mustn't be executed with the function `executeBehavior()`, or they will block the program with and endless loop. In order to activate a behavior without waiting for its termination, the function `activateBehavior()` is provided. To inhibit a recurrent behavior, use the function `inhibitBehavior()`.
 
@@ -44,7 +33,7 @@ def runMission():
 ```
 
 
-### 4. Accessing the belief memory
+### 3. Accessing the belief memory
 
 In order to add and remove beliefs from the belief memory the functions `addBelief()` and `removeBelief()` are provided.
 To consult the belief memory, two functions are provided: `consultBelief()` and `trueBelief()`. The latter simply returns true or false, while the first returns a boolean and a dictionary with the variables unified if it was successful.
@@ -68,7 +57,7 @@ def runMission():
 ```
 
 
-### 5. Complete example
+### 4. Complete example
 
 This example is a complete specification of a mission in Python language.
 
@@ -121,4 +110,3 @@ def runMission():
   api.executeBehavior('LAND')
 
 ```
-
