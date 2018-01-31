@@ -112,13 +112,16 @@ Software developers:
 - Adrian Diaz-Moreno [2015-2016]
 - David Palacios [2015-2016]
 - German Quintero [2016]
-- Guillermo de Fermín [2016-2017]
-- Alberto Camporredondo [2016-2017]
+- Guillermo de Fermin [2016-2017]
+- Alberto Camporredondo [2016-2018]
 - Carlos Valencia [2016-2017]
 - Pedro Frau Amar [2017]
+- Jorge Sanchez [2017]
 - Jorge Pascual [2017]
-- Rafael Artiñano [2017]
+- Rafael Artiñano [2017-2018]
 - Daniel Rabasco [2017]
+- Daniel del Olmo [2018]
+- Abraham Carrera [2018]
 
 ### Funding Support
 
