@@ -114,11 +114,13 @@ To know the available behaviors the robot can perform, consult the following lis
 
 - [[Catalog of Behaviors]]
 
-## Publication
+## Publications
 
-Please, note that this publication corresponds to a previous version of TML that, instead of behaviors, it uses actions and skills:
+Please, note that these publications corresponds to a previous version of TML that uses "actions" and "skills" instead of "behaviors":
 
-- Martin Molina, Adrian Diaz-Moreno, David Palacios, Ramon A. Suarez-Fernandez, Jose Luis Sanchez-Lopez, Carlos Sampedro, Hriday Bavle and Pascual Campoy (2016): "[Specifying Complex Missions for Aerial Robotics in Dynamic Environments](http://oa.upm.es/43926/1/270_IMAV2016_Proceedings.pdf)". International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.
+- M. Molina, R. A. Suarez-Fernandez, C. Sampedro, J. L. Sanchez-Lopez, P. Campoy, (2017): [TML: a language to specify aerial robotic missions for the framework Aerostack](https://www.researchgate.net/publication/320309096_TML_a_language_to_specify_aerial_robotic_missions_for_the_framework_Aerostack). International Journal of Intelligent Computing and Cybernetics, Vol. 10 Issue: 4, pp.491-512. 
+
+- M. Molina, A. Diaz-Moreno, D. Palacios, R. A. Suarez-Fernandez, J. L. Sanchez-Lopez, C.s Sampedro, H. Bavle and P. Campoy (2016): "[Specifying Complex Missions for Aerial Robotics in Dynamic Environments](http://oa.upm.es/43926/1/270_IMAV2016_Proceedings.pdf)". International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.
 
 ## Complete Example
 
