@@ -14,7 +14,7 @@ Other related papers:
 
 ### Mission Planning
 
-- M. Molina, R. A. Suarez-Fernandez, C. Sampedro, J. L. Sanchez-Lopez, P. Campoy, (2017): [TML: a language to specify aerial robotic missions for the framework Aerostack](https://doi.org/10.1108/IJICC-03-2017-0025). International Journal of Intelligent Computing and Cybernetics, Vol. 10 Issue: 4, pp.491-512. 
+- M. Molina, R. A. Suarez-Fernandez, C. Sampedro, J. L. Sanchez-Lopez, P. Campoy, (2017): [TML: a language to specify aerial robotic missions for the framework Aerostack](https://www.researchgate.net/publication/320309096_TML_a_language_to_specify_aerial_robotic_missions_for_the_framework_Aerostack). International Journal of Intelligent Computing and Cybernetics, Vol. 10 Issue: 4, pp.491-512. 
 
 - M. Molina, A. Diaz-Moreno, D. Palacios, R. A. Suarez-Fernandez, J.L. Sanchez-Lopez, C. Sampedro, H. Bavle, P. Campoy (2016): [Specifying Complex Missions for Aerial Robotics in Dynamic Environments](http://www.imavs.org/papers/2016/270_IMAV2016_Proceedings.pdf). International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.
 
