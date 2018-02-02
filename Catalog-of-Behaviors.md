@@ -1,5 +1,5 @@
 
-This catalog shows the available behaviors provided by Aerostack. They are presented according to the following categories: motion behaviors, and behaviors for environment understanding.
+This catalog shows the available behaviors provided by Aerostack. They are presented according to the following categories: motion behaviors, behaviors for environment understanding, and behaviors for communication.
 
 It is important to note that there are two types of behaviors: 
 
@@ -81,6 +81,10 @@ The robot self localizes using odometry. **Type:** recurrent behavior.
 
 The robot self localizes using visual markers (ArUco markers). **Type:** recurrent behavior.
 
+**Behavior** `RECOGNIZE_SURFACE_IMPERFECTION`
+
+The robot recognizes imperfections (holes and fissures) in a surface observed by the camera. **Type:** recurrent behavior.
+
 **Behavior** `VERIFY`
 
 The robot checks if a condition is satisfied. The result is true if the condition is satisfied. Otherwise, the result is false. **Type:** deliberative behavior.
@@ -91,3 +95,25 @@ The robot checks if a condition is satisfied. The result is true if the conditio
 | hovering |Boolean (TRUE/FALSE)|hovering: TRUE| Not implemented yet|			 
 | obstacle_distance |number|obstacle_distance: 0.5| Not implemented yet|	
 | voice_command |text|voice_command: "land"| Not implemented yet|
+
+## Behaviors for communication
+
+**Behavior** `REQUEST_OPERATOR_ASSISTANCE`
+
+This behavior presents (e.g., through a pop-up window) a text message and a list of options to select. The operator selects one of the options and the selection is written in the belief memory. **Type:** goal-based behavior.
+
+| Arguments    |   Format  |  Example |  
+| :-----------| :---------| :--------|
+| MESSAGE |text| MESSAGE: "The light intensity is very low"|
+| OPTIONS |list of texts| OPTIONS: ["Turn on light","Land"]|
+
+**Behavior** `REQUEST_OPERATOR_CONFIRM_RECOGNITION`
+
+This behavior presents (e.g., through a pop-up window) a text message related to the uncertain recognition of an object. The window presents two options to the operator: confirm or reject. The operator selects one of the options and the selection is written in the belief memory. **Type:** goal-based behavior.
+
+| Arguments    |   Format  |  Example |  
+| :-----------| :---------| :--------|
+| MESSAGE |text| MESSAGE: "The image of the front camera has been classified into the category 'hole'"|
+
+
+
