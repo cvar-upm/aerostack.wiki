@@ -1,5 +1,5 @@
 **Introduction**
-* [[What is Aerostack?]]
+* [[What is Aerostack]]
 * [[Getting Started]]
 * [[License]]
 * [[List of distributions]]
