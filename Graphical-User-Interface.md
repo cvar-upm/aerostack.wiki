@@ -65,11 +65,11 @@ The operation can be guided by a mission plan. A mission plan can be specified u
 
 For example, the next figure shows that the operation is set to be guided by a Python mission:
 
-[[Files/HMIControlPanelStartMission.png]]
+[[Files/GUIControlPanelStartMission.png]]
 
 In this case, the operator can import a text file with the mission plan specified in Python and, then, start the mission execution. Once the operator starts the mission, the control panel shows other buttons. 
 
-[[Files/HMIControlPanelAbortMission.png]]
+[[Files/GUIControlPanelAbortMission.png]]
 
 The operator can choose to perform an emergency land by pressing the "Emergency land" button or to stop the execution of the mission by pressing the "Abort mission" button but keep in mind this action will not land the robot. Pressing either one of these buttons will allow the user to select another Python mission file or to re-start the current mission.
 
