@@ -20,7 +20,7 @@ Aerostack is versatile for building different system configurations with various
     - Asctec Pelican
     - Mikrokopter Oktokopter
     - Pixhawk
-    - Bebop
+    - Bebop (with SLAM Dunk)
 
 ### Operational features
 
