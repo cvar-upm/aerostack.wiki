@@ -2,18 +2,22 @@ Aerostack uses a memory of symbolic beliefs to represent information about what 
 
 Beliefs are useful to be used in the specification of mission plans. During the execution of a mission plan, the robot uses beliefs as true facts while it reasons trying to adapt the mission plan to the current circumstances. Beliefs can also be used by the operator to help monitor the correct execution of a mission.
 
-Aerostack stores the set of beliefs and tries to keep their consistency with the world and with the other beliefs. Aerostack represents beliefs using a logic-based approach with predicates. Next table shows examples of such predicates with the general format of predicate(object, value) or simpler forms such as property(object). The examples presented in this table are for illustration purposes (i.e., only some of these predicates have been implemented in the current version of Aerostack).
+Aerostack stores the set of beliefs and tries to keep their consistency with the world and with the other beliefs. Aerostack represents beliefs using a logic-based approach with predicates. Next table shows examples of such predicates with the general format of predicate(object, value) or simpler forms such as property(object). These predicates are always present in the memory with their corresponding values:
+
+| Predicate    |  Description |   
+| :-----------| :---------| 
+| flight_state(self, x) |The flight state of the aerial robot is x (e.g., LANDED or FLYING) |
+| position(self, x) |The aerial robot is at the spatial position x (in 3D coordinates). For example, x = (4.9, 5.1, 0).| 
+| battery_level(self, x) |The level of the battery is x (e.g., HIGH or LOW)| 
+
+The examples presented in the next table are for illustration purposes (i.e., they are not implemented in the current version of Aerostack):
 
 | Predicate    |  Description |   
 | :-----------| :---------| 			
-| object(x, y) |The object x is an instance of the class y| 
-| position(x, y) |The object x is at the position y| 
 | name(x, y) |The name of object x is y| 
-| flight_state(x, y) |The aerial robot x is flight state y (e.g., landed or flying) | 
 | code(x, y) |The numerical code of x is y| 
 | color(x, y)  |The color of x is y| 
 | frequency(communication,x)  |The frequency of the communications is x| 
-| charge(battery, x)  | The charge of battery is x| 
 | carry(self, x) |The own aerial robot carries the object x| 
 | image(x, y) | The image of object x is y| 
 | temperature(air, x) |The temperature of the air is x| 
