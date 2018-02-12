@@ -5,21 +5,9 @@ The operator can specify a mission plan using three alternative options:
 
 ### Specify mission tasks in TML language
 
-Follow these steps to specify the tasks of a mission using TML language:
+Aerostack provides the TML language to specify missions using a hierarchical task-based approach using a XML syntax. To know how to specify a mission in TML language, consult the following link:
 
-- Edit the mission specification file. The TML mission of the robot is specified in a XML file called `mission_specification_file.xml` (this is the default name, as it is established in the .launch file located within the `launch` directory in the repository `task_based_mission_planner_process`). This file must be located in `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `drone{Id}` (`{Id}` = 00, 01, 02, ...). Write your own mission specification file according to [[TML language]]. 
-
-- Check syntax errors. To check if the file has syntax errors, launch the mission planner executing the following command:
-
-```
-> roslaunch task_based_mission_planner_process task_based_mission_planner_process.launch
-```
-
-- If the xml file does not have any errors, the following message is presented:
-
-```
-File loaded without errors! Waiting to start ...
-```
+[[TML language]]
 
 ### Specify mission tasks using a behavior tree
 
