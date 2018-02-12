@@ -114,6 +114,26 @@ To know the available behaviors the robot can perform, consult the following lis
 
 - [[Catalog of Behaviors]]
 
+## Import the mission file
+
+The operator can write the mission in any XML file (e.g., "my_tml_mission.xml"). Then, to be used by the Aerostack, the operator may use the Aerostack GUI to import this file. 
+
+The effect of this action is that the file "my_tml_mission.xml" is copied to a file called `mission_specification_file.xml` (this is the default name, as it is established in the .launch file located within the `launch` directory in the repository `task_based_mission_planner_process`) and this file is located in `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `drone{Id}` (`{Id}` = 00, 01, 02, ...). 
+
+## Check syntax errors
+
+To check if the XML file with the mission specification has syntax errors, launch the mission planner executing the following command:
+
+```
+> roslaunch task_based_mission_planner_process task_based_mission_planner_process.launch
+```
+
+If the xml file does not have any errors, the following message is presented:
+
+```
+File loaded without errors! Waiting to start ...
+```
+
 ## Publications
 
 Please, note that these publications corresponds to a previous version of TML that uses "actions" and "skills" instead of "behaviors":
