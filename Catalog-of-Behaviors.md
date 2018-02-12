@@ -58,7 +58,7 @@ The robot follows the image of a moving object, keeping a certain constant dista
 
 **Action** `GO_TO_POINT`
 
-The vehicle goes to a given poin avoiding obstacles. The trajectory follows horizontal movements in two dimensions (2D). The point can be expressed using absolute coordinates (argument “coordinates”) or coordinates relative to the vehicle (argument “relative coordinates”). **Type:** goal-based behavior.
+The robot goes to a given point avoiding obstacles. The robot generates automatically a trajectory that avoids obstacles. The trajectory follows horizontal movements in two dimensions (2D). The point can be expressed using absolute coordinates (argument “coordinates”) or coordinates relative to the vehicle (argument “relative coordinates”). **Type:** goal-based behavior.
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
