@@ -53,13 +53,14 @@ Besides these actions, the operator can control the movements using the followin
 
 [[Files/GUIKeyboardTeleoperationGuide.png]]
 
-The operator can select the **first person view** in the vehicle dynamics to see a window with the front camera image together with dynamic parameters:
+The operator can select the **first person view** in the vehicle dynamics to see a window with the front camera image together with dynamic parameters. Please, note that if you activate the first-person view, the efficiency of execution may decrease. To deactivate the first person viewer set the value **"No"** in the field **"First person view enabled"** of the control panel. The first person view shows a window like the following:
 
 [[Files/GUIFirstPersonViewSmall.png]]
 
 The operator can separate this window from its frame in order to have a bigger view and see additional information (e.g., horizon line):
 
 [[Files/GUIFirstPersonViewBig.png]]
+
 
 
 ## Operation guided by a mission plan
