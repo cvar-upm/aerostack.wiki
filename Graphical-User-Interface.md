@@ -29,17 +29,15 @@ The GUI presents information at the different levels. This requires the correspo
 
 ## Windows layout
 
-The figure below shows a sample screen of the user interface with the windows layout with main parts: the control panel on the upper left side of the image, the dynamics viewer on the lower left side, the windows for detailed content on the right hand side of the screen with  different tabs (environment, parameters, the camera viewer or the execution viewer). At the top, there are drop-down menus to perform additional tasks related to standard procedures. 
+The figure below shows a sample screen of the user interface with the windows layout with main parts: the **control panel** on the upper left side of the image, the **dynamics viewer** on the lower left side, the windows for detailed content on the right hand side of the screen with  different tabs (environment, parameters, the camera viewer or the execution viewer). At the top, there are drop-down menus to perform additional tasks related to standard procedures. 
 
 [[Files/GUIWindowsLayout.png]]
 
-## The control panel
+The **control panel** shows the general state of the UAV and the main control commands. This panel provides a summary of information considered critical that needs to be permanently present on the screen to be easily available to the operator.
 
-The control panel shows the general state of the UAV and the main control commands. This panel provides a summary of information considered critical that needs to be permanently present on the screen to be easily available to the operator.
+The control panel shows general state of the vehicle with information such as wireless connection (connected, disconnected), battery charge (percentage of remaining battery charge) and the flight time (total time the vehicle has been flying).
 
-The control panel is divided into three main areas: general state of the vehicle, operation mode and operation commands. The general state of the vehicle shows information such as wireless connection (connected, disconnected), battery charge (percentage of remaining battery charge) and the flight time (total time the vehicle has been flying).
-
-In the central area, the operator can change the operation mode: keyboard teleoperation (the user controls the movements using the keyboard), guided by Python mission (a mission file written in Python specifies the mission to be followed), guided by TML mission (a mission file written in TML language specifies the mission to be followed), and guided by behavior trees (a behavior tree created by the user specifies the mission the drone will follow).
+In the central area, the operator can change the operation mode: keyboard teleoperation (the user controls the movements using the keyboard) or guided by a mission plan with three alternative options: Python mission (a mission file written in Python language), guided by TML mission (written in TML language), and guided by behavior trees (a behavior tree specifies the mission).
 
 ## Keyboard teleoperation
 
@@ -54,6 +52,15 @@ After pressing the take off button, the robot takes off and the layout changes s
 Besides these actions, the operator can control the movements using the following keys (this guide can be shown by clicking at the top of the screen, in the help menu):
 
 [[Files/GUIKeyboardTeleoperationGuide.png]]
+
+The operator can select the **first person view** in the vehicle dynamics to see a window with the front camera image together with dynamic parameters:
+
+[[Files/GUIFirstPersonViewSmall.png]]
+
+The operator can separate this window from its frame in order to have a bigger view and see additional information (e.g., horizon line):
+
+[[Files/GUIFirstPersonViewBig.png]]
+
 
 ## Operation guided by a mission plan
 
