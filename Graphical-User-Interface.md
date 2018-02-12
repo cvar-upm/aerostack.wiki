@@ -57,13 +57,13 @@ Besides these actions, the operator can control the movements using the followin
 
 ### Operation guided by Python mission
 
-If the operation mode is guided by a Python mission, the area for operation commands shows a button to start the mission and a button to select the mission file.  
+If the operation mode is guided by a Python mission, the area for operation commands shows a button to start the mission and a button to import the mission from a file.  
 
 [[Files/HMIControlPanelStartMission.png]]
 
-The operator can select a text file with the mission plan specified in [[Python Language]] (consult the previous link to know how to specify a mission plan in this language).
+The operator can import a text file with the mission plan specified in [[Python Language]] (consult the previous link to know how to specify a mission plan in this language).
 
-Once the operator starts the mission, the control panel shows the available commands. The operator can choose to perform an emergency land by pressing the "Emergency land" button or to stop the execution of the mission by pressing the "Abort mission" button but keep in mind this action will not land the robot. Pressing either one of these buttons will allow the user to select another Python mission file or to re-start the current mission.
+Once the operator starts the mission, the control panel shows other buttons. The operator can choose to perform an emergency land by pressing the "Emergency land" button or to stop the execution of the mission by pressing the "Abort mission" button but keep in mind this action will not land the robot. Pressing either one of these buttons will allow the user to select another Python mission file or to re-start the current mission.
 
 [[Files/HMIControlPanelAbortMission.png]]
 
@@ -73,37 +73,23 @@ The operator can use the TML language to guide the mission execution. TML is a m
 
 - [[TML Language]]
 
-Follow these steps to specify the tasks of a mission:
-
-- The task-based mission of the robot is specified in a XML file called `mission_specification_file.xml` (this is the default name, as it is established in the .launch file located within the `launch` directory in the repository `task_based_mission_planner_process`). This file must be located in `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `drone{Id}` (`{Id}` = 00, 01, 02, ...).
-
-- To check if the file has syntax errors, launch the mission planner executing the following command:
-        
-    $ roslaunch task_based_mission_planner_process task_based_mission_planner_process.launch
-
-- If the xml file does not have any errors, the following message is presented:
-
-    File loaded without errors! Waiting to start ...
-
-To use the TML language for a mission, the operator sets the operation mode in the control panel to the value guided by TML mission. The TML mission can only be edited and loaded via the mission_specification_file.xml located in the correct '$AEROSTACK/configs' folder. 
+To use the TML language for a mission, the operator sets the operation mode in the control panel to the value guided by TML mission. 
 
 [[Files/GUIControlPanelTMLStart.png]]
 
-When the mission is started, control panel shows the current task being executed and the name of the mission. The control panel also presents buttons to abort the mission or execute an emergency land: 
+The operator can import a text file with the mission plan specified in TML. When the operator starts the mission, the control panel shows buttons to abort the mission or execute an emergency land: 
 
 [[Files/GUIControlPanelTMLAbort.png]]
 
 ### Operation guided by behavior trees
 
-If the operation mode is guided by behavior trees, the area for operation commands shows a button to start the mission.
+If the operation mode is guided by behavior trees, the area for operation commands shows buttons to import the mission and  start the mission. The operator can specify a mission as a [[Behavior Tree]] (consult the previous link to know how to specify a mission plan with a behavior tree).
 
 [[Files/GUIControlPanelBTStart.png]]
 
-When this button is pressed, it will change itself to a "Emergency land" button which will land the robot and stop the execution of the Behavior Tree and a "Abort mission" button which will end the execution and show the "Start mission" button again.  
+When the operator starts the mission, the control panel shows the buttons to abort the mission or execute an emergency land: 
 
 [[Files/GUIControlPanelBTExecuting.png]]
-
-The operator can specify a mission as a [[Behavior Tree]] (consult the previous link to know how to specify a mission plan with a behavior tree).
 
 ## The parameter viewer
 
