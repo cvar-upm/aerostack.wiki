@@ -7,7 +7,7 @@ The operator can specify a mission plan using three alternative options:
 
 Aerostack provides the TML language to specify missions using a hierarchical task-based approach using a XML syntax. To know how to specify a mission in TML language, consult the following link:
 
-[[TML language]]
+- [[TML language]]
 
 ### Specify mission tasks using a behavior tree
 
