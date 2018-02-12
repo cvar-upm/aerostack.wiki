@@ -10,7 +10,7 @@ Aerostack stores the set of beliefs and tries to keep their consistency with the
 | position(self, x) |The aerial robot is at the spatial position x (in 3D coordinates). For example, x = (4.9, 5.1, 0).| 
 | battery_level(self, x) |The level of the battery is x (e.g., HIGH or LOW)| 
 
-The examples presented in the next table are for illustration purposes (i.e., they are not implemented in the current version of Aerostack):
+The examples presented in the next table are for illustration purposes (i.e., not all of them they are not implemented in the current version of Aerostack):
 
 | Predicate    |  Description |   
 | :-----------| :---------| 			
