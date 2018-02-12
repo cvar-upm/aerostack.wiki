@@ -1,6 +1,6 @@
 
 
-<p align="center">[[Files/CoverPage.png]]</p>
+<p align="center">[[Files/CoverPageLevant.png]]</p>
 
 <p align="center">Example of search and rescue mission using Aerostack:</p>
 
