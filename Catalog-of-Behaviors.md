@@ -75,7 +75,7 @@ The robot pays attention to visual markers. **Type:** recurrent behavior.
 
 **Behavior** `SELF_LOCALIZE_BY_ODOMETRY`
 
-The robot self localizes using odometry. **Type:** recurrent behavior.
+The robot self localizes using odometry. To obtain good trajectories with visual odometry it is necessary to fly in a controlled environment (e.g., good illumination without reflections and a non visually uniform ground). **Type:** recurrent behavior.
 
 **Behavior** `SELF_LOCALIZE_BY_VISUAL_MARKERS`
 
@@ -114,6 +114,5 @@ This behavior presents (e.g., through a pop-up window) a text message related to
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
 | MESSAGE |text| MESSAGE: "The image of the front camera has been classified into the category 'hole'"|
-
 
 
