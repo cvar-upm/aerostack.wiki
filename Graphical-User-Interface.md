@@ -41,7 +41,7 @@ The control panel is divided into three main areas: general state of the vehicle
 
 In the central area, the operator can change the operation mode: keyboard teleoperation (the user controls the movements using the keyboard), guided by Python mission (a mission file written in Python specifies the mission to be followed), guided by TML mission (a mission file written in TML language specifies the mission to be followed), and guided by behavior trees (a behavior tree created by the user specifies the mission the drone will follow).
 
-### Keyboard teleoperation
+## Keyboard teleoperation
 
 When the operation mode is set with the value keyboard teleoperation, the operator can control the movements of the robot with the keyboard. In the control panel, the available operation command is take off.
 
@@ -55,41 +55,23 @@ Besides these actions, the operator can control the movements using the followin
 
 [[Files/GUIKeyboardTeleoperationGuide.png]]
 
-### Operation guided by Python mission
+## Operation guided by a mission plan
 
-If the operation mode is guided by a Python mission, the area for operation commands shows a button to start the mission and a button to import the mission from a file.  
+The operation can be guided by a mission plan. A mission plan can be specified using one of the following options: 
+
+- [[TML Language]]. TML is a mission specification language designed specifically for Aerostack using a task-based approach. 
+- [[Behavior Tree]]. A mission plan can be specified graphically using a behavior tree.
+- [[Python Language]]. It is also possible to use Python (with a specialized library) to formulate mission plans.
+
+For example, the next figure shows that the operation is set to be guided by a Python mission:
 
 [[Files/HMIControlPanelStartMission.png]]
 
-The operator can import a text file with the mission plan specified in [[Python Language]] (consult the previous link to know how to specify a mission plan in this language).
-
-Once the operator starts the mission, the control panel shows other buttons. The operator can choose to perform an emergency land by pressing the "Emergency land" button or to stop the execution of the mission by pressing the "Abort mission" button but keep in mind this action will not land the robot. Pressing either one of these buttons will allow the user to select another Python mission file or to re-start the current mission.
+In this case, the operator can import a text file with the mission plan specified in Python and, then, start the mission execution. Once the operator starts the mission, the control panel shows other buttons. 
 
 [[Files/HMIControlPanelAbortMission.png]]
 
-### Operation guided by TML mission
-
-The operator can use the TML language to guide the mission execution. TML is a mission specification language designed specifically for Aerostack using a task-based approach. See the following link to know how to specify a mission in this language:
-
-- [[TML Language]]
-
-To use the TML language for a mission, the operator sets the operation mode in the control panel to the value guided by TML mission. 
-
-[[Files/GUIControlPanelTMLStart.png]]
-
-The operator can import a text file with the mission plan specified in TML. When the operator starts the mission, the control panel shows buttons to abort the mission or execute an emergency land: 
-
-[[Files/GUIControlPanelTMLAbort.png]]
-
-### Operation guided by behavior trees
-
-If the operation mode is guided by behavior trees, the area for operation commands shows buttons to import the mission and  start the mission. The operator can specify a mission as a [[Behavior Tree]] (consult the previous link to know how to specify a mission plan with a behavior tree).
-
-[[Files/GUIControlPanelBTStart.png]]
-
-When the operator starts the mission, the control panel shows the buttons to abort the mission or execute an emergency land: 
-
-[[Files/GUIControlPanelBTExecuting.png]]
+The operator can choose to perform an emergency land by pressing the "Emergency land" button or to stop the execution of the mission by pressing the "Abort mission" button but keep in mind this action will not land the robot. Pressing either one of these buttons will allow the user to select another Python mission file or to re-start the current mission.
 
 ## The parameter viewer
 
