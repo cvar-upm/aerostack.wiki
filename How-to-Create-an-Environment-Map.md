@@ -8,7 +8,7 @@ To edit the current map or to create a new one, press the 'Edit Map' button in t
 
 To start the creation of a new map in the environment viewer widget, you have to press the 'New' button. A window dialog will be displayed, allowing the user to set the X size and the Y size of the map and its starting point. Press accept and the new map will be created. Four walls will be created to delimit the map zone.
 
-[[Files/HMINewMap.png]]
+[[Files/GUINewMap.png]]
 
 ## Creating new objects
 
