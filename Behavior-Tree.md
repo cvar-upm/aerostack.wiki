@@ -1,6 +1,6 @@
 A behavior tree is a visual modelling language that employs a defined graphical notation to represent the behavior of a system. It is commonly used to create the artificial intelligence of games, thanks to their easy implementation and understanding.
 
-[[Files/HMIBehaviorTree.png]]
+[[Files/GUIBehaviorTree.png]]
 
 ## Node types
 
