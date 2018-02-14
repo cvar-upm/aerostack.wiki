@@ -1,65 +1,71 @@
 # Install Aerostack
 
-### Previous requirements
+## Previous requirements
 
-Before the installation, you need to meet these requirements:
+To install Aerostack, you need to meet these requirements:
 
+- A non-ARM architecture computer.
+- 2 GB of free disk space.
+- (Good) internet connection.
+- Linux operating system **Ubuntu 16.04** (64 bit) installed. Aerostack should also work on any other mainstream Linux distributions. The code requires a compiler that is compatible with the C++11 standard.
+- **Robot Operating System** (ROS), **Kinetic** distribution installed. You can get ROS Kinetic following [these instructions](http://wiki.ros.org/kinetic/Installation/Ubuntu).
 
- - A  non-ARM architecture computer.
- - 2 GB of free disk space.
- - Internet connection.
- - Linux operating system **Ubuntu 16.04** (64 bit) installed. Aerostack should also work on any other mainstream Linux distributions. The code requires a compiler that is compatible with the C++11 standard.
- - **Robot Operating System** (ROS), **Kinetic** distribution installed. You can get ROS Kinetic following [these instructions](http://wiki.ros.org/kinetic/Installation/Ubuntu).
+## License agreement
 
-### Installation process
-Before the installation, you must read and accept the conditions defined by the software [License](https://github.com/Vision4UAV/Aerostack/wiki/License). Then, open one terminal window and enter the commands bellow.
+Before the installation, you must read and accept the conditions defined by the software [license](https://github.com/Vision4UAV/Aerostack/wiki/License). 
 
- 1. Download the installation script file from our GitHub repository:
-	$ git clone https://github.com/Vision4UAV/Aerostack_installer ~/temp
-	
- 2. Run the installation script file (this process will take a few minutes, wait until the whole project is compiled and installed) :
-	 $ ~/temp/installation_script.sh
+## Installation process
 
-	
- 3. Re-open the terminal and Aerostack is ready to be used.
+Open a terminal window and write the commands below corresponding to the following steps:
+
+1. Download the installation script file from our GitHub repository:
+
+        $ git clone https://github.com/Vision4UAV/Aerostack_installer ~/temp
+
+1. Run the installation script file (this process will take a few minutes, wait until the whole project is compiled and installed):
+
+        $ ~/temp/installation_script.sh
+
+1. Re-open the terminal and Aerostack is ready to be used.
  
-### Verify correct installation
+## Verify correct installation
 
-To verify that Aerostack is correctly installed, follow the steps in the *Launch Aerostack with simple simulator*  section from "Teleoperate a simulated drone" tutorial.
+To verify that Aerostack is correctly installed, execute a simulated mission such as:
 
-### Update Aerostack
+- [[Simulated quadrotor]]
+
+## Update Aerostack
 
 If you have an old version of Aerostack and you want to update it to the latest release open a terminal window and enter the commands bellow.
 
- 1. Go to the  Aerostack workspace folder already pointed by the variable $AEROSTACK_STACK:
+1. Go to the  Aerostack workspace folder already pointed by the variable $AEROSTACK_STACK:
 
-	 $ cd $AEROSTACK_STACK
+         $ cd $AEROSTACK_STACK
 	 
- 2. Update the stack:
+1. Update the stack:
 
-	 $ git pull origin master
+         $ git pull origin master
 
- 3. Update  all submodules recursively:
+1. Update  all submodules recursively:
 
-	 $ git submodule update --init --recursive
-
+         $ git submodule update --init --recursive
 
 Sometimes, you will need to install new dependencies or update the old dependencies what is done by executing the following command:
 
-    $ $AEROSTACK_STACK/installation/installation_dep_script.sh
+         $ $AEROSTACK_STACK/installation/installation_dep_script.sh
 
+> NOTE: Be sure that you are connected to Internet when you compile Aerostack. This is because certain packages (e.g., opentld) need to be updated from remote repositories.
 
+## Common installation problems
 
-NOTE: Be sure that you are connected to Internet when you compile Aerostack. This is because certain packages (e.g., opentld) need to be updated from remote repositories.
-
-### Common installation problems
 | Problem | Solution |
 |--|--|
 | The program 'git' is currently not installed | Execute $sudo apt install git |
 | Unable to access 'https://github.com/Vision4UAV/Aerostack_installer/'|Check your internet connection |
 | Catkin_make: command not found|Install ROS kinetic before installing Aerostack |
 
+## Example video
 
-### Video tutorial
+In the following video you can see the complete installation process.
 
   [ ![Install tutorial](https://img.youtube.com/vi/iOfNoWsvxS0/0.jpg)](https://youtu.be/iOfNoWsvxS0)
