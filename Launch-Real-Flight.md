@@ -34,3 +34,7 @@ Now, it is possible to operate the drone through the user interface controls (se
 
 [[Files/GUIEnvironmentViewer.png]]
 
+To stop and terminate all program executions, it is necessary to perform the following steps in the terminal console:
+
+        $ cd ${AEROSTACK_STACK}/launchers 
+        $ ./stop.sh
