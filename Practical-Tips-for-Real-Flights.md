@@ -66,7 +66,7 @@ Whenever the drone is disconnected (because of a battery change or a similar rea
 If any of the processes crash, it is necessary to restart Aerostack to ensure everything is loaded correctly.
 
 ### OpenTLD GUI for Visual Servoing
-When you are using the OpenTLD GUI you have to press the F5 button to refresh the image o the screen, select the area you want the drone to follow and then press and hold (just for few seconds) the ENTER key. Then the drone will start following the selected area. 
+When you are using the OpenTLD GUI you have to press the F5 button to refresh the image on the screen, select the area you want the drone to follow and then press and hold (just for few seconds) the ENTER key. Then the drone will start following the selected area. 
 
 ### Emergency mode
 This state is used by the AR Drone to stop each of the rotors. This can be useful if the drone stops responding or it runs into an obstacle. To enter emergency mode you have two ways:
