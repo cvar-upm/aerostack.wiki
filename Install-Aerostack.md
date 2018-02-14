@@ -1,5 +1,3 @@
-# Install Aerostack
-
 ## Previous requirements
 
 To install Aerostack, you need to meet these requirements:
