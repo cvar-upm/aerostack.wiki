@@ -116,9 +116,9 @@ To know the available behaviors the robot can perform, consult the following lis
 
 ## Import the mission file
 
-The operator can write the mission in any XML file (e.g., "my_tml_mission.xml"). Then, to be used by the Aerostack, the operator may use the Aerostack GUI to import this file. 
+The operator can write the mission in any XML file (e.g., `my_tml_mission.xml`). Then, to be used by the Aerostack, the operator may use the Aerostack GUI to import this file. 
 
-The effect of this action is that the file "my_tml_mission.xml" is copied to a file called `mission_specification_file.xml` (this is the default name, as it is established in the .launch file located within the `launch` directory in the repository `task_based_mission_planner_process`) and this file is located in `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `drone{Id}` (`{Id}` = 00, 01, 02, ...). 
+The effect of this action is that the file `my_tml_mission.xml` is copied to a file called `mission_specification_file.xml` (this is the default name, as it is established in the .launch file located within the `launch` directory in the repository `task_based_mission_planner_process`) and this file is located in `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `drone{Id}` (`{Id}` = 00, 01, 02, ...). 
 
 ## Check syntax errors
 
