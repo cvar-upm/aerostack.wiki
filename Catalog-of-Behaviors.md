@@ -56,6 +56,8 @@ The robot keeps doing the action while waiting for timeout or seeing a certain v
 
 The robot follows the image of a moving object, keeping a certain constant distance between the robot and the object. The operator selects the image to follow through the user interface. **Type:** recurrent behavior.
 
+To select the object image to follow using the OpenTLD GUI you have to press the F5 button to refresh the image on the screen, select the area you want the drone to follow and then press and hold (just for few seconds) the ENTER key. Then the drone will start following the selected area. 
+
 **Action** `GO_TO_POINT`
 
 The robot goes to a given point avoiding obstacles. The robot generates automatically a trajectory that avoids obstacles. The trajectory follows horizontal movements in two dimensions (2D). The point can be expressed using absolute coordinates (argument “coordinates”) or coordinates relative to the vehicle (argument “relative coordinates”). **Type:** goal-based behavior.
@@ -114,5 +116,4 @@ This behavior presents (e.g., through a pop-up window) a text message related to
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
 | MESSAGE |text| MESSAGE: "The image of the front camera has been classified into the category 'hole'"|
-
 
