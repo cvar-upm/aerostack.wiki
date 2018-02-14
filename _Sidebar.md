@@ -16,6 +16,8 @@
 * [[Python Language]]
 
 **Tutorials** [Beginners]
+* Installation:
+    - [[Install Aerostack]]
 * Prepare the Mission:
     - [[Configure Map]]
     - [[Specify Mission Tasks]]
