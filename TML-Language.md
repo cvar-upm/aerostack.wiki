@@ -134,7 +134,7 @@ File loaded without errors! Waiting to start ...
 
 ## Publications
 
-Please, note that these publications corresponds to a previous version of TML that uses "actions" and "skills" instead of "behaviors":
+Please, note that these publications correspond to a previous version of TML that uses "actions" and "skills" instead of "behaviors":
 
 - M. Molina, R. A. Suarez-Fernandez, C. Sampedro, J. L. Sanchez-Lopez, P. Campoy, (2017): [TML: a language to specify aerial robotic missions for the framework Aerostack](https://www.researchgate.net/publication/320309096_TML_a_language_to_specify_aerial_robotic_missions_for_the_framework_Aerostack). International Journal of Intelligent Computing and Cybernetics, Vol. 10 Issue: 4, pp.491-512. 
 
