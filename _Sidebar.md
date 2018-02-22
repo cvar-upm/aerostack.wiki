@@ -2,7 +2,7 @@
 * [[What is Aerostack]]
 * [[Getting Started]]
 * [[License]]
-* [[List of distributions]]
+* [[List of Distributions]]
 
 **Components**
 * [[Aerostack Architecture]]
@@ -13,7 +13,7 @@
 
 **Mission Plan Specification**
 * [[TML Language]]
-* [[Behavior tree]]
+* [[Behavior Tree]]
 * [[Python Language]]
 
 **Tutorials** [Beginners]
@@ -27,11 +27,11 @@
     - [[Launch Real Flight]]
     - [[Practical Tips for Real Flights]]
 * Mission examples:
-    - [[Simulated Quadrotor]]
+    - [[Teleoperate a Simulated Drone]]
     - [[AR Drone and Visual Markers]]
 
 **Tutorials** [Advanced]
-* [[How to program a new behavior]]
+* [[How to Program a New Behavior]]
 * [[Setup the Communication Network]]
 * [[Wi Fi Communication with Multiple Drones]]
 * [[Calibrate Controllers]]
