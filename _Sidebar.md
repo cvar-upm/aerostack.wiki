@@ -7,7 +7,6 @@
 **Components**
 * [[Aerostack Architecture]]
 * [[Graphical User Interface]]
-* [[Alphanumeric User Interface]]
 * [[Catalog of Behaviors]] 
 * [[Memory of Beliefs]]
 
