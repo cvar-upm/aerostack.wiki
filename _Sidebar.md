@@ -16,7 +16,7 @@
 * [[Behavior Tree]]
 * [[Python Language]]
 
-**Tutorials** [Beginners]
+**Tutorials** [First steps]
 * Installation:
     - [[Install Aerostack]]
 * Prepare the Mission:
@@ -26,9 +26,10 @@
 * Execute the Mission:
     - [[Launch Real Flight]]
     - [[Practical Tips for Real Flights]]
-* Mission examples:
-    - [[Teleoperate a Simulated Drone]]
-    - [[AR Drone and Visual Markers]]
+
+**Tutorials** [Missions examples]
+*  [[Teleoperate a Simulated Drone]]
+*  [[AR Drone and Visual Markers]]
 
 **Tutorials** [Advanced]
 * [[How to Program a New Behavior]]
