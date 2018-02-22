@@ -1,5 +1,7 @@
 
-This page describes the graphical user interface (GUI) of Aerostack 2.0 (Levant distribution). The GUI allows an operator to operate with an aerial robot from a ground station, observing states and dynamics. The GUI presents graphical views and images to help the operator to understand both the external and internal behavior of the robot.
+This page describes the graphical user interface (GUI) of Aerostack. The GUI allows an operator to operate with an aerial robot from a ground station, observing states and dynamics. The GUI presents graphical views and images to help the operator to understand both the external and internal behavior of the robot.
+
+Besides the GUI, Aerostack also includes an [[alphanumeric user interface]] to monitor basic parameters and to send commands to the robot using the keyboard.
 
 The GUI offers to the robot operators a bi-directional communication with each aerial robot system. Both communication directions are equally important because:
 
