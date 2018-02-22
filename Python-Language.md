@@ -18,18 +18,18 @@ The function `runMission()` is a special function that will get executed when th
 
 ### 2. Recurrent behaviors
 
-Recurrent behaviors don't terminate until they are inhibited, so they mustn't be executed with the function `executeBehavior()`, or they will block the program with and endless loop. In order to activate a behavior without waiting for its termination, the function `activateBehavior()` is provided. To inhibit a recurrent behavior, use the function `inhibitBehavior()`.
+Recurrent behaviors don't terminate until they are inhibited, so they mustn't be executed with the function `executeBehavior()`, or they will block the program with and endless loop. In order to activate a behavior without waiting for its termination, the function `activateBehavior()` is provided. To inhibit a recurrent behavior, use the function `inhibitBehavior()`. When a behavior needs to be inhibited, you should set the Unique identifier (uid) as the parameter of the function. The UID is given when a behavior is activated by using the ```activateBehavior()``` function.
 
 ```python
 import executive_engine_api as api
 
 def runMission():
-  api.activateBehavior('SELF_LOCALIZE_BY_ODOMETRY')
+  ack, uid_localization = api.activateBehavior('SELF_LOCALIZE_BY_ODOMETRY')
 
   api.executeBehavior('TAKE_OFF')
   api.executeBehavior('LAND')
 
-  api.inhibitBehavior('SELF_LOCALIZE_BY_ODOMETRY')
+  api.inhibitBehavior(uid_localization)
 ```
 
 
@@ -66,7 +66,7 @@ import executive_engine_api as api
 import random
 
 def runMission():
-  api.activateBehavior('SELF_LOCALIZE_BY_ODOMETRY')
+  ack, uid_localization = api.activateBehavior('SELF_LOCALIZE_BY_ODOMETRY')
   api.executeBehavior('TAKE_OFF')
 
   # Memorize starting point
@@ -76,9 +76,9 @@ def runMission():
   else:
     startingPoint = [0, 0, 0.7]
 
-  api.inhibitBehavior('SELF_LOCALIZE_BY_ODOMETRY')
+  api.inhibitBehavior(uid_localization)
 
-  api.activateBehavior('SELF_LOCALIZE_BY_VISUAL_MARKERS')
+  ack, uid_localization = api.activateBehavior('SELF_LOCALIZE_BY_VISUAL_MARKERS')
   objectFound = False
   # Start searching for object
   while not objectFound:
@@ -105,7 +105,7 @@ def runMission():
     # Drop object
     api.removeBelief('picked_up(object_1)')
 
-  api.inhibitBehavior('SELF_LOCALIZE_BY_VISUAL_MARKERS')
+  api.inhibitBehavior(uid_localization)
 
   api.executeBehavior('LAND')
 
