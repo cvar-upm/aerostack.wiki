@@ -9,7 +9,7 @@ It is important to note that there are two types of behaviors:
 
 You can consult the following link to know how to add your own behaviors:
 
-- [[How to program a new behavior]]
+- [[Program new behaviors]]
 
 ## Motion behaviors
 
