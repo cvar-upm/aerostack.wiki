@@ -10,21 +10,18 @@
 * [[Catalog of Behaviors]] 
 * [[Memory of Beliefs]]
 
-**Mission Plan Specification**
-* [[TML Language]]
-* [[Behavior Tree]]
-* [[Python Language]]
-
-**Tutorials** [Beginners]
+**Basic tasks**
 * Installation:
     - [[Install Aerostack]]
 * Prepare the Mission:
     - [[Configure Map]]
-    - [[Specify Mission Tasks]]
+    - [[Specify a Mission Plan]]
     - [[Configure Launcher]]
 * Execute the Mission:
     - [[Launch Real Flight]]
     - [[Practical Tips for Real Flights]]
+
+**Tutorials**
 * [[Example Missions]]
 
 **Tutorials** [Advanced]
