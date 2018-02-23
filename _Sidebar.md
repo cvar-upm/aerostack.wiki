@@ -11,7 +11,7 @@
 * [[Memory of Beliefs]]
 
 **Basic tasks**
-* Installation:
+* Install Software:
     - [[Install Aerostack]]
 * Prepare the Mission:
     - [[Configure Launcher]]
