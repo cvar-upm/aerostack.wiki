@@ -14,24 +14,19 @@
 * Installation:
     - [[Install Aerostack]]
 * Prepare the Mission:
+    - [[Configure Launcher]]
     - [[Configure Map]]
     - [[Specify a Mission Plan]]
-    - [[Configure Launcher]]
 * Execute the Mission:
     - [[Launch Real Flight]]
     - [[Practical Tips for Real Flights]]
 
 **Tutorials**
 * [[Example Missions]]
+* [[Program New Behaviors]]
+* [[Add New Hardware]]
+* [[Setup Communications]]
 
-**Tutorials** [Advanced]
-* [[How to Program a New Behavior]]
-* [[Setup the Communication Network]]
-* [[Wi Fi Communication with Multiple Drones]]
-* [[Calibrate Controllers]]
-* [[Add a New Camera]]
-* [[Add a GPS Sensor]]
-* [[Use Aerostack for a New Physical Platform]]
 
 **More information**
 * [[Publications]]
