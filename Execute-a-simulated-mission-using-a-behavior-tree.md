@@ -21,11 +21,11 @@ Once inside the behavior tree editor mode, press 'New' button to create a new be
 
   ![](Files/CreateNewBehaviorTree.png)
 
-Now you will define and add one to one the children to the node by clicking-right in the desired node and select the option 'Add child'. 
+Now, you can add node children to the root by clicking-right in the root node and select the option 'Add child'. 
 
   ![](Files/AddChild.png)
 
-Create the following children in the next order:
+Create the following children in the following order:
 
   * Firstly, drone must take off.
   * Save the current position on X, Y and Z variables that you will need later.
@@ -37,11 +37,11 @@ Details about the editing a behavior tree can be consulted here:
 
 * How to edit a [[behavior tree]].
 
-When you finish to define the mission you can save the behavior tree in an external file (a .yaml file) by pressing the 'Export' button.
+When you finish to define the mission you can save the behavior tree in an external file (a .yaml file) by pressing the 'Export' button. This file can be imported later by pressing the 'Import' button.
 
 ![](Files/SaveBehaviorTree.png)
 
-Finally, click 'Accept' button to exit from the edition mode and return menu principal.
+Finally, click 'Accept' to exit from the edition mode.
 
 ## Execute the behavior tree
 
