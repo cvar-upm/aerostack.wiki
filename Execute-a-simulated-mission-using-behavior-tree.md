@@ -1,0 +1,41 @@
+The following sections describe how to create and execute a behavior tree.
+
+## Create a behavior tree
+
+You must be in the behavior tree editor mode. First change the operation mode to 'Guided by behavior trees' in the control panel.
+
+  ![](Files/GuidedByBehaviorTress.png)
+
+Next press 'Edit mission' button at the right bottom corner of the window to create a new one. 
+
+  ![](Files/PressEditMission.png)
+
+Once inside the behavior tree editor mode, press 'New' button to create a new behavior tree. A dialog window is displayed asking for the name of mission. It creates a new sequence root node.
+
+  ![](Files/CreateNewBehaviorTree.png)
+
+Now you will define and add one to one the children to the node by clicking-right in the desired node and select the option 'Add child'. 
+
+  ![](Files/AddChild.png)
+
+Create the following children in the next order:
+
+  * Firstly, drone must take off.
+  * Save the current position on X, Y and Z variables that you will need later.
+  * Order the drone to go the following position: (X=6, Y=14, Z=1). Next order the drone to go: (X=1, Y=12, Z=1).
+  * Order the drone to go initial position. Use the variables that you save it when you started.
+  * Finally, order the drone land.
+
+Details about the editing a behavior tree can be consulted here:
+
+* How to edit a [[behavior tree]].
+
+When you finish to define the mission you can save the behavior tree in an external file (a .yaml file) by pressing the 'Export' button.
+
+![](Files/SaveBehaviorTree.png)
+
+Finally, click 'Accept' button to exit from the edition mode and return menu principal.
+
+## Execute the behavior tree
+
+When you come back to main window, you can see the structure of behavior tree on right. To start the mission you only have press the 'Start' button.The drone will execute the children to the node defined in order.
