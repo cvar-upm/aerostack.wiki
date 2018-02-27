@@ -1,6 +1,13 @@
-The following sections describe how to create and execute a behavior tree.
+This page describes a simple example that illustrates how to create and execute a mission using a behavior tree. In this example we assume that the environment map is already created with several obstacles. The mission performs the following steps:
 
-## Create a behavior tree
+1. Take off
+1. Save the current position as home base
+1. Go to the point A (6,14,1)
+1. Go to the point B (1,12,1)
+1. Go to home base
+1. Land
+
+## Create the behavior tree
 
 You must be in the behavior tree editor mode. First change the operation mode to 'Guided by behavior trees' in the control panel.
 
