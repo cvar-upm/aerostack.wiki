@@ -3,32 +3,6 @@ This page describes the graphical user interface (GUI) of Aerostack. The GUI all
 
 Besides the GUI, Aerostack also includes an [[alphanumeric user interface]] to monitor basic parameters and to send commands to the robot using the keyboard.
 
-The GUI offers to the robot operators a bi-directional communication with each aerial robot system. Both communication directions are equally important because:
-
-- The communication from the robotic agent to the operator is needed to monitor its state and the performance of the requested mission. This will allow the operator to actuate in case of a need to redefine or abort the mission. A good user graphical interface simplifies this task.
-
-- The communication from the operator to the robotic agent is needed if a non-rigid behavior is required to accomplish the goal, making it possible to redefine the mission and also to start, stop, abort the mission or repair certain unexpected malfunctions that may occur during the mission execution.
-
-In general, the operator can use a graphical user interface to perform the following types of tasks:
-
-- Specify the robot’s behavior in advance (robot set up). Before a mission starts, the operator can specify what kind of behavior the robot must follow by selecting an operation mode (teleoperated, guided by python mission plan or guided by behavior trees), selecting this way a mission to be done.
-
-- Monitor the robot’s behavior during a complex mission. The operator can monitor the state and the performance of a requested mission. Here, a non-rigid behavior is required, making it possible to redefine the mission and also to start, stop, abort the mission or repair certain unexpected malfunctions that may occur during the mission execution. A good graphical user interface simplifies this task.
-
-- Operate manually with simple movements. The operator can operate manually the robot using the keyboard to send basic motion commands (move forwards, backwards, etc.) and emergency actions (land, stop, reset, etc.).
-
-- Collect data for later use. The operator can also use the GUI to collect relevant data to be used later. This includes, for example, images (photographs, videos) or data from other types of sensors (lidar, temperature, etc.).
-
-The GUI includes some procedures used in most of the standard user interfaces to operate with aerial vehicles. The GUI also includes other specific features. For example, when an operator monitors the robot’s behavior during a mission, it is possible to distinguish between different levels of descriptions:
-
-- *Mission level*. This level corresponds to the language used to describe the mission goals. Here the operator and the vehicle use concepts such as the following: mission, task, behavior, task or belief.
-
-- *Operation level*. This level corresponds to observed facts or derived facts by the vehicle during its operation. Here the operator uses the following concepts: internal states, (e.g., battery state, armed or disarmed, flying or landed, state of wifi connection, etc.), parameters measured by sensors or computed by specific algorithms (pose, yaw, pitch, roll, etc.), and images obtained from cameras.
-
-- *Software level*. This corresponds to the internal behavior of the vehicle, related to the execution of running processes and internal error messages.
-
-The GUI presents information at the different levels. This requires the corresponding translation procedures and specific data structures. For example, the GUI keeps a relation between each capability (at mission level) and the corresponding set of running processes (at software level). Operators who are not familiar with software architectures can consult information at mission level, which is more abstract, avoiding specific details of software execution. On the other hand, operators who are interested in software debugging and maintenance can use the software level to get more details about the mission execution.
-
 ## Windows layout
 
 The figure below shows a sample screen of the user interface with the windows layout with main parts: the **control panel** on the upper left side of the image, the **dynamics viewer** on the lower left side, the windows for detailed content on the right hand side of the screen with  different tabs (environment, parameters, the camera viewer or the execution viewer). At the top, there are drop-down menus to perform additional tasks related to standard procedures. 
