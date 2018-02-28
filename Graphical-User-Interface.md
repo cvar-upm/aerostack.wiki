@@ -95,7 +95,9 @@ The execution viewer shows the current state of the execution in two windows:
 
 - The behavior viewer shows the list of active behaviors. The list is updated each time a behavior is started or stopped.
 
-- The belief viewer shows the content of the memory of beliefs. This list is updated each time a belief is added, modified or removed. 
+- The belief viewer shows the content of the memory of beliefs. This list is updated each time a belief is added, modified or removed.
+
+If you right-click on the components of these windows, you can remove or add dynamically behaviors or beliefs.
 
 [[Files/GUIBehaviorViewer.png]]
 
