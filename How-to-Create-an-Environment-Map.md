@@ -51,3 +51,7 @@ To use the map in a mission, just press the button 'Accept', and the configurati
 Here you can download a video showing an example of map environment configuration:
 
 - [Example video](https://raw.githubusercontent.com/wiki/Vision4UAV/Aerostack/Files/VideoMapConfiguration.mp4)
+
+See here another video that presents this process:
+
+[![](https://img.youtube.com/vi/KqlVdzQnSf0/0.jpg)](https://www.youtube.com/watch?v=KqlVdzQnSf0)
