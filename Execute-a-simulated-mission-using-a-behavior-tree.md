@@ -46,3 +46,7 @@ Finally, click 'Accept' to exit from the edition mode.
 ## Execute the behavior tree
 
 When you come back to main window, you can see the structure of behavior tree on right. To start the mission you only have press the 'Start' button.The drone will execute the children to the node defined in order.
+
+See here a video that presents this process:
+
+[![Launch tutorial](https://img.youtube.com/vi/orUlz65dxo0/0.jpg)](https://www.youtube.com/watch?v=orUlz65dxo0)
