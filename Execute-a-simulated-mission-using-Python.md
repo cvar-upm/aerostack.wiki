@@ -59,7 +59,7 @@ Finally, we execute the `'LAND'` behavior to make the drone decrease altitude an
 
 ### Execute the mission with the simple simulator
 
-Now we are going to execute the previous mission. Before all, we have to [launch Aerostack with simple simulator](link%20to%20teleoperateASimulatedDrone/launchAerostackWithSImpleSimulator). Then select the `Guided by Python mission`option in the dropdown menu in the middle section of Control Panel. Two new buttons will appear: `Start mission`and `Abort mission`.
+Now we are going to execute the previous mission. Before all, we have to launch Aerostack with simple simulator. Then, select the `Guided by Python mission` option in the dropdown menu in the middle section of Control Panel. Two new buttons will appear: `Start mission`and `Abort mission`.
 
 ![View of Control Panel Python Mission](Files/GUIControlPanelStartMission.png)
 
