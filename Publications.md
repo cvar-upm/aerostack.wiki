@@ -30,6 +30,8 @@ Other related papers:
 
 ### Human Robot Interaction
 
+- M. Molina, P. Frau, D. Maravall (2018). [A Collaborative Approach for Surface Inspection Using Aerial Robots and Computer Vision](http://www.mdpi.com/1424-8220/18/3/893). Sensors, 18(3), 893; doi:10.3390/s18030893
+
 - M. Molina, P. Frau, D. Maravall, J.L. Sanchez-Lopez, H. Bable, P. Campoy (2017): [Human-Robot Cooperation in Surface Inspection Aerial Missions](http://www.imavs.org/papers/2017/135_imav2017_proceedings.pdf). The International Micro Air Vehicle Conference and Competition, IMAV 2017, Toulouse, France.
 
 -  R.A. Suarez Fernandez, J. L. Sanchez-Lopez,  C. Sampedro, H. Bavle, M. Molina, and P. Campoy (2016): [Natural User Interfaces for Human-Drone Multi-Modal Interaction](http://oa.upm.es/43928/1/ICUAS16_0195_FI.pdf). ICUAS 2016, Arlington, USA.
