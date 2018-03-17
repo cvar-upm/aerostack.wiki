@@ -11,18 +11,14 @@
 * [[Catalog of Behaviors]] 
 * [[Memory of Beliefs]]
 
-**Basic tasks**
-* Install Software:
-    - [[Install Aerostack]]
-* Prepare the Mission:
-    - [[Configure Launcher]]
-    - [[Configure Map]]
-    - [[Specify a Mission Plan]]
-* Execute the Mission:
-    - [[Example Missions]]
-    - [[Practical Tips for Real Flights]]
+**Prepare the Mission**
+* [[Configure Launcher]]
+* [[Configure Map]]
+* [[Specify a Mission Plan]]
+* [[Practical Tips for Real Flights]]
 
 **Tutorials**
+* [[Example Missions]]
 * [[Program New Behaviors]]
 * [[Add New Hardware]]
 * [[Setup Communications]]
