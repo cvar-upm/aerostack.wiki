@@ -1,6 +1,7 @@
-**Introduction**
+**Getting started**
 * [[What is Aerostack]]
-* [[Getting Started]]
+* [[Install Aerostack]]
+* [[Launch Real Flight]]
 * [[License]]
 * [[List of Distributions]]
 
@@ -18,15 +19,13 @@
     - [[Configure Map]]
     - [[Specify a Mission Plan]]
 * Execute the Mission:
-    - [[Launch Real Flight]]
+    - [[Example Missions]]
     - [[Practical Tips for Real Flights]]
 
 **Tutorials**
-* [[Example Missions]]
 * [[Program New Behaviors]]
 * [[Add New Hardware]]
 * [[Setup Communications]]
-
 
 **More information**
 * [[Publications]]
