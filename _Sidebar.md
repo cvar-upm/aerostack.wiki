@@ -11,13 +11,8 @@
 * [[Catalog of Behaviors]] 
 * [[Memory of Beliefs]]
 
-**Prepare the Mission**
-* [[Configure Launcher]]
-* [[Configure Map]]
-* [[Specify a Mission Plan]]
-* [[Practical Tips for Real Flights]]
-
 **Tutorials**
+* [[Prepare the Mission]]
 * [[Example Missions]]
 * [[Program New Behaviors]]
 * [[Add New Hardware]]
@@ -30,5 +25,4 @@
 
 **More information**
 * [[Publications]]
-* [Vision & Aerial Robotics:](http://vision4uav.com)
-* [Stack pre-release 2013](http://www.vision4uav.eu/?q=quadrotor_stack "http://www.vision4uav.eu")
+* [Research Group CVAR](http://www.visionaerialrobotics.com)
