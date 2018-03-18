@@ -23,9 +23,12 @@
 * [[Add New Hardware]]
 * [[Setup Communications]]
 
+**International competitions**
+* [2nd prize at IMAV 2017](https://www.youtube.com/watch?v=HOR8kDi8EDI)
+* [[4nd place at IMAV 2016]]
+* [1st prize at IMAV 2013](http://www.vision4uav.eu/?q=swarm "http://www.vision4uav.eu")
+
 **More information**
 * [[Publications]]
 * [Vision & Aerial Robotics:](http://vision4uav.com)
-    - [2nd prize at IMAV 2017](https://www.youtube.com/watch?v=HOR8kDi8EDI)
-    - [1st prize at IMAV 2013](http://www.vision4uav.eu/?q=swarm "http://www.vision4uav.eu")
-    - [Stack pre-release 2013](http://www.vision4uav.eu/?q=quadrotor_stack "http://www.vision4uav.eu")
+* [Stack pre-release 2013](http://www.vision4uav.eu/?q=quadrotor_stack "http://www.vision4uav.eu")
