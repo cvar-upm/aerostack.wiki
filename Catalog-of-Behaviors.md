@@ -83,10 +83,6 @@ The robot self localizes using odometry. To obtain good trajectories with visual
 
 The robot self localizes using visual markers (ArUco markers). **Type:** recurrent behavior.
 
-**Behavior** `RECOGNIZE_SURFACE_IMPERFECTION`
-
-The robot recognizes imperfections (holes and fissures) in a surface observed by the camera. **Type:** recurrent behavior.
-
 **Behavior** `VERIFY`
 
 The robot checks if a condition is satisfied. The result is true if the condition is satisfied. Otherwise, the result is false. **Type:** deliberative behavior.
@@ -109,11 +105,4 @@ This behavior presents (e.g., through a pop-up window) a text message and a list
 | MESSAGE |text| MESSAGE: "The light intensity is very low"|
 | OPTIONS |list of texts| OPTIONS: ["Turn on light","Land"]|
 
-**Behavior** `REQUEST_OPERATOR_CONFIRM_RECOGNITION`
-
-This behavior presents (e.g., through a pop-up window) a text message related to the uncertain recognition of an object. The window presents two options to the operator: confirm or reject. The operator selects one of the options and the selection is written in the belief memory. **Type:** goal-based behavior.
-
-| Arguments    |   Format  |  Example |  
-| :-----------| :---------| :--------|
-| MESSAGE |text| MESSAGE: "The image of the front camera has been classified into the category 'hole'"|
 
