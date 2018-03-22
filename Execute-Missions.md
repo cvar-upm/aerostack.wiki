@@ -1,18 +1,18 @@
-Here you can find a list of tutorials describing how to use Aerostack for different tasks oriented to execute missions.
+Here you can find a list of tutorials describing how to use Aerostack for different tasks oriented to execute missions. It is recommended to complete the list of tutorials to learn the available features.
 
-Prepare mission:
+## Prepare a mission
 
 1. [[Configure Launcher]]
 1. [[Configure Map]]
 
-Simulated missions:
+## Executed simulated missions:
 
 1. [[Teleoperate a simulated drone]]
 1. [[Execute a simulated mission using a behavior tree]]
 1. [[Execute a simulated mission using TML]]
 1. [[Execute a simulated mission using Python]]
 
-Real flight missions:
+## Execute real flight missions using AR Drone 2.0:
 
 1. [[Launch real flight]]
 1. [[AR Drone and visual markers]]
