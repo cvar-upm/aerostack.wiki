@@ -1,9 +1,9 @@
-Here you can find a list of tutorials describing how to use Aerostack for different mission types.
+Here you can find a list of tutorials describing how to use Aerostack for different tasks oriented to execute missions.
 
 Prepare mission:
 
-* [[Configure Launcher]]
-* [[Configure Map]]
+1. [[Configure Launcher]]
+1. [[Configure Map]]
 
 Simulated missions:
 
