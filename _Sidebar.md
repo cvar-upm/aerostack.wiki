@@ -10,10 +10,10 @@
 * [[Graphical User Interface]]
 * [[Catalog of Behaviors]] 
 * [[Memory of Beliefs]]
+* [[Mission Plan Languages]]
 
 **Tutorials**
-* [[Prepare the Mission]]
-* [[Example Missions]]
+* [[Execute Missions]]
 * [[Program New Behaviors]]
 * [[Add New Hardware]]
 * [[Setup Communications]]
