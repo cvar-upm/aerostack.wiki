@@ -1,5 +1,10 @@
 Here you can find a list of tutorials describing how to use Aerostack for different mission types.
 
+Prepare mission:
+
+* [[Configure Launcher]]
+* [[Configure Map]]
+
 Simulated missions:
 
 1. [[Teleoperate a simulated drone]]
@@ -11,3 +16,4 @@ Real flight missions:
 
 1. [[Launch real flight]]
 1. [[AR Drone and visual markers]]
+1. [[Practical Tips for Real Flights]]
