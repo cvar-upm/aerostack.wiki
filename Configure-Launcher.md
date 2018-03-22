@@ -4,6 +4,9 @@ The launcher is a file that specifies the architecture of processes that will be
 | :-----------| :--------- | 
 | simulated_quadrotor_basic.sh |Architecture of processes for a simulated quadrotor|			
 | ardrone_basic.sh |Architecture of processes for AR Drone 2.0|
+| ardrone_visual_marker_localization.sh |Architecture of processes for AR Drone 2.0 using visual markers for self-localization|
+
+
 
 To adapt a launcher for a particular robot system, it is necessary to select the needed Aerostack processes. Each basic capability (e.g., recognize ArUco visual markers, self-localization, mission planning, etc.) is provided by a subset of processes. To know the available capabilities and processes provided by Aerostack, see the following catalog:
 
