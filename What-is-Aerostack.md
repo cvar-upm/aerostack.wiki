@@ -122,6 +122,7 @@ Software developers:
 - Daniel Rabasco [2017]
 - Daniel del Olmo [2018]
 - Abraham Carrera [2018]
+- Guillermo Echegoyen [2018]
 
 ### Funding Support
 
