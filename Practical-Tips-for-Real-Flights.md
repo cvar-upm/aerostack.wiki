@@ -1,12 +1,6 @@
 This section includes a set of practical tips to take into account in real flights.
 
-### Multi-drone flight
-
-In order to avoid drone collissions during the flight, you have to publish manually a message in the missionState topic after the complete initialization of Aerostack.
-```bash
-rostopic pub -1 /<DRONE_ID>/missionState std_msgs/Bool "data: true"
-``` 
-You must publish the previous message for each drone you are using. 
+## Environment map construction with visual markers
 
 ### Correct topics for Aruco-based localization
 
@@ -14,7 +8,13 @@ If the flight requires aruco-based positioning, be sure that you use the topics 
 
 **NOTE:** If you are experiencing problems with the drone's localization, consider increasing the density of Aruco visual markers. 
 
-### Points for the Trajectory Planner
+### Distance between markers
+The range for which the ARDrone's camera can detect Aruco markers is about 3 meters, so poles and landmarks should be placed in a way that the drone always detects at least 1 Aruco marker and can correctly estimate its position.
+
+### Avoid duplicate identifiers
+It is important to check that identifiers for poles, walls or landmarks in the map are unique. If you use the same identifier for different objects in the map, the trajectory planner cannot work properly and could crash.
+
+## Points for the Trajectory Planner
 
 The trajectory planner uses a set of randomly generated points that can be modified in the file ```configFile.xml```. If you find that trajectory calculation is too slow you can try decreasing this value to reduce the calculation cost. However, keep in mind that decreasing it too much might cause the trajectory planner not to find trajectories in certain situations.
 
@@ -32,6 +32,48 @@ In the file _configFile.xml_ located in the _configs/droneN_ directory, you can 
 </config>
 ```
 In this example, we add an extra 500 nodes to a 2m by 3m zone in (4, 0) where there is a narrow window that can make trajectory calculation more difficult.
+
+## Platform manipulation
+
+### Battery levels
+Keep in mind that the lower the battery level is, the lower the power the drones' rotor will generate. In order to avoid that kind of problem, it is very recommended to change the battery when it has 30 percent or less.
+
+### Aerostack reboot
+Whenever the drone is disconnected (because of a battery change or a similar reason), it is highly reccommended to restart Aerostack and roscore to prevent unexpected behaviour.
+
+If any of the processes crash, it is necessary to restart Aerostack to ensure everything is loaded correctly.
+
+### Emergency mode
+This state is used by the AR Drone to stop each of the rotors. This can be useful if the drone stops responding or it runs into an obstacle. To enter emergency mode you have two ways:
+
+- Grab the drone with your hands and flip it so it faces downwards. Useful when the drone stops responding and you have no other way to land.
+
+- Use the Command Line Interface and press the SPACE key.
+
+To exit Emergency mode, you can press the SPACE key again. You will not be able to start a mission until you exit Emergency mode.
+
+## Visual Servoing
+
+### OpenTLD GUI for Visual Servoing
+When you are using the OpenTLD GUI you have to press the F5 button to refresh the image on the screen, select the area you want the drone to follow and then press and hold (just for few seconds) the ENTER key. Then the drone will start following the selected area. 
+
+### Visual servoing processes
+If visual servoing produces unxpected behaviour, double check that the following processes have been started (with ``` rosnode list ```):
+* /droneN/droneIBVSController
+* /droneN/open\_tld\_translator
+* /droneN/ros\_tld\_tracker\_node
+* /droneN/ros\_tld\_gui\_node
+* /droneN/trackerEye
+
+## Other practical tips
+
+### Multi-drone flight
+
+In order to avoid drone collissions during the flight, you have to publish manually a message in the missionState topic after the complete initialization of Aerostack.
+```bash
+rostopic pub -1 /<DRONE_ID>/missionState std_msgs/Bool "data: true"
+``` 
+You must publish the previous message for each drone you are using. 
 
 ### Collect data about flight
 
@@ -57,39 +99,7 @@ Run the script like this:
 ```
 Where DRONE_ID is the number id of the drone.
 
-### Battery levels
-Keep in mind that the lower the battery level is, the lower the power the drones' rotor will generate. In order to avoid that kind of problem, it is very recommended to change the battery when it has 30 percent or less.
-
-### Aerostack reboot
-Whenever the drone is disconnected (because of a battery change or a similar reason), it is highly reccommended to restart Aerostack and roscore to prevent unexpected behaviour.
-
-If any of the processes crash, it is necessary to restart Aerostack to ensure everything is loaded correctly.
-
-### OpenTLD GUI for Visual Servoing
-When you are using the OpenTLD GUI you have to press the F5 button to refresh the image on the screen, select the area you want the drone to follow and then press and hold (just for few seconds) the ENTER key. Then the drone will start following the selected area. 
-
-### Emergency mode
-This state is used by the AR Drone to stop each of the rotors. This can be useful if the drone stops responding or it runs into an obstacle. To enter emergency mode you have two ways:
-
-- Grab the drone with your hands and flip it so it faces downwards. Useful when the drone stops responding and you have no other way to land.
-
-- Use the Command Line Interface and press the SPACE key.
-
-To exit Emergency mode, you can press the SPACE key again. You will not be able to start a mission until you exit Emergency mode.
-
-### Avoid duplicate identifiers
-It is important to check that identifiers for poles, walls or landmarks in the map are unique. If you use the same identifier for different objects in the map, the trajectory planner cannot work properly and could crash.
-
 ### Efficient communication
 To check if the connection to the drone is stable and fast enough, you can run the command ``` rostopic hz /drone0/camera/front/image_raw ```. It should display frequencies of around 30Hz. If this is not the case, you should consider changing the drone's channel to a less occupied one (this can be done with a parameter in the launcher).
 
-### Visual servoing processes
-If visual servoing produces unxpected behaviour, double check that the following processes have been started (with ``` rosnode list ```):
-* /droneN/droneIBVSController
-* /droneN/open\_tld\_translator
-* /droneN/ros\_tld\_tracker\_node
-* /droneN/ros\_tld\_gui\_node
-* /droneN/trackerEye
 
-### Distance between markers
-The range for which the ARDrone's camera can detect Aruco markers is about 3 meters, so poles and landmarks should be placed in a way that the drone always detects at least 1 Aruco marker and can correctly estimate its position.
