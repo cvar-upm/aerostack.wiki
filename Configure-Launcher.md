@@ -22,3 +22,9 @@ roslaunch task_based_mission_planner_process task_based_mission_planner_process.
 						exec bash\"" \
 ...
 ```
+
+The configuration details about the aerial platform to be used (e.g., AR Drone 2.0, Bebop 2, Pixhawk, etc) are specified in a set of config folders in `${AEROSTACK_STACK}/config`. By convention, the config folders are called `droneX`, where X can be an integer number 0,1,2, ..., etc. Each config folder includes the configuration files corresponding to a particular aerial platform. For example, the config folder `${AEROSTACK_STACK}/config/drone1` includes configuration files related to AR Drone 2.0. Developers can either use one of this folders for a particular robotic system or they can duplicate one of them to use a new folder (e.g., `${AEROSTACK_STACK}/config/drone75` as a copy of `${AEROSTACK_STACK}/config/drone1`).
+
+Launchers are associated to config folders. In general, launchers use a default folder. For example, the launcher ardrome_basic.sh uses by default the folder `${AEROSTACK_STACK}/config/drone1`. However, this number can be changed by providing as a first argument of the launcher the desired number of folder. 
+
+
