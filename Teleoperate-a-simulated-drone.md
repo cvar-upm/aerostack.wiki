@@ -1,4 +1,4 @@
-In this section, we explain how to use Aerostack to teleoperate a simulated quadcopter. We use Rviz, a 3D viewer for displaying sensor data and state information from ROS. This example reads the configuration files contained in ./config/drone01/ .
+This page explains how to use Aerostack to teleoperate a simulated quadcopter. We use Rviz, a 3D viewer for displaying sensor data and state information from ROS. 
 
 ### Launch Aerostack with the simple simulator
 
