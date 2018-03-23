@@ -8,9 +8,9 @@
 **Components**
 * [[Aerostack Architecture]]
 * [[Graphical User Interface]]
+* [[Mission Plan Languages]]
 * [[Catalog of Behaviors]] 
 * [[Memory of Beliefs]]
-* [[Mission Plan Languages]]
 
 **Tutorials**
 * [[Execute Missions]]
