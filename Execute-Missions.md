@@ -2,7 +2,7 @@ Here you can find a list of tutorials describing how to use Aerostack for differ
 
 ## Preparing the mission
 
-1. [[Configure launcher]]
+1. [[Select launcher]]
 1. [[Configure map]]
 
 ## Executing simulated flights
