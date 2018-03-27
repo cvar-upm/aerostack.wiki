@@ -83,17 +83,6 @@ The robot self localizes using odometry. To obtain good trajectories with visual
 
 The robot self localizes using visual markers (ArUco markers). **Type:** recurrent behavior.
 
-**Behavior** `VERIFY`
-
-The robot checks if a condition is satisfied. The result is true if the condition is satisfied. Otherwise, the result is false. **Type:** deliberative behavior.
-
-| Arguments    |   Format  |  Example |  Comments | 
-| :-----------| :---------| :--------|:--------|
-| marker_is_observed |integer| marker_is_observed: 3||			
-| hovering |Boolean (TRUE/FALSE)|hovering: TRUE| Not implemented yet|			 
-| obstacle_distance |number|obstacle_distance: 0.5| Not implemented yet|	
-| voice_command |text|voice_command: "land"| Not implemented yet|
-
 ## Behaviors for communication
 
 **Behavior** `REQUEST_OPERATOR_ASSISTANCE`
