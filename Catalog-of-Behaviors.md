@@ -15,7 +15,7 @@ You can consult the following link to know how to add your own behaviors:
 
 **Behavior** `TAKE_OFF`
 
-The robot takes off vertically from the surface to the normal altitude. If the altitude argument is not given, the robot reaches a default altitude. **Type:** goal-based behavior.
+The robot takes off vertically from a static surface to the normal altitude. **Type:** goal-based behavior.
 
 **Behavior** `LAND`
 
