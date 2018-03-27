@@ -73,7 +73,7 @@ The robot goes to a given point avoiding obstacles. The robot generates automati
 
 **Behavior** `PAY_ATTENTION_TO_VISUAL_MARKERS`
 
-The robot pays attention to visual markers. **Type:** recurrent behavior.
+The robot pays attention to visual markers (ArUco markers). The recognized markers are stored as beliefs.**Type:** recurrent behavior.
 
 **Behavior** `SELF_LOCALIZE_BY_ODOMETRY`
 
@@ -104,5 +104,4 @@ This behavior presents (e.g., through a pop-up window) a text message and a list
 | :-----------| :---------| :--------|
 | MESSAGE |text| MESSAGE: "The light intensity is very low"|
 | OPTIONS |list of texts| OPTIONS: ["Turn on light","Land"]|
-
 
