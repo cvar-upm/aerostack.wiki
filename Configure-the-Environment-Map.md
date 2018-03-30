@@ -1,8 +1,10 @@
-This page describes how the operator can create the environment map for a mission by using a graphical tool. This tool allows the operator to set the size of the environment map and to place the static physical objects and the visual markers used to the self-localization of the vehicle. In addition this tool allows the operator to import or export a map using external files and to load or save the current map to internal config files used by Aerostack.
+This page describes how the operator can create the environment map for a mission by using the graphical user interface. This tool allows the operator to set the size of the environment map and to place the static physical objects and the visual markers used to the self-localization of the vehicle. In addition this tool allows the operator to import or export a map using external files and to load or save the current map to internal config files used by Aerostack. To edit the current map or to create a new one, press the 'Edit Map' button in the 'Environment' tab at the lower right corner.
 
 [[Files/GUIEnvironmentViewer.png]]
 
-To edit the current map or to create a new one, press the 'Edit Map' button in the 'Environment' tab at the lower right corner.
+Alternatively, the operator can also configure the environment map using a set of XML files. Please, consult the following link to know how to write these files:
+
+- [[Configure the Environment Map Using XML Files]]
 
 ## Creating a new map
 
