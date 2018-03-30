@@ -16,4 +16,5 @@ Here you can find a list of tutorials describing how to use Aerostack for differ
 ## Executing real flight missions using AR Drone 2.0
 
 1. [[Launch Aerostack for AR Drone 2.0]]
+1. [[Build flight environment with visual markers]]
 1. [[Practical Tips for Real Flights]]
