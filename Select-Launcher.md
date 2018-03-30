@@ -7,6 +7,6 @@ The launcher is a file that specifies the architecture of processes that will be
 | ardrone_basic.sh |Architecture of processes for AR Drone 2.0|
 | ardrone_visual_marker_localization.sh |Architecture of processes for AR Drone 2.0 using visual markers for self-localization|
 
-To create a launcher for new particular robotic system you can consult the following link:
+To create a new launcher for a particular robotic system you can consult the following link:
 
 - [[How to create a launcher]]
