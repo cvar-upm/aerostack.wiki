@@ -1,8 +1,8 @@
-If your drone is using ArUco markers for self-localization, it is important to take into account the recommendations below when you build the real flight environment.
+If your robotic system uses ArUco markers for self-localization, it is important to take into account the recommendations below when you build the real flight environment.
 
 ### Distance between markers
 
-The range for which the ARDrone's camera can detect Aruco markers is about 3 meters, so poles and landmarks should be placed in a way that the drone always detects at least 1 Aruco marker and can correctly estimate its position.
+Consider carefully the correct distance between markers. For example, the range for which the ARDrone's camera can detect ArUco markers is about 3 meters, so poles and landmarks should be placed in a way that the drone always detects at least 1 ArUco marker and can correctly estimate its position.
 
 NOTE: If you are experiencing problems with the drone's localization, consider increasing the density of Aruco visual markers.
 
