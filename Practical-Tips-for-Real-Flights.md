@@ -1,19 +1,5 @@
 This section includes a set of practical tips to take into account in real flights.
 
-## Environment map construction with visual markers
-
-### Correct topics for Aruco-based localization
-
-If the flight requires aruco-based positioning, be sure that you use the topics ```ArucoSlam_EstimatedPose``` and ```ArucoSlam_EstimatedSpeeds``` in your launcher, instead of ```EstimatedPose_droneGMR_wrt_GFF``` and ```EstimatedSpeed_droneGMR_wrt_GFF```.
-
-**NOTE:** If you are experiencing problems with the drone's localization, consider increasing the density of Aruco visual markers. 
-
-### Distance between markers
-The range for which the ARDrone's camera can detect Aruco markers is about 3 meters, so poles and landmarks should be placed in a way that the drone always detects at least 1 Aruco marker and can correctly estimate its position.
-
-### Avoid duplicate identifiers
-It is important to check that identifiers for poles, walls or landmarks in the map are unique. If you use the same identifier for different objects in the map, the trajectory planner cannot work properly and could crash.
-
 ## Points for the Trajectory Planner
 
 The trajectory planner uses a set of randomly generated points that can be modified in the file ```configFile.xml```. If you find that trajectory calculation is too slow you can try decreasing this value to reduce the calculation cost. However, keep in mind that decreasing it too much might cause the trajectory planner not to find trajectories in certain situations.
