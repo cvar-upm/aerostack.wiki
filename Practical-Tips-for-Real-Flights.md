@@ -38,22 +38,7 @@ This state is used by the AR Drone to stop each of the rotors. This can be usefu
 
 To exit Emergency mode, you can press the SPACE key again. You will not be able to start a mission until you exit Emergency mode.
 
-## Visual Servoing
-
-### OpenTLD GUI for Visual Servoing
-When you are using the OpenTLD GUI you have to press the F5 button to refresh the image on the screen, select the area you want the drone to follow and then press and hold (just for few seconds) the ENTER key. Then the drone will start following the selected area. 
-
-### Visual servoing processes
-If visual servoing produces unxpected behaviour, double check that the following processes have been started (with ``` rosnode list ```):
-* /droneN/droneIBVSController
-* /droneN/open\_tld\_translator
-* /droneN/ros\_tld\_tracker\_node
-* /droneN/ros\_tld\_gui\_node
-* /droneN/trackerEye
-
-## Other practical tips
-
-### Multi-drone flight
+## Multi-drone flight
 
 In order to avoid drone collissions during the flight, you have to publish manually a message in the missionState topic after the complete initialization of Aerostack.
 ```bash
@@ -61,7 +46,7 @@ rostopic pub -1 /<DRONE_ID>/missionState std_msgs/Bool "data: true"
 ``` 
 You must publish the previous message for each drone you are using. 
 
-### Collect data about flight
+## Collect data about flight
 
 To record the data of the flight you just have to run the following script before starting the mission. 
 ```bash
@@ -85,7 +70,8 @@ Run the script like this:
 ```
 Where DRONE_ID is the number id of the drone.
 
-### Efficient communication
+## Efficient communication
+
 To check if the connection to the drone is stable and fast enough, you can run the command ``` rostopic hz /drone0/camera/front/image_raw ```. It should display frequencies of around 30Hz. If this is not the case, you should consider changing the drone's channel to a less occupied one (this can be done with a parameter in the launcher).
 
 
