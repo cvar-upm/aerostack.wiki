@@ -85,7 +85,7 @@ The environment viewer provides a 2D graphical representation of the environment
 
 The operator can edit the environment map by pressing the 'Edit' button. To consult more details about how to edit an environment map, please read the following page:
 
-- [[How to create an environment map]]
+- [[Configure the environment map]]
 
 This window may also show information about behavior trees. This is presented when the operation mode (in the control panel) is set with the value 'guided by behavior trees'. 
 
