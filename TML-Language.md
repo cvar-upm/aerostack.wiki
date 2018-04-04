@@ -116,7 +116,7 @@ To know the available behaviors the robot can perform, consult the following lis
 
 ## Name and location of the mission file
 
-To be used by the Aerostack, the mission has to be written in a XML file called `mission_specification_file.xml`. This file must be located in `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `drone{Id}` (`{Id}` = 00, 01, 02, ...). This is the default name, as it is established in the .launch file located within the `launch` directory in the repository `task_based_mission_planner_process`.
+To be used by the Aerostack, the mission has to be written in a XML file called `mission_specification_file.xml`. This file must be located in `$AEROSTACK_STACK/configs/` within a folder selected by the operator called `drone{Id}` (`{Id}` = 0, 1, 2, ...). This is the default name, as it is established in the .launch file located within the `launch` directory in the repository `task_based_mission_planner_process`.
 
 ## Check syntax errors
 
