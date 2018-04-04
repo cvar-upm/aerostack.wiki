@@ -10,7 +10,7 @@ This catalog shows the available processes provided by Aerostack organized accor
 | :-------| :------- | :-------- |
 | Drivers platform | Hardware interface | driverParrotARDroneROSModule.launch |
 
-This option also requires the launcher: 
+This option also requires the launcher related to "ARDrone Autonomy": 
 
 `${AEROSTACK_STACK}/launchers/ardrone_launch/ardrone_indoors.launch`
 
@@ -22,7 +22,6 @@ This option also requires the launcher:
 | :-------| :------- | :-------- |
 | Simulator | Simulation system	| SimulatorRvizROSModule.launch	|
 
-
 ### Capability: Aruco visual markers recognition
 
 | Process |  System | Launcher  |
@@ -33,7 +32,7 @@ This option also requires the launcher:
 
 | Process | System | Launcher  |
 | :-------| :------- | :-------- |
-| Self Localization Selector | Situation awareness	|self_localization_selector_process.launch	|
+| Self Localization Selector | Situation awareness |self_localization_selector_process.launch	|
 
 **Option: Self-localization by Aruco visual markers**
 
@@ -41,8 +40,8 @@ Required capability: **Aruco visual markers recognition**
 
 | Process | System | Launcher  |
 | :-------| :------- | :-------- |
-| Visual markers localizer | Situation awareness	|droneVisualMarkersLocalizerROSModule.launch	|
-| Obstacle detector visual marks	|Situation awareness	|droneObstacleProcessor2dVisualMarksROSModule.launch	|
+| Visual markers localizer | Situation awareness |droneVisualMarkersLocalizerROSModule.launch	|
+| Obstacle detector visual marks |Situation awareness	|droneObstacleProcessor2dVisualMarksROSModule.launch	|
 | Obstacle distance calculator | Situation awareness	|droneObstacleDistanceCalculationROSModule.launch	|
 | Self localizer | Situation awareness	|droneEKFStateEstimatorROSModule.launch	|
 
@@ -52,8 +51,8 @@ Required capability: **Self-localization**
 
 | Process | System |  Launcher  |
 | :-------| :------- | :-------- |
-|	Basic actions controller |	Motor system	|	droneMidLevelAutopilotROSModule.launch	|
-|	Trajectory controller	|	Motor system	|	droneTrajectoryControllerROSModule.launch	|
+| Basic actions controller |	Motor system | droneMidLevelAutopilotROSModule.launch	|
+| Trajectory controller	| Motor system | droneTrajectoryControllerROSModule.launch	|
 
 ### Capability: Vision-based flight control
 
@@ -85,10 +84,10 @@ Required capability: **Setpoint-based flight control**
 
 | Process | System |  Launcher  |
 | :-------| :------- | :-------- |
-|	Trajectory planner	|	Planning system	|	droneTrajectoryPlanner2dROSModule.launch	|
-|	Yaw commander	|	Planning system	|	droneYawCommanderROSModule.launch	|
+| Trajectory planner	| Planning system | droneTrajectoryPlanner2dROSModule.launch	|
+| Yaw commander	| Planning system | droneYawCommanderROSModule.launch	|
 
-### Capability: Action execution
+### Capability: Execution engine
 
 Required capabilities: **Path planning**, **Setpoint-based flight control**, **Vision-based flight control**
 
@@ -106,45 +105,60 @@ Required capabilities: **Path planning**, **Setpoint-based flight control**, **V
 | Behavior specialist | Executive system |behavior_specialist_process.launch	|
 | Resource manager | Executive system |resource_manager_process.launch	|
 
+### Capability: Belief management
+
+| Process | System |  Launcher  |
+| :-------| :------- | :-------- |
+| Belief Manager | Situation awareness |belief_manager_process.launch |
+| Belief Updater| Situation awareness |belief_updater_process.launch |
+
 ### Capability: Mission plan interpretation
 
 **Option: Mission schedule processor**
 
-Required capability: **Action execution (Option: Execution of simple actions)**
+Required capabilities: **Execution engine (option simple actions)**
 
 | Process |System |   Launcher  |
 | :-------| :------- | :-------- |
-|	Mission planner	|	Planning system	|	droneMissionSheduleProcessorROSModule.launch	|
+| Mission plan interpreter | Planning system | droneMissionSheduleProcessorROSModule.launch	|
 
 **Option: Task-based mission plan interpreter**
 
-Required features: **Action execution (Option: Execution of advanced actions)**
+Required capability: **Belief management**, **Execution engine (option behaviors)**
 
 |  Process | System | Launcher  |
 | :-------| :------- | :-------- |
-|	Mission planner	| Planning system	|	task_based_mission_planner_process.launch	|
-|	Action specialist	|	Planning system	|	action_specialist_process.launch	|
+| Mission plan interpreter | Planning system | task_based_mission_planner_process.launch |
+
+**Option: Python-based mission plan interpreter**
+
+Required capability: **Belief management**, **Execution engine (option behaviors)**
+
+|  Process | System | Launcher  |
+| :-------| :------- | :-------- |
+| Mission plan interpreter | Planning system | python_based_mission_interpreter_process.launch |
 
 ### Capability: User interface of ground control station
 
-**Option: Alphanumeric user interface**
+**Option: Shell user interface**
 
 | Process | System |  Launcher  |
 | :-------| :------- | :-------- |
-|	Graphical User Interface	| Ground control system	|		droneInterface_jp_ROSModule.launch	|
+| Shell User Interface | Ground control system | droneInterface_jp_ROSModule.launch	|
 
 **Option: Graphical User Interface**
 
 | Process | System |  Launcher  |
 | :-------| :------- | :-------- |
-|	Graphical User Interface	|Ground control system	|		human_machine_interface_process.launch	|
+| Graphical User Interface |Ground control system	| graphical_user_interface gui.launch	|
+| HUD |Ground control system	| first_view.launch	|
 
 **Option: Speech-based communication**
 
 | Process | System |  Launcher  |
 | :-------| :------- | :-------- |
-|	Speech module	|Ground control station | 	droneSpeechROSModule.launch	|
-|		Sound module	| Ground control station 	|	droneSoundROSModule.launch	|
+| Speech module	|Ground control station | droneSpeechROSModule.launch	|
+| Sound module	| Ground control station | droneSoundROSModule.launch	|
 
 Required launcher: 
 
@@ -160,7 +174,7 @@ Required launcher:
 
 | Process | System |  Launcher  |
 | :-------| :------- | :-------- |
-| Communication manager	| Communication system	|	droneCommunicationManagerROSModule.launch	|
+| Communication manager	| Communication system	| droneCommunicationManagerROSModule.launch	|
 
 ### Capability: Process monitoring
 
@@ -168,4 +182,4 @@ This capability must be always active.
 
 |  Process | System | Launcher  |
 | :-------| :------- | :-------- |
-|	Process monitor	|	Supervision system  |	process_monitor_process.launch	|
+| Process monitor | Supervision system  | process_monitor_process.launch |
