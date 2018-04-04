@@ -31,6 +31,10 @@ This option also requires the launcher:
 
 ### Capability: Self-localization
 
+| Process | System | Launcher  |
+| :-------| :------- | :-------- |
+| Self Localization Selector | Situation awareness	|self_localization_selector_process.launch	|
+
 **Option: Self-localization by Aruco visual markers**
 
 Required capability: **Aruco visual markers recognition**
@@ -92,15 +96,15 @@ Required capabilities: **Path planning**, **Setpoint-based flight control**, **V
 
 | Process | System |  Launcher  |
 | :-------| :------- | :-------- |
-|	Manager of actions	|	Executive system	|	droneManagerOfActionsROSModule.launch	|
+|Manager of actions	|Executive system	|	droneManagerOfActionsROSModule.launch	|
 
-**Option: Execution of advanced actions**
+**Option: Execution of behaviors**
 
 | Process | System |  Launcher  |
 | :-------| :------- | :-------- |
-|	Behavior manager	|	Executive system	|	behavior_manager_process.launch	|
-|	Manager of actions	|	Executive system	|	droneManagerOfActionsROSModule.launch	|
-|	Action monitor	|	Supervision system|	action_monitor_process.launch	|
+| Behavior coordinator | Executive system |behavior_coordinator_process.launch	|
+| Behavior specialist | Executive system |behavior_specialist_process.launch	|
+| Resource manager | Executive system |resource_manager_process.launch	|
 
 ### Capability: Mission plan interpretation
 
@@ -156,7 +160,7 @@ Required launcher:
 
 | Process | System |  Launcher  |
 | :-------| :------- | :-------- |
-|		Communication manager	| Communication system	|	droneCommunicationManagerROSModule.launch	|
+| Communication manager	| Communication system	|	droneCommunicationManagerROSModule.launch	|
 
 ### Capability: Process monitoring
 
