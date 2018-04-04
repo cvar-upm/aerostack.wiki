@@ -60,13 +60,12 @@ To select the object image to follow using the OpenTLD GUI you have to press the
 
 **Behavior** `GO_TO_POINT`
 
-The robot goes to a given point avoiding obstacles. The robot generates automatically a trajectory that avoids obstacles. The trajectory follows horizontal movements in two dimensions (2D). The point can be expressed using absolute coordinates (argument “coordinates”) or coordinates relative to the vehicle (argument “relative coordinates”). **Type:** goal-based behavior.
+The robot goes to a destination point avoiding obstacles. The point can be expressed in absolute coordinates (argument “coordinates”) or coordinates relative to the robot (argument “relative coordinates”). To reach the target point, the robot vertically changes the altitude to be at the same altitude as the target point and, then, follows a two-dimensional (2D) movement in the horizontal plane avoiding existing obstacles. During the movement, the robot can dynamically change the planned path if a new obstacle (e.g., another robot) is detected. **Type:** goal-based behavior.
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
 | coordinates |Tuple of 3 numbers x, y, z (meters)|coordinates: [1.23, 2, 0.5]|	
 | relative_coordinates |Tuple of 3 numbers x, y, z (meters)|relative_coordinates: [1.23, 2, 0.5]|			 
-
 
 ## Behaviors for environment understanding
 
@@ -93,4 +92,3 @@ This behavior presents (e.g., through a pop-up window) a text message and a list
 | :-----------| :---------| :--------|
 | MESSAGE |text| MESSAGE: "The light intensity is very low"|
 | OPTIONS |list of texts| OPTIONS: ["Turn on light","Land"]|
-
