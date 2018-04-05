@@ -1,15 +1,15 @@
-This catalog shows the available processes provided by Aerostack organized according to robot capabilities. The catalog also shows the launcher and the system corresponding to each process. In order to have a desired capability for a particular robot, the developer must select the launchers of processes described in this page.
+This catalog shows the available processes provided by Aerostack organized according to the architecture. The catalog shows the launcher and the system corresponding to each process. The catalog is divided in the following types of processes:
 
-The catalog is divided in the following types of processes:
-
-- [[Physical layer processes]]
-- [[Motion control processes]]
-- [[Feature extraction processes]]
-- [[Self localization and mapping processes]]
-- [[Belief management processes]]
-- [[Execution processes]]
-- [[Motion planning processes]]
-- [[Communication processes]]
+| PROCESSES |
+| :-----------|
+| [[Physical layer processes]] |
+| [[Feature extraction processes]] |
+| [[Self localization and mapping processes]] |
+| [[Motion control processes]] |
+| [[Belief management processes]] |
+| [[Execution processes]] |
+| [[Motion planning processes]] |
+| [[Communication processes]] |
 
 [[Files/Architecture.png]]
 
