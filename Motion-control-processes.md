@@ -1,7 +1,5 @@
 ## Capability: Setpoint-based flight control
 
-Required capability: **Self-localization**
-
 | Process | System |  Launcher  |
 | :-------| :------- | :-------- |
 | Basic actions controller |	Motor system | droneMidLevelAutopilotROSModule.launch	|
