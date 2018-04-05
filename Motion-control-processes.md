@@ -1,30 +1,14 @@
-## Capability: Setpoint-based flight control
 
-| Process | System |  Launcher  |
-| :-------| :------- | :-------- |
-| Basic actions controller |	Motor system | droneMidLevelAutopilotROSModule.launch	|
-| Trajectory controller	| Motor system | droneTrajectoryControllerROSModule.launch	|
+| Process | System |  Launcher  | Comments |
+| :-------| :----- | :--------- |:-------- |
+| Basic actions controller | Motor system | droneMidLevelAutopilotROSModule.launch | Setpoint-based flight control|
+| Trajectory controller	| Motor system | droneTrajectoryControllerROSModule.launch | Setpoint-based flight control|
+| Tracker eye | Feature extraction | droneTrackerEyeROSModule.launch |Vision-based flight control. NOTE (1)|
+| Visual servoing control | Motor system | DroneIBVSControllerROSModule.launch	|Vision-based flight control. |
+| OpenTLD translator | Motor system  | droneOpenTLDTranslatorROSModule.launch	|Vision-based flight control. NOTE (2)|
 
-## Capability: Vision-based flight control
+NOTE(1): To activate this Feature for the AR Drone it is necessary to copy the files from the config folder: `ardrone_camera_bottom.yaml` and `ardrone_camera_front.yaml` to the folder in the home directory:`.ros/camera_info/` 
 
-| Process | System |  Launcher  |
-| :-------| :------- | :-------- |
-| Tracker eye | Feature extraction | droneTrackerEyeROSModule.launch	|
-| Visual servoing control | Motor system | DroneIBVSControllerROSModule.launch	|
-| OpenTLD translator | Motor system  | droneOpenTLDTranslatorROSModule.launch	|
-
-Required launchers: 
-
-`${AEROSTACK_STACK}/launchers/ardrone_launch/launch_files/opentld_for_IBVSController.launch`
-
-`${AEROSTACK_STACK}/launchers/ardrone_launch/launch_files/opentld_gui_for_IBVSController.launch`
-
-NOTE: To activate this Feature for the AR Drone it is necessary to copy the files from the config folder:
-
-`ardrone_camera_bottom.yaml`
-
-`ardrone_camera_front.yaml` 
-
-to the folder in the home directory:
-
-`.ros/camera_info/` 
+NOTE (2): Required launchers: 
+  `${AEROSTACK_STACK}/launchers/ardrone_launch/launch_files/opentld_for_IBVSController.launch`
+  `${AEROSTACK_STACK}/launchers/ardrone_launch/launch_files/opentld_gui_for_IBVSController.launch`
