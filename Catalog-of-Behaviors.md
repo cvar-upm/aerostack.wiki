@@ -1,5 +1,20 @@
+This catalog shows the available behaviors provided by Aerostack. They are presented according to different categories: 
 
-This catalog shows the available behaviors provided by Aerostack. They are presented according to the following categories: motion behaviors, behaviors for environment understanding, and behaviors for communication.
+- [Motion behaviors:](#motion-behaviors)
+  * [TAKE_OFF](#behavior-take_off)
+  * [LAND](#behavior-land)    
+  * [KEEP_HOVERING](#behavior-keep_hovering)
+  * [KEEP_MOVING](#behavior-keep_moving)
+  * [ROTATE](#behavior-rotate)
+  * [WAIT](#behavior-wait)
+  * [FOLLOW_OBJECT_IMAGE](#behavior-follow_object_image)
+  * [GO_TO_POINT](#behavior-go_to_point)
+- [Behaviors for environment understanding:](#behaviors-for-environment-understanding)
+  * [PAY_ATTENTION_TO_VISUAL_MARKERS](#behavior-pay_attention_to_visual_markers)
+  * [SELF_LOCALIZE_BY_ODOMETRY](#behavior-self_localize_by_odometry)
+  * [SELF_LOCALIZE_BY_VISUAL_MARKERS](#behavior-self_localize_by_visual_markers)
+- [Behaviors for communication:](#behaviors-for-communication)
+  * [REQUEST_OPERATOR_ASSISTANCE](#behavior-request_operator_assistance)
 
 It is important to note that there are two types of behaviors: 
 
@@ -15,19 +30,27 @@ You can consult the following link to know how to add your own behaviors:
 
 ## Behavior `TAKE_OFF`
 
-The robot takes off vertically from a static surface to the normal altitude. **Type:** goal-based behavior.
+**Description:** The robot takes off vertically from a static surface. This behavior ends when the robot reaches a default altitude.
+
+**Type:** Goal-based behavior.
 
 ## Behavior `LAND`
 
-The robot lands vertically in the current position. This behavior assumes that the floor is static. **Type:** goal-based behavior.
+**Description:** The robot lands vertically in the current position. This behavior assumes that the ground is static.
+
+**Type:** Goal-based behavior.
 
 ## Behavior `KEEP_HOVERING`
 
-The robot keeps hovering. Hovering is a maneuver in which the robot is maintained in nearly motionless flight over a reference point at a constant altitude and on a constant heading. This behavior does not avoid moving obstacles. **Type:** recurrent behavior.
+**Description:** The robot keeps hovering. Hovering is a maneuver in which the robot is maintained in nearly motionless flight over a reference point at a constant altitude and on a constant heading. This behavior does not avoid moving obstacles. 
+
+**Type:** Recurrent behavior.
 
 ## Behavior `KEEP_MOVING`
 
-The robot keeps moving at a constant speed in some direction (forward, backward, left,right). If the speed value is not given a default value is considered. This behavior does not avoid obstacles. **Type:** recurrent behavior.
+**Description:** The robot keeps moving at a constant speed in some direction (forward, backward, left,right). If the speed value is not given a default value is considered. This behavior does not avoid obstacles. 
+
+**Type:** Recurrent behavior.
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
@@ -36,7 +59,9 @@ The robot keeps moving at a constant speed in some direction (forward, backward,
 
 ## Behavior `ROTATE`
 
-The robot rotates some degrees in a certain axis (yaw). **Type:** goal-based behavior.
+**Description:** The robot rotates left or right a certain number of degrees (angle) on the vertical axis (yaw). The number of degrees can be expressed as an absolute value (argument “angle”) or relative to the robot (argument “relative_angle”).
+
+**Type:** Goal-based behavior.
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|			
@@ -45,7 +70,9 @@ The robot rotates some degrees in a certain axis (yaw). **Type:** goal-based beh
 
 ## Behavior `WAIT`
 
-The robot waits until a certain condition is satisfied (e.g., timeout, seeing a certain visual marker). **Type:** goal-based behavior.
+**Description:** The robot waits until a certain condition is satisfied (e.g., timeout or a certain visual marker is observed). 
+
+**Type:** Goal-based behavior.
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
@@ -54,13 +81,15 @@ The robot waits until a certain condition is satisfied (e.g., timeout, seeing a 
 
 ## Behavior `FOLLOW_OBJECT_IMAGE`
 
-The robot follows the image of a moving object, keeping a certain constant distance between the robot and the object. The operator selects the image to follow through the user interface. **Type:** recurrent behavior.
+**Description:** The robot follows the image of a moving object, keeping a certain constant distance between the robot and the object. The operator selects the image to follow through the user interface. To select the object image to follow using the user interface (the OpenTLD GUI) the operator has to press the F5 button to refresh the image on the screen, select the image to follow and then press and hold (just for few seconds) the ENTER key. Then the robot will start following the selected image.
 
-To select the object image to follow using the OpenTLD GUI you have to press the F5 button to refresh the image on the screen, select the area you want the drone to follow and then press and hold (just for few seconds) the ENTER key. Then the drone will start following the selected area. 
+**Type:** Recurrent behavior. 
 
 ## Behavior `GO_TO_POINT`
 
-The robot goes to a destination point avoiding obstacles. The point can be expressed in absolute coordinates (argument “coordinates”) or coordinates relative to the robot (argument “relative coordinates”). To reach the target point, the robot vertically changes the altitude to be at the same altitude as the target point and, then, follows a two-dimensional (2D) movement in the horizontal plane avoiding existing obstacles. During the movement, the robot can dynamically change the planned path if a new obstacle (e.g., another robot) is detected. **Type:** goal-based behavior.
+**Description:** The robot goes to a destination point avoiding obstacles. The point can be expressed in absolute coordinates (argument “coordinates”) or coordinates relative to the robot (argument “relative coordinates”). To reach the target point, the robot vertically changes the altitude to be at the same altitude as the target point and, then, follows a two-dimensional (2D) movement in the horizontal plane avoiding existing obstacles. During the movement, the robot can dynamically change the planned path if a new obstacle (e.g., another robot) is detected.
+
+**Type:** Goal-based behavior.
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
@@ -71,21 +100,29 @@ The robot goes to a destination point avoiding obstacles. The point can be expre
 
 ## Behavior `PAY_ATTENTION_TO_VISUAL_MARKERS`
 
-The robot pays attention to visual markers (ArUco markers). The recognized markers are stored as beliefs.**Type:** recurrent behavior.
+**Description:** The robot pays attention to visual markers (ArUco markers). The recognized markers are stored as beliefs.
+
+**Type:** Recurrent behavior.
 
 ## Behavior `SELF_LOCALIZE_BY_ODOMETRY`
 
-The robot self localizes using odometry. To obtain good trajectories with visual odometry it is necessary to fly in a controlled environment (e.g., good illumination without reflections and a non visually uniform ground). **Type:** recurrent behavior.
+**Description:** The robot self localizes using odometry. To obtain good trajectories with visual odometry it is necessary to fly in a controlled environment (e.g., good illumination without reflections and a non visually uniform ground). 
+
+**Type:** Recurrent behavior.
 
 ## Behavior `SELF_LOCALIZE_BY_VISUAL_MARKERS`
 
-The robot self localizes using visual markers (ArUco markers). **Type:** recurrent behavior.
+**Description:** The robot self localizes using visual markers (ArUco markers).
+
+**Type:** Recurrent behavior.
 
 # **Behaviors for communication**
 
 ## Behavior `REQUEST_OPERATOR_ASSISTANCE`
 
-This behavior presents (e.g., through a pop-up window) a text message and a list of options to select. The operator selects one of the options and the selection is written in the belief memory. **Type:** goal-based behavior.
+**Description:** This behavior presents through a pop-up window a text message and a list of options to select. The operator selects one of the options and the selection is written in the belief memory. 
+
+**Type:** Goal-based behavior.
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
