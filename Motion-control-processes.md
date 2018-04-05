@@ -1,7 +1,7 @@
 
 | Process | System |  Launcher  | Comments |
 | :-------| :----- | :--------- |:-------- |
-| Basic actions controller | Motor system | droneMidLevelAutopilotROSModule.launch | Setpoint-based flight control|
+| Basic actions controller | Motor system | droneMidLevelAutopilotROSModule.launch | Take-off, land, hover|
 | Trajectory controller	| Motor system | droneTrajectoryControllerROSModule.launch | Setpoint-based flight control|
 | Tracker eye | Feature extraction | droneTrackerEyeROSModule.launch |Vision-based flight control. NOTE (1)|
 | Visual servoing control | Motor system | DroneIBVSControllerROSModule.launch	|Vision-based flight control. |
