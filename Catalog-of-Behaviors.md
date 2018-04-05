@@ -45,7 +45,7 @@ The robot rotates some degrees in a certain axis (yaw). **Type:** goal-based beh
 
 ## Behavior `WAIT`
 
-The robot keeps doing the action while waiting for timeout or seeing a certain visual marker or both. **Type:** goal-based behavior.
+The robot waits until a certain condition is satisfied (e.g., timeout, seeing a certain visual marker). **Type:** goal-based behavior.
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
