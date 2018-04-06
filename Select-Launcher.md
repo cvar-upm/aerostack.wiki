@@ -3,7 +3,7 @@ The launcher is a file that specifies the architecture of processes that will be
 
 | Launcher  |   Description  |  
 | :-----------| :--------- | 
-| simulated_quadrotor_basic.sh |Architecture of processes for a simulated quadrotor|			
+| simulated_quadrotor_basic.sh |Architecture of processes for Drone Simulator|			
 | ardrone_basic.sh |Architecture of processes for AR Drone 2.0|
 | ardrone_visual_marker_localization.sh |Architecture of processes for AR Drone 2.0 using visual markers for self-localization|
 
