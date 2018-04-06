@@ -1,4 +1,4 @@
-To launch Aerostack with the simple simulator, perform the following steps:
+Drone Simulator is a process that simulates the dynamics of a quadrotor. To launch Aerostack with Drone Simulator, perform the following steps:
 
 1. Open a terminal window and execute the ROS Master Node:
 
