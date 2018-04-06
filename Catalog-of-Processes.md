@@ -1,6 +1,8 @@
+This page shows the catalog of available processes in Aerostack. Processes are organized according to the general architecture:
+
 [[Files/Architecture.png]]
 
-This catalog shows the available processes provided by Aerostack organized according to the architecture. The catalog shows the launcher and the system corresponding to each process. The catalog is divided in the following types of processes:
+For each process, the catalog shows the launcher to be used and the system to which it belongs. 
 
 | PROCESSES |
 | :-----------|
@@ -13,9 +15,7 @@ This catalog shows the available processes provided by Aerostack organized accor
 | [[Motion planning processes]] |
 | [[Communication processes]] |
 
-
-
-The execution of these processes is controlled by the following component:
+To ensure the correct supervised execution of the processes it is also necessary to run the next launcher:
 
 |  Process | System | Launcher  |
 | :-------| :------- | :-------- |
