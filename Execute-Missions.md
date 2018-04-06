@@ -5,9 +5,9 @@ Here you can find a list of tutorials describing how to use Aerostack for differ
 1. [[Select launcher]]
 1. [[Configure the environment map]]
 
-## Executing simulated flights
+## Executing missions using Drone Simulator
 
-1. [[Launch Aerostack with the simple simulator]]
+1. [[Launch Aerostack with Drone Simulator]]
 1. [[Teleoperate a simulated drone]]
 1. [[Execute a simulated mission using a behavior tree]]
 1. [[Execute a simulated mission using TML]]
