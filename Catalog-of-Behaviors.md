@@ -120,7 +120,7 @@ You can consult the following link to know how to add your own behaviors:
 
 ## Behavior `REQUEST_OPERATOR_ASSISTANCE`
 
-**Description:** This behavior presents through a pop-up window a text message and a list of options to select. The operator selects one of the options and the selection is written in the belief memory. When this behavior is activated, the robot stops its current movement and hover. Once the operator provides an answer, the robot continues the previous movement.
+**Description:** This behavior presents through a pop-up window a text message and a list of options to select. The operator selects one of the options and the selection is written in the belief memory. When this behavior is activated, the robot stops its current movement and hovers. Once the operator provides an answer, the robot continues the previous movement.
 
 **Type:** Goal-based behavior.
 
