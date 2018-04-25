@@ -126,5 +126,5 @@ You can consult the following link to know how to add your own behaviors:
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
-| MESSAGE |text| MESSAGE: "The light intensity is very low"|
-| OPTIONS |list of texts| OPTIONS: ["Turn on light","Land"]|
+| message |text| message: "The light intensity is very low"|
+| options |list of texts| options: ["Turn on light","Land"]|
