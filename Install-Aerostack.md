@@ -30,7 +30,7 @@ Open a terminal window and write the commands below corresponding to the followi
 
 To verify that Aerostack is correctly installed, you can execute a simulated mission by doing the following tasks:
 
-- [[Launch Aerostack with the simple simulator]]
+- [[Launch Aerostack with Drone Simulator]]
 - [[Teleoperate a simulated drone]]
 
 ## Update Aerostack
