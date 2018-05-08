@@ -10,11 +10,11 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 ## Safety Warning and Disclaimer
 
-You are using this software at your own risk. The authors decline any responsibility for personal injuries and/or property damage.
+IMPORTANT: It is important to note that this software is provided 'as is' without any warranty.  You are using this software at your own risk. The authors and their institutions decline any responsibility for any harm or damage of any kind (e.g., personal injuries and/or property damage) caused by the use of this software or by following this instructions.
+
+Some of the components of this software were developed as part of research work in an academic context in the form of prototypes with LIMITED VALIDATION. If you plan to use this software in a final application, be sure that you perform an additional EXHAUSTIVE VALIDATION procedure. 
 
 Some drones supported by this framework ARE NOT TOYS. Even operation by expert users might cause SERIOUS INJURIES to people around. Therefore, be sure that you fly in a properly screened or isolated flight area.
-
-Some components of this software were developed as part of research work in an academic context in the form of prototypes with LIMITED VALIDATION. If you plan to use this software in a final application, be sure that you perform an additional EXHAUSTIVE VALIDATION procedure.
 
 ## Third-Party Libraries
 
