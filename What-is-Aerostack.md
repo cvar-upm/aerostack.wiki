@@ -126,5 +126,5 @@ Software developers:
 
 ### Funding Support
 
-The development of Aerostack has been partially supported by the Spanish Ministry of Economy and Competitiveness through the
-project VA4UAV (Visual autonomy for UAV in Dynamic Environments) reference DPI2014-60139-R.
+The development of Aerostack is currently fully supported by own funds of the CVAR-UPM. In the early stages it  has partially been supported by the Spanish Ministry of Economy and Competitiveness through the
+project VA4UAV (Visual autonomy for UAV in Dynamic Environments) reference DPI2014-60139-R, whose funding are currently interrupted.
