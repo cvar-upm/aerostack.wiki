@@ -62,6 +62,7 @@ Sometimes, you will need to install new dependencies or update the old dependenc
 | The program 'git' is currently not installed | Execute $sudo apt install git |
 | Unable to access 'https://github.com/Vision4UAV/Aerostack_installer/'|Check your internet connection |
 | Catkin_make: command not found|Install ROS kinetic before installing Aerostack |
+|Could not find a package configuration file| Look for dependencies (using "sudo apt install") or execute: $AEROSTACK_STACK/installation/installation_dep_script.sh |
 
 ## Example video
 
