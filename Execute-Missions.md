@@ -1,4 +1,4 @@
-Here you can find a list of tutorials describing how to use Aerostack for different tasks oriented to execute missions. It is recommended to complete the list of tutorials to learn the available features.
+Here you can find a list of tutorials describing how to use Aerostack for different types of missions. It is recommended to complete the list of tutorials to learn the available features.
 
 ## Preparing the mission
 
