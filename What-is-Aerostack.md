@@ -115,7 +115,7 @@ Software developers:
 
 The research work and development related to Aerostack has received the following public funding support:
 
-* 2018-2018: Focused technical project (FTP) "Aerostack 3.0: Aerial robotics framework for the industry". This FTP has received funding from the European Union’s Horizon 2020 research and innovation programme under the [project ROSIN](http://rosin-project.eu) with the grant agreement No 732287
+* 2018-2019: Focused technical project (FTP) "Aerostack 3.0: Aerial robotics framework for the industry". This FTP has received funding from the European Union’s Horizon 2020 research and innovation programme under the [project ROSIN](http://rosin-project.eu) with the grant agreement No 732287
 
 * 2015-2017: Project "VA4UAV: Visual autonomy for UAV in Dynamic Environments". This project has received funding from the Spanish Ministry of Economy and Competitiveness of Spain, reference DPI2014-60139-R.
 
