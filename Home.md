@@ -2,7 +2,7 @@
 
 <p align="center">[[Files/CoverPageLevant.png]]</p>
 
-<p align="center">Example of search and rescue mission using Aerostack:</p>
+<p align="center">Example of search and rescue mission using Aerostack (click to see video):</p>
 
 <p align="center">
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=t2mJftbBHWc
