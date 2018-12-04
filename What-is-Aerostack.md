@@ -92,19 +92,20 @@ Research professors:
 - [Paloma de la Puente](http://www.upm.es/observatorio/vi/index.jsp?pageac=investigador.jsp&idInvestigador=12067) 
 
 Research assistants:
+- Alberto Camporredondo
 - Adrian Carrio
 - Jean-François Collumeau
 - Jesus Pestana Puerta 
 - Alejandro Rodriguez Ramos
-- Carlos Sampedro 
+- Carlos Sampedro
+- Pablo Santofimia 
 - Jose Luis Sanchez-Lopez
 - Ramon Suarez-Fernandez
 
 Software developers:
-
-* Abraham Carrera [2018-2019], Daniel del Olmo [2018-2019], Guillermo Echegoyen [2018]
+* Abraham Carrera [2018-2019], Daniel del Olmo [2018-2019], Raúl Cruz [2018-2019], José Martín-Antequera [2018-2019], Guillermo Echegoyen [2018]
 * Rafael Artiñano [2017-2018], Jorge Pascual [2017], Daniel Rabasco [2017], Jorge Sanchez [2017], Pedro Frau Amar [2017]
-* Alberto Camporredondo [2016-2018], Guillermo de Fermin [2016-2017], Carlos Valencia [2016-2017]
+* Guillermo de Fermin [2016-2017], Carlos Valencia [2016-2017]
 * Adrian Diaz-Moreno [2015-2016], David Palacios [2015-2016], German Quintero [2016]
 * Enrique Ortiz [2015], Adrian Navarro [2015], Angel Luis Gonzalez [2015], Laura Garcia [2015], Oscar Fernandez [2015]
 * Yolanda de la Hoz [2014-2015], Marcos Bernal [2014-2015]
@@ -112,4 +113,10 @@ Software developers:
 
 ### Funding Support
 
-The development of Aerostack is currently supported by own funds of the CVAR-UPM and by [ROS Industrial](http://rosin-project.eu). In the early stages it  has partially been supported by the Spanish Ministry of Economy and Competitiveness through the project VA4UAV (Visual autonomy for UAV in Dynamic Environments) reference DPI2014-60139-R (3 years 2015-2017).
+The research work and development related to Aerostack has received the following public funding support:
+
+* 2018-2018: Focused technical project (FTP) "Aerostack 3.0: Aerial robotics framework for the industry". This FTP has received funding from the European Union’s Horizon 2020 research and innovation programme under the [project ROSIN](http://rosin-project.eu) with the grant agreement No 732287
+
+* 2015-2017: Project "VA4UAV: Visual autonomy for UAV in Dynamic Environments". This project has received funding from the Spanish Ministry of Economy and Competitiveness of Spain, reference DPI2014-60139-R.
+
+Besides public funding, Aerostack is being developed with the help of own funding of the research group CVAR-UPM.
