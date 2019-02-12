@@ -12,7 +12,9 @@ Other related papers:
 
 - J. L. Sanchez-Lopez, J. Pestana, P. de la Puente, R. Suarez-Fernandez, P. Campoy. A System for the Design and Development of Vision-based Multi-robot Quadrotor Swarms. 2014 International Conference on Unmanned Aircraft Systems (ICUAS’14). Orlando (FL, USA). May 27-30, 2014. Pp: 640-648. DOI: 10.1109/ICUAS.2014.6842308.
 
-### Mission planning and mission plan specification
+### Mission planning and mission plan execution
+
+- M. Molina, A. Camporredondo, H. Bavle, A. Rodriguez-Ramos, P. Campoy (2019): [An execution control method for the Aerostack aerial robotics framework](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=2ahUKEwjggOjqgLfgAhUkxYUKHQWVDiUQFjABegQICRAC&url=http%3A%2F%2Fwww.jzus.zju.edu.cn%2Foldversion%2Fopentxt.php%3Fdoi%3D10.1631%2FFITEE.1800552&usg=AOvVaw3OputtAnh89T3piKviiEQM). Frontiers of Information Technology & Electronic Engineering. 20(1) : 60-75.
 
 - M. Molina, R. A. Suarez-Fernandez, C. Sampedro, J. L. Sanchez-Lopez, P. Campoy, (2017): [TML: a language to specify aerial robotic missions for the framework Aerostack](https://www.researchgate.net/publication/320309096_TML_a_language_to_specify_aerial_robotic_missions_for_the_framework_Aerostack). International Journal of Intelligent Computing and Cybernetics, Vol. 10 Issue: 4, pp.491-512. 
 
