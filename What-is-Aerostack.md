@@ -91,17 +91,19 @@ Research professors:
 - [Martin Molina](https://martinmolinagonzalez.wordpress.com)
 - [Paloma de la Puente](http://www.upm.es/observatorio/vi/index.jsp?pageac=investigador.jsp&idInvestigador=12067) 
 
-Research assistants:
+Research assistants (current):
 - Alberto Camporredondo
 - Abraham Carrera
 - Adrian Carrio
-- Jean-François Collumeau
-- Jesus Pestana Puerta 
 - Alejandro Rodriguez Ramos
 - Carlos Sampedro
 - Pablo Santofimia 
 - Jose Luis Sanchez-Lopez
 - Ramon Suarez-Fernandez
+
+Research assistants (past):
+- Jean-François Collumeau
+- Jesus Pestana Puerta 
 
 Software developers:
 * Alberto Rodelgo [2019], Pablo Bayón [2019]
