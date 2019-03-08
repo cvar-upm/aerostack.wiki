@@ -22,14 +22,6 @@ Other related papers:
 
 - C. Sampedro, H. Bavle, J. L. Sanchez-Lopez, R. A. Suarez-Fernandez,  A. Rodriguez-Ramos, M. Molina, and P. Campoy (2016): [A Flexible and Dynamic Mission Planning Architecture For UAV Swarm Coordination](http://oa.upm.es/43929/1/ICUAS16_0200_FI.pdf). ICUAS 2016, Arlington, USA.
 
-### Motion control
-
-- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. F. Mondragon, P. Campoy. [A General Purpose Configurable Controller for Indoors and Outdoors GPS-Denied Navigation for Multirotor Unmanned Aerial Vehicles](https://link.springer.com/content/pdf/10.1007/s10846-013-9953-0.pdf). Journal of Intelligent and Robotic Systems. Jan. 2014. Vol 73, Issue 1-4, pp. 387-400. Springer Netherlands. Print ISSN: 0921-0296. Online ISSN: 1573-0409. DOI: 10.1007/s10846-013-9953-0
-
-- J. Pestana, I. Mellado-Bataller, J. L. Sanchez-Lopez, C. Fu, I. F. Mondragon, P. Campoy. Floor Optical Flow Based Navigation Controller for Multirotor Aerial Vehicles. Robot 2013: First Iberian Robotics Conference (ROBOT 2013). Madrid (Spain). Nov. 28-29, 2013. Book title: Robot 2013: First Iberian Robotics Conference. Book subtitle: Advances in intelligent Systems and Computing. Vol. 253. Published year: 2014. Pp: 91-106. DOI: 10.1007/978-3-319-03653-3_8. Print ISBN: 978-3-319-03652-6. Online ISBN: 978-3-319-03653-3. Publisher: Springer International Publishing.
-
-- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. Fernando Mondragon, P. Campoy. A General Purpose Congurable Navigation Controller for Micro Aerial Multirotor Vehicles. 2013 International Conference on Unmanned Aircraft Systems (ICUAS’13). Atlanta, Georgia (USA). May 28-31, 2013. DOI: 10.1109/ICUAS.2013.6564733. Print ISBN: 978-1-4799-0815-8. Publisher: IEEE. Pages: 557 - 564
-
 ### Human Robot Interaction
 
 - M. Molina, P. Frau, D. Maravall (2018). [A Collaborative Approach for Surface Inspection Using Aerial Robots and Computer Vision](http://www.mdpi.com/1424-8220/18/3/893). Sensors, 18(3), 893; doi:10.3390/s18030893
@@ -38,19 +30,33 @@ Other related papers:
 
 -  R.A. Suarez Fernandez, J. L. Sanchez-Lopez,  C. Sampedro, H. Bavle, M. Molina, and P. Campoy (2016): [Natural User Interfaces for Human-Drone Multi-Modal Interaction](http://oa.upm.es/43928/1/ICUAS16_0195_FI.pdf). ICUAS 2016, Arlington, USA.
 
+### Motion control
+
+- Sampedro, C., Bavle, H., Rodriguez-Ramos, A., de la Puente, P., & Campoy, P. (2018, October). Laser-Based Reactive Navigation for Multirotor Aerial Robots using Deep Reinforcement Learning. In 2018 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 1024-1031). IEEE.
+
+- Rodriguez-Ramos, A., Sampedro, C., Bavle, H., Moreno, I. G., & Campoy, P. (2018, October). A Deep Reinforcement Learning Technique for Vision-Based Autonomous Multirotor Landing on a Moving Platform. In 2018 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 1010-1017). IEEE.
+
+- J. Pestana, J. L. Sanchez-Lopez, S. Saripalli, P. Campoy. [Computer Vision Based General Object Following for GPS-denied Multirotor Unmanned Vehicles](https://www.researchgate.net/profile/Jesus_Pestana/publication/269293737_Computer_vision_based_general_object_following_for_GPS-denied_multirotor_unmanned_vehicles/links/5770d3e308ae842225aa4d2f.pdf). 2014 American Control Conference (ACC 14). Portland (OR, USA). Jun. 4-6, 2014. Pp: 1886-1891. ISSN: 0743-1619. DOI: 10.1109/ACC.2014.6858831.
+
+- J. Pestana, J. L. Sanchez-Lopez, S. Saripalli, P. Campoy. [Vision based GPS-denied Object tracking and Following for Unmanned Aerial Vehicles](https://www.researchgate.net/profile/Jesus_Pestana/publication/261154811_Vision_based_GPS-denied_Object_Tracking_and_following_for_unmanned_aerial_vehicles/links/5770d34008ae0b3a3b7b98b1.pdf). The 2013 (11th) IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR 2013). Linköping (Sweden). Oct 21-26, 2013. Best Paper Award Finalist. Pages: 1-6. Print ISBN: 978-1-4799-0879-0. DOI: 10.1109/SSRR.2013.6719359
+
+- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. F. Mondragon, P. Campoy. [A General Purpose Configurable Controller for Indoors and Outdoors GPS-Denied Navigation for Multirotor Unmanned Aerial Vehicles](https://link.springer.com/content/pdf/10.1007/s10846-013-9953-0.pdf). Journal of Intelligent and Robotic Systems. Jan. 2014. Vol 73, Issue 1-4, pp. 387-400. Springer Netherlands. Print ISSN: 0921-0296. Online ISSN: 1573-0409. DOI: 10.1007/s10846-013-9953-0
+
+- J. Pestana, I. Mellado-Bataller, J. L. Sanchez-Lopez, C. Fu, I. F. Mondragon, P. Campoy. Floor Optical Flow Based Navigation Controller for Multirotor Aerial Vehicles. Robot 2013: First Iberian Robotics Conference (ROBOT 2013). Madrid (Spain). Nov. 28-29, 2013. Book title: Robot 2013: First Iberian Robotics Conference. Book subtitle: Advances in intelligent Systems and Computing. Vol. 253. Published year: 2014. Pp: 91-106. DOI: 10.1007/978-3-319-03653-3_8. Print ISBN: 978-3-319-03652-6. Online ISBN: 978-3-319-03653-3. Publisher: Springer International Publishing.
+
+- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. Fernando Mondragon, P. Campoy. A General Purpose Congurable Navigation Controller for Micro Aerial Multirotor Vehicles. 2013 International Conference on Unmanned Aircraft Systems (ICUAS’13). Atlanta, Georgia (USA). May 28-31, 2013. DOI: 10.1109/ICUAS.2013.6564733. Print ISBN: 978-1-4799-0815-8. Publisher: IEEE. Pages: 557 - 564
+
 ### Sensoring and estimation
+
+- Bavle, H., Manthe, S., de la Puente, P., Rodriguez-Ramos, A., Sampedro, C., & Campoy, P. (2018, October). Stereo Visual Odometry and Semantics based Localization of Aerial Robots in Indoor Environments. In 2018 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 1018-1023). IEEE.
+
+- Bavle, H., Sanchez-Lopez, J., de la Puente, P., Rodriguez-Ramos, A., Sampedro, C., & Campoy, P. (2018). [Fast and Robust Flight Altitude Estimation of Multirotor UAVs in Dynamic Unstructured Environments Using 3D Point Cloud Sensors](https://www.mdpi.com/2226-4310/5/3/94/pdf/1). Aerospace, 5(3), 94.
 
 - H. Bavle, J. L. Sanchez-Lopez, A. Rodriguez-Ramos, C. Sampedro, P. Campoy, "A flight altitude estimator for multirotor uavs in dynamic and unstructured indoor environments", International Conference on Unmanned Aircraft Systems (ICUAS) 2017.
 
 - Jose Luis Sanchez-Lopez, Victor Arellano-Quintana, Marco Tognon, Pascual Campoy, Antonio Franchi. [Visual Marker based Multi-Sensor Fusion State Estimation](https://hal.laas.fr/hal-01501980/document). IFAC World Congress, Jul 2017, Toulouse, France. Proceedings of the 20th IFAC World Congress, 6p., 2017.
 
 - A. Rodríguez-Ramos, C. Sampedro, A. Carrio, H. Bavle, R. A. Suarez-Fernandez, Z. Milosevic, P. Campoy, P. Z. Peng, D. F. Lin, [A monocular pose estimation strategy for uav autonomous navigation in gnss-denied environments](http://www.imavs.org/papers/2016/22_IMAV2016_Proceedings.pdf), International Micro Air Vechicle Competition and Conference 2016, pp. 22-27, 2016.
-
-### Visual Servoing
-
-- J. Pestana, J. L. Sanchez-Lopez, S. Saripalli, P. Campoy. [Computer Vision Based General Object Following for GPS-denied Multirotor Unmanned Vehicles](https://www.researchgate.net/profile/Jesus_Pestana/publication/269293737_Computer_vision_based_general_object_following_for_GPS-denied_multirotor_unmanned_vehicles/links/5770d3e308ae842225aa4d2f.pdf). 2014 American Control Conference (ACC 14). Portland (OR, USA). Jun. 4-6, 2014. Pp: 1886-1891. ISSN: 0743-1619. DOI: 10.1109/ACC.2014.6858831.
-
-- J. Pestana, J. L. Sanchez-Lopez, S. Saripalli, P. Campoy. [Vision based GPS-denied Object tracking and Following for Unmanned Aerial Vehicles](https://www.researchgate.net/profile/Jesus_Pestana/publication/261154811_Vision_based_GPS-denied_Object_Tracking_and_following_for_unmanned_aerial_vehicles/links/5770d34008ae0b3a3b7b98b1.pdf). The 2013 (11th) IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR 2013). Linköping (Sweden). Oct 21-26, 2013. Best Paper Award Finalist. Pages: 1-6. Print ISBN: 978-1-4799-0879-0. DOI: 10.1109/SSRR.2013.6719359
 
 ### Competitions
 
