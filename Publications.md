@@ -22,7 +22,7 @@ Other related papers:
 
 - C. Sampedro, H. Bavle, J. L. Sanchez-Lopez, R. A. Suarez-Fernandez,  A. Rodriguez-Ramos, M. Molina, and P. Campoy (2016): [A Flexible and Dynamic Mission Planning Architecture For UAV Swarm Coordination](http://oa.upm.es/43929/1/ICUAS16_0200_FI.pdf). ICUAS 2016, Arlington, USA.
 
-### Controllers
+### Motion control
 
 - J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. F. Mondragon, P. Campoy. [A General Purpose Configurable Controller for Indoors and Outdoors GPS-Denied Navigation for Multirotor Unmanned Aerial Vehicles](https://link.springer.com/content/pdf/10.1007/s10846-013-9953-0.pdf). Journal of Intelligent and Robotic Systems. Jan. 2014. Vol 73, Issue 1-4, pp. 387-400. Springer Netherlands. Print ISSN: 0921-0296. Online ISSN: 1573-0409. DOI: 10.1007/s10846-013-9953-0
 
