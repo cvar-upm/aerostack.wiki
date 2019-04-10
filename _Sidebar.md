@@ -25,4 +25,4 @@
 
 **More information**
 * [[Publications]]
-* [Research Group CVAR](http://www.visionaerialrobotics.com)
+* [Research Group CVAR](https://www.researchgate.net/lab/Computer-Vision-and-Aerial-Robotics-Pascual-Campoy)
