@@ -4,4 +4,4 @@ We thank and welcome any suggestion or comment about Aerostack. For any question
 
 You can also contact the team support at the following address: aerostack.upm@gmail.com
 
-![](https://co.creativecommons.org/wp-content/uploads/2008/02/by.png)
+![](https://live.staticflickr.com/3154/2715775567_80b4b48a46.jpg)
