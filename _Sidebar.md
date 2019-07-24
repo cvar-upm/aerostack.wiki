@@ -12,7 +12,7 @@
 * [[Memory of Beliefs]]
 
 **Tutorials**
-* [[Execute Missions]]
+* [[Example projects]]
 * [[Program New Behaviors]]
 * [[Add New Hardware]]
 * [[Setup Communications]]
