@@ -1,6 +1,4 @@
-The operator can specify a mission plan using three alternative options:
-
-- [[TML language]]. This is a special-purpose language using a hierarchical task-based approach and XML syntax.
+The operator can specify a mission plan using two alternative options:
 
 - [[Behavior tree]]. In this case, a graphical editor can be used to specify missions using a visual modeling language.
 
