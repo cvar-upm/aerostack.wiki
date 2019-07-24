@@ -33,10 +33,6 @@ The notions of process and system are similar to other concepts used in certain 
 
 Aerostack provides a library of reusable processes for aerial robotics. The library of processes is open, so new processes can be included easily in the future, without changing the core of the system and the rest of processes. To create a new process it is necessary to program the corresponding algorithms and data structures in a class (e.g., in C++ language) and apply certain Aerostack conventions to be part of the library. For example, it must be created as a ROS node and it must be subclass of a specific class (called RobotProcess) that provides a common functionality (supervision, execution control and standard error messages)
 
-To consult the available processes provided by Aerostack, consult the following catalog:
-
-- [[Catalog of Processes]]
-
 ### References
 
 * Arkin, R. C., Riseman, E. M., and Hansen, A. (1987): “AuRA: An Architecture for Vision- Based Robot Navigation,” proceedings of the DARPA Image Understanding Work-shop, Los Angeles, CA, February, pp. 417–413.
