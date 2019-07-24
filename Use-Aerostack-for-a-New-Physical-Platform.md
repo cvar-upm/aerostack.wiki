@@ -10,7 +10,7 @@ The basic things that the Aerostack requires from any autopilot are the IMU data
 
 ## 2. Getting the Rotation Angles from the Pixhawk Using Mavros
 
-The Aerostack accepts rotation angles in NED (North, East and Down)  frame of reference for more information about the frame of reference used in Aerostack please refer to documentation/coordinate_frame/Multirotor_coordinate_frames.txt. It requires the rotations in euler angles and the angles should be in degrees and not in radians. 
+The Aerostack accepts rotation angles in NED (North, East and Down). It requires the rotations in euler angles and the angles should be in degrees and not in radians. 
 
 Mavros on the other hand uses ENU (East, North and Up) frame of reference. Please refer to the following wiki article for more information https://en.wikipedia.org/wiki/Axes_conventions. Also mavros publishes rotations in quaternion. 
 
@@ -42,11 +42,11 @@ Hence the driverPixhawkROSModule converts the rotations published by mavros into
 	publishRotationAnglesValue(RotationAnglesMsgs);
 ```
 
-The above code takes the rotations given by mavros in quaternion converts them into roll, pitch and yaw angles. This angles are then converted from ENU frame of reference to NED frame of reference and also converted from radians to degrees. The yaw angle which is in the range of -180 to +180 degrees is then converted in the range of 0 to 360 degrees. These angles are then finally published to the Aerostack. 
+The above code takes the rotations given by mavros in quaternion converts them into roll, pitch and yaw angles. These angles are then converted from ENU frame of reference to NED frame of reference and also converted from radians to degrees. The yaw angle which is in the range of -180 to +180 degrees is then converted in the range of 0 to 360 degrees. These angles are then finally published to the Aerostack. 
 
 ## 3. Getting the Battery Voltage from the Pixhawk Using Mavros
 
-Mavros provides the current battery voltage using which the current battery percentage can be calculated. This percentage is then displayed on the user interface used for flying, which can be very important during a mission or normal flight to determine if the mission or flight can be carried out with a given percentage of battery. The code below determines how to convert the battery voltage to percentage required by the Aerostack.
+Mavros provides the current battery voltage using which the current battery percentage can be calculated. This percentage is then displayed on the user interface used for flying, which can be very important during a mission or normal flight to determine if the mission or flight can be carried out with a given percentage of battery. The code below determines how to convert the battery voltage to the percentage required by the Aerostack.
 
 ```cpp
 	droneMsgsROS::battery BatteryMsgs;
@@ -74,7 +74,7 @@ This example uses roll, pitch, yaw and throttle commands from the Aerostack and 
 
 The Aerostack produces commands for any autopilot in terms of roll, pitch, dyaw (change in yaw) and throttle and in NED frame of reference. 
 
-The mavros on the other hand accepts commands in terms of roll, pitch, yaw and throttle but the roll, pitch and yaw have to be in quaternion and in ENU frame of reference. The throttle also has to be in the range from 0 to 1 counts. The driverPixhawkROSModule does all this conversions and finally sends the commands to the pixhawk using mavros. 
+The mavros on the other hand accepts commands in terms of roll, pitch, yaw and throttle but the roll, pitch and yaw have to be in quaternion and in ENU frame of reference. The throttle also has to be in the range from 0 to 1 counts. The driverPixhawkROSModule does all these conversions and finally sends the commands to the pixhawk using mavros. 
 
 The code below shows how commands are sent using mavros to the pixhawk.
 
