@@ -1,7 +1,6 @@
 **Getting started**
 * [[What is Aerostack]]
 * [[Install Aerostack]]
-* [[Launch Real Flight]]
 * [[License]]
 * [[List of Distributions]]
 
