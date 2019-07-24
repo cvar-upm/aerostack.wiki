@@ -12,7 +12,6 @@
 * [[Memory of Beliefs]]
 
 **Tutorials**
-* [[Example Projects]]
 * [[Program New Behaviors]]
 * [[Add New Hardware]]
 * [[Setup Communications]]
