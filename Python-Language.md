@@ -18,25 +18,24 @@ The function `runMission()` is a special function that will get executed when th
 
 ### 2. Recurrent behaviors
 
-Recurrent behaviors don't terminate until they are inhibited, so they mustn't be executed with the function `executeBehavior()`, or they will block the program with and endless loop. In order to activate a behavior without waiting for its termination, the function `activateBehavior()` is provided. To inhibit a recurrent behavior, use the function `inhibitBehavior()`. When a behavior needs to be inhibited, you should set the Unique identifier (uid) as the parameter of the function. The UID is given when a behavior is activated by using the ```activateBehavior()``` function.
+Recurrent behaviors don't terminate until they are inhibited, so they mustn't be executed with the function `executeBehavior()`, or they will block the program with and endless loop. In order to activate a behavior without waiting for its termination, the function `activateBehavior()` is provided. To deactivate a recurrent behavior, use the function `deactivateBehavior()`. When a behavior needs to be deactivated, you should set the Unique identifier (uid) as the parameter of the function. The UID is given when a behavior is activated by using the ```activateBehavior()``` function.
 
 ```python
 import executive_engine_api as api
 
 def runMission():
-  ack, uid_localization = api.activateBehavior('SELF_LOCALIZE_BY_ODOMETRY')
+  ack, uid = api.activateBehavior('SELF_LOCALIZE_BY_ODOMETRY')
 
   api.executeBehavior('TAKE_OFF')
   api.executeBehavior('LAND')
 
-  api.inhibitBehavior(uid_localization)
+  api.deactivateBehavior(uid)
 ```
-
 
 ### 3. Accessing the belief memory
 
 In order to add and remove beliefs from the belief memory the functions `addBelief()` and `removeBelief()` are provided.
-To consult the belief memory, two functions are provided: `consultBelief()` and `trueBelief()`. The latter simply returns true or false, while the first returns a boolean and a dictionary with the variables unified if it was successful.
+To consult the belief memory, two functions are provided: `queryBelief()` and `trueBelief()`. The latter simply returns true or false, while the first returns a boolean and a dictionary with the variables unified if it was successful.
 
 ```python
 import executive_engine_api as api
@@ -47,7 +46,7 @@ def runMission():
 
   result = api.trueBelief('my_belief(?X, ?Y)') # This will return true
 
-  success, unification = api.consultBelief('my_belief(?X, ?), my_other_belief(?X)')
+  success, unification = api.queryBelief('my_belief(?X, ?), my_other_belief(?X)')
   if success: # Always check if query was successful before trying to access the unification variables
     my_string = unification['X']
 
@@ -66,19 +65,19 @@ import executive_engine_api as api
 import random
 
 def runMission():
-  ack, uid_localization = api.activateBehavior('SELF_LOCALIZE_BY_ODOMETRY')
+  ack, uid = api.activateBehavior('SELF_LOCALIZE_BY_ODOMETRY')
   api.executeBehavior('TAKE_OFF')
 
   # Memorize starting point
-  success, unification = api.consultBelief('position(self, (?X, ?Y, ?Z))')
+  success, unification = api.queryBelief('position(self, (?X, ?Y, ?Z))')
   if success:
     startingPoint = [unification['X'], unification['Y'], unification['Z']]
   else:
     startingPoint = [0, 0, 0.7]
 
-  api.inhibitBehavior(uid_localization)
+  api.inhibitBehavior(uid)
 
-  ack, uid_localization = api.activateBehavior('SELF_LOCALIZE_BY_VISUAL_MARKERS')
+  ack, uid = api.activateBehavior('SELF_LOCALIZE_BY_VISUAL_MARKERS')
   objectFound = False
   # Start searching for object
   while not objectFound:
@@ -86,7 +85,7 @@ def runMission():
     api.executeBehavior('GO_TO_POINT', coordinates=nextPoint)
     objectFound = api.trueBelief('position(object_1, ?)')
 
-  success, unification = api.consultBelief('position(object_1, (?X, ?Y, ?Z))')
+  success, unification = api.queryBelief('position(object_1, (?X, ?Y, ?Z))')
   if success:
     objectPosition = [unification['X'], unification['Y'], unification['Z']]
 
@@ -105,7 +104,7 @@ def runMission():
     # Drop object
     api.removeBelief('picked_up(object_1)')
 
-  api.inhibitBehavior(uid_localization)
+  api.deactivateBehavior(uid)
 
   api.executeBehavior('LAND')
 
