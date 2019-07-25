@@ -5,10 +5,10 @@ Here you can find a list of example projects that show how to use Aerostack for 
 | Project name    |  Aerial platform | Link | Description 
 | :-----------| :---------| :---------| :--------| 
 | teleoperation_drone_simulator| Drone-simulator | [[Teleoperation with Drone-simulator]]| Teleoperated drone using the keyboard| 			
-| basic_mission_drone_simulator| Drone-simulator | Basic Python mission | 
-| basic_behavior_tree_drone_simulator| Drone-simulator | Basic behavior tree mission | 
-| teleoperation_rotors_simulator| Rotors simulator | Teleoperated drone using the keyboard | 
-| basic_mission_rotors_simulator| Rotors simulator | Basic Python mission | 
-| basic_lidar_rotors_simulator| Rotors simulator | Basic mission using lidar sensors| 
-| warehouse_rotors_simulator| Rotors simulator | Warehouse inventory mission| 
-| airplane_inspection_rotors_simulator| Rotors simulator | Airplane inspection mission| 
+| basic_mission_drone_simulator| Drone-simulator | [[Basic mission with Drone simulator]] |Basic Python mission | 
+| basic_behavior_tree_drone_simulator| Drone-simulator || Basic behavior tree mission | 
+| teleoperation_rotors_simulator| Rotors simulator || Teleoperated drone using the keyboard | 
+| basic_mission_rotors_simulator| Rotors simulator | |Basic Python mission | 
+| basic_lidar_rotors_simulator| Rotors simulator | |Basic mission using lidar sensors| 
+| warehouse_rotors_simulator| Rotors simulator || Warehouse inventory mission| 
+| airplane_inspection_rotors_simulator| Rotors simulator || Airplane inspection mission| 
