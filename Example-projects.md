@@ -1,4 +1,6 @@
-Here you can find a list of example projects that show how to use Aerostack for different missions. To install a particular project, please follow the instructions described in **How to install Aerostack**, using the name of the desired project.
+Here you can find a list of example projects that show how to use Aerostack for different missions. To install a particular project, please follow the instructions described in the following page using the name of the desired project:
+
+- [[Install Aerostack]]
 
 | Project name    |  Aerial platform | Link | Description 
 | :-----------| :---------| :---------| :--------| 
