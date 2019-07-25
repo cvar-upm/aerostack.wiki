@@ -139,6 +139,10 @@ The editors may be used by the operator to change the configuration of the missi
 The user can use this editor to design a new map or import and change an existing one.
 
 [[Files/GUIEnvironmentEditor.png]]
+
+See more details in the following page:
+
+- [[Configure the Environment Map]]
  
 ## Behavior tree editor
 
