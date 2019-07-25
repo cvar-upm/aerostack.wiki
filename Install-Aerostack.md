@@ -18,7 +18,7 @@ This installation method is appropriate when only a subset of Aerostack componen
 
 - Download the installation files:
 
-        $ git clone https://github.com/Vision4UAV/aerostack_installers.git ~/temp
+        $ git clone https://github.com/Vision4UAV/aerostack_installer.git ~/temp
 
 - Run the following installation script to install the project called `teleoperation_drone_simulator` located in the folder `projects` (you can install any other available project of the folder `projects`):
 
@@ -36,7 +36,7 @@ This method downloads and builds all the components of Aerostack.
 
 - Download the installation script file: 
 
-        $ git clone https://github.com/Vision4UAV/aerostack_installers.git ~/temp
+        $ git clone https://github.com/Vision4UAV/aerostack_installer.git ~/temp
 
 - Execute the installation script:
       
