@@ -54,7 +54,7 @@ It is important to note that there are two types of behaviors:
 | timeout| number(seconds) | timeout: 30 |			
 
 
-# ** Behaviors using motion controllers **
+# **Behaviors using motion controllers**
 
 ## Behavior `KEEP_HOVERING_WITH_PID_CONTROL`
 
@@ -92,12 +92,10 @@ It is important to note that there are two types of behaviors:
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
-| path: |sequence of 3D points (x,y,z) in meters| path: [[1.1,1.1,0.7], [2.2,2.2,0.7], [3.3,3.3,2.5]]|
+| path: |sequence of 3D points (x,y,z) in meters| path: [ [1.1,1.1,0.7], [2.2,2.2,0.7], [3.3,3.3,2.5] ]|
 
 
-# ** Navigation behaviors**
-
-
+# **Navigation behaviors**
 
 ## Behavior `GENERATE_PATH_WITH_OCCUPANCY_GRID`
 
