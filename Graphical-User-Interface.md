@@ -44,9 +44,9 @@ To launch the execution viewer (for example, for the robot namespace `drone7`), 
 
 2D representation of the elements in the scene of the mission (obstacles, poles, visual markers...) and the drone, showing its trajectory updated in real time. To clean up the path followed by the vehicle press the button clear.
 
-To launch the environment viewer (for example, for the robot namespace `drone7`), the command is:
+To launch the environment viewer (for example, for the robot namespace `drone1`), the command is:
 
-     $ roslaunch environment_viewer environment_viewer.launch --wait robot_namespace:=drone7 robot_config_path:=$AEROSTACK_STACK/configs/drone7
+     $ roslaunch environment_viewer environment_viewer.launch --wait robot_namespace:=drone1 robot_config_path:=$AEROSTACK_STACK/configs/drone1
 
 [[Files/GUIEnvironmentViewer.png]]
 	 
