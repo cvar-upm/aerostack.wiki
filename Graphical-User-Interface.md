@@ -57,7 +57,7 @@ Head-up visualization of the images captured by the frontal camera, with some dy
 To launch the first person viewer (for example, for the robot namespace `drone7`), the commands are:
 
      $ roslaunch first_view_process first_view.launch --wait robot_namespace:=drone7 
-     $ roslaunch first_person_view_process first_person_view_process.launch --wait robot_namespace:=drone7 
+     $ roslaunch first_person_view_process first_person_view.launch --wait robot_namespace:=drone7 
 
 [[Files/GUIFirstPersonViewer.png]]
 	    
