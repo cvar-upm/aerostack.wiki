@@ -54,9 +54,10 @@ To launch the environment viewer (for example, for the robot namespace `drone7`)
 
 Head-up visualization of the images captured by the frontal camera, with some dynamic parameters over it. You can press the button in the upper left corner to switch to extended mode.
 
-To launch the first person viewer (for example, for the robot namespace `drone7`), the command is:
+To launch the first person viewer (for example, for the robot namespace `drone7`), the commands are:
 
      $ roslaunch first_view_process first_view.launch --wait robot_namespace:=drone7 
+     $ roslaunch first_person_view_process first_person_view_process.launch --wait robot_namespace:=drone7 
 
 [[Files/GUIFirstPersonViewer.png]]
 	    
@@ -64,11 +65,19 @@ To launch the first person viewer (for example, for the robot namespace `drone7`
 
 Through this component, the user can monitor those variables that s/he has previously selected in its side menu. They are shown in the form of a line chart updated in real time. It also shows the value of the complete set of parameters. To make it easier to read, it uses a legend in which a different color is automatically assigned to each of the variables. It allows the operator to stop the representation as well as export the graphic built up to that moment in different formats. It is very useful to verify that the course of the mission is happening as planned.
 
+To launch the parameters viewer (for example, for the robot namespace `drone7`), the command is:
+
+     $ roslaunch parameters_viewer parameters_viewer.launch --wait robot_namespace:=drone7
+
 [[Files/GUIParametersViewer.png]]
 	   
 ## Camera Viewer
 
 This widget shows images and videos captured by all the cameras installed in the vehicle. We can visualize different cameras at the same time by using one of the display options in the upper left part. We can also save these images in a file.
+
+To launch the camera viewer (for example, for the robot namespace `drone7`), the command is:
+
+     $ roslaunch camera_viewer camera_viewer.launch --wait robot_namespace:=drone7
 
 [[Files/GUICameraViewer.png]]
 
@@ -137,6 +146,10 @@ The editors may be used by the operator to change the configuration of the missi
 ## Environment map editor
 
 The user can use this editor to design a new map or import and change an existing one.
+
+To launch the environment map editor (for example, for the robot namespace `drone1`), the command is:
+
+     $ roslaunch environment_editor environment_editor.launch --wait  robot_namespace:=drone1 robot_config_path:=$AEROSTACK_STACK/configs/drone1
 
 [[Files/GUIEnvironmentEditor.png]]
 
