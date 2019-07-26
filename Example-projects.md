@@ -10,5 +10,4 @@ Here you can find a list of example projects that show how to use Aerostack for 
 | teleoperation_rotors_simulator| Rotors simulator |[[Teleoperation with Rotors simulator]]| 
 | basic_mission_rotors_simulator| Rotors simulator |[[Basic mission with Rotors simulator]] |
 | basic_lidar_rotors_simulator| Rotors simulator | [[Basic use of lidar with Rotors simulator]]|
-| warehouse_rotors_simulator| Rotors simulator |[[Warehouse inventory with Rotors simulator]]| 
-| airplane_inspection_rotors_simulator| Rotors simulator |[[Airplane inspection with Rotors simulator]]| 
+| warehouse_rotors_simulator| Rotors simulator |[[Warehouse inventory with Rotors simulator]]|  
