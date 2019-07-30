@@ -16,4 +16,4 @@ We are pleased to announce the release of Aerostack **Version 3.0 Distribution S
 
 - **Learning documentation:** New test scenarios with increasing complexity have been developed. These scenarios have used to create [new learning documentation](https://github.com/Vision4UAV/Aerostack/wiki/Example-projects) to facilitate the use of Aerostack.
 
-<p align="center">[[Files/ExampleProjects.png]]</p>
+<a href="https://github.com/Vision4UAV/Aerostack/wiki/Example-projects"><p align="center">[[Files/ExampleProjects.png]]</p></a>
