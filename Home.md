@@ -15,3 +15,5 @@ We are pleased to announce the release of Aerostack **Version 3.0 Distribution S
 - **New capabilities for navigation and communication:** [New behaviors](https://github.com/Vision4UAV/Aerostack/wiki/Catalog-of-Behaviors) for positioning and navigation based on lidar sensors have been developed reusing existing ROS packages, and Aerostack has been extended to operate with Gazebo simulator (RotorS). New behaviors have been developed for communication between the robot and the operator and between the robot and other robots. 
 
 - **Learning documentation:** New test scenarios with increasing complexity have been developed. These scenarios have used to create [new learning documentation](https://github.com/Vision4UAV/Aerostack/wiki/Example-projects) to facilitate the use of Aerostack.
+
+<p align="center">[[Files/ExampleProjects.png]]</p>
