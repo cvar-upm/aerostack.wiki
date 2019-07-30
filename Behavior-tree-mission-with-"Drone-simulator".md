@@ -28,7 +28,7 @@ With this project, you can launch Aerostack with Drone-simulator and execute a m
 
 After this, you should see the drone moving in the simulated environment, performing the mission specified in the behavior tree. 
 
-You can change behavior tree by executing the behavior tree editor in the following way:
+You can change behavior tree by executing the behavior tree editor with the following script:
 
         $ ./mission_editor_launcher.sh
 
