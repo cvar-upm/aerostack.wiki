@@ -1,4 +1,4 @@
-With this project, you can launch Aerostack with Rotors simulator and execute a mission to perform the inspection of a bridge. The mission is written in Python. 
+With this project, you can launch Aerostack with Rotors simulator and execute a mission to perform the inspection of a bridge. The mission is specified as a behavior tree. 
 
 After installing this project, perform the following steps to use this project:
 
@@ -18,10 +18,6 @@ After installing this project, perform the following steps to use this project:
 
     [[Files/ProjectBIRSGazebo.png]]
 
-1. You can see the tasks of the mission plan in the Python file. For example, write the following command to see the content of the file with the mission plan:
-
-        $ more configs/mission/mission.py 
-
 1. Execute the script that launches the Aerostack components for this project:
 
         $ ./main_launcher.sh
@@ -36,7 +32,7 @@ After installing this project, perform the following steps to use this project:
 
 1. Click on the button `Start mission` to initiate the mission execution.
 
-After this, you should see the drone moving in the simulated environment, performing the mission specified in the mission file. You can change the Python file to add, modify or remove tasks of the mission plan, and execute again the mission with these changes.
+After this, you should see the drone moving in the simulated environment, performing the mission specified in the behavior tree. 
 
 Here there is a video that shows how to launch the project:
 
