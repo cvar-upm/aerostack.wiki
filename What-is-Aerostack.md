@@ -43,7 +43,17 @@ Aerostack has been tested by real flight tests and simulations for different typ
 
 - Develop new applications in aerial robotics in problems such as infrastructure/surface inspection and air quality analysis.
 - Create and test new methods in aerial robotics such as the following: using computer vision to track any object with an autonomous UAS, using a coordinator to accomplish high-level missions requested by the user with an autonomous swarm of UAS, experimenting with Natural User Interfaces for Human-Drone Interaction using hand gestures, speech, body movements and visual cues, etc.
-- Participate in UAS competitions such as IMAV 2013, IARC 2014, IMAV 2016, and IMAV 2017 with successful results. 
+- Participate in UAS competitions such as IMAV 2013, IARC 2014, IMAV 2016, and IMAV 2017 with successful results.
+
+
+
+<p align="center">
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=t2mJftbBHWc
+" target="_blank"><img src="http://img.youtube.com/vi/t2mJftbBHWc/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="480" height="360" border="1" /></a>
+</p> 
+
+<p align="center">Example of search and rescue mission using Aerostack (click to see video)</p>
 
 ### Type of applications
 
