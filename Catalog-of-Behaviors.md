@@ -29,6 +29,10 @@ It is important to note that there are two types of behaviors:
 
 - **Recurrent behaviors**. These behaviors perform an activity recurrently or maintain a desired state (for example, the behavior PAY_ATTENTION_TO_QR_CODE).
 
+You can consult the following link to know how to add your own behaviors:
+
+- [[Program new behaviors]]
+
 # **Basic motion behaviors**
 
 ## Behavior `TAKE_OFF`
