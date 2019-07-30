@@ -34,6 +34,10 @@ After installing this project, perform the following steps to use this project:
 
 After this, you should see the drone moving in the simulated environment, performing the mission specified in the behavior tree. 
 
+You can change behavior tree by executing the behavior tree editor with the following script:
+
+        $ ./mission_editor_launcher.sh
+
 Here there is a video that shows how to launch the project:
 
 [ ![Launch project](https://img.youtube.com/vi/5Tza9svcE6Q/0.jpg)](https://www.youtube.com/watch?v=5Tza9svcE6Q)
