@@ -45,3 +45,8 @@ Here there is a video that shows how to launch the project:
 Here there is a video that shows the mission execution:
 
 [ ![Rotors Simulator Mission](https://img.youtube.com/vi/1sX4oj02Muw/0.jpg)](https://www.youtube.com/watch?v=1sX4oj02Muw)
+
+
+## Credits
+
+The original model of the bridge (format .obj) was created by Vishnu Srinivas (nikname mishukutti) and it is available at [Thingiverse](https://www.thingiverse.com/thing:930826). The model was modified for this Aerostack project and adapted to be used with the Gazebo simulator.
