@@ -14,13 +14,17 @@ Before the installation, you must [read and accept the conditions defined by the
 
 ## Installation method of a specific project
 
-This installation method is appropriate when only a subset of Aerostack components is necessary for a particular project. This installation method only downloads the modules that are needed for a project. During the installation, the user has to provide the name of the project.
+This installation method is appropriate to install a project developed using Aerostack. This method only installs the set of modules of Aerostack that are needed for the project. During the installation, the user has to provide the name of the project. Please, consult the following link to know the available example projects:
 
-- Download the installation files:
+* [[Example projects]]
+
+To install the project, perform the following steps: 
+
+1. Download the installation files:
 
         $ git clone https://github.com/Vision4UAV/aerostack_installer.git ~/temp
 
-- Run the following installation script to install the project called `teleoperation_drone_simulator` located in the folder `projects` (you can install any other available project of the folder `projects`):
+1. Run the following installation script to install the project called `teleoperation_drone_simulator`, which is located in the folder `projects` (you can install any other available project of [[example projects]]):
 
         $ ~/temp/install_project.sh projects/teleoperation_drone_simulator
 
@@ -34,15 +38,15 @@ In order to update the modules of a project, execute the following script:
 
 This method downloads and builds all the components of Aerostack.
 
-- Download the installation script file: 
+1. Download the installation script file: 
 
         $ git clone https://github.com/Vision4UAV/aerostack_installer.git ~/temp
 
-- Execute the installation script:
+2. Execute the installation script:
       
         $ ~/temp/install_full_aerostack.sh
 
-- Re-open the Terminal and the Aerostack is ready to be used.
+3. Re-open the Terminal and the Aerostack is ready to be used.
 
 ### Update Aerostack
 
