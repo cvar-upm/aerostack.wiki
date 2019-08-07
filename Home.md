@@ -4,7 +4,7 @@
 
 ## Latest news:
 
-We are pleased to announce the release of Aerostack **Version 3.0 Distribution Sirocco**, which has been developed with funding provided by the [European Project ROSIN](http://rosin-project.eu). Compared to previous versions, it includes the following main features:
+We are pleased to announce the release of Aerostack **Version 3.0 Distribution Sirocco**. The development of this new version has received funding from the European Union’s Horizon 2020 research and innovation programme under the [project ROSIN](http://rosin-project.eu). Compared to previous versions, it includes the following main features:
 
 - **Standard methods:** Components of Aerostack have been updated to use standard ROS message types. Aerostack has been also updated to operate with ROS Melodic Morenia and Ubuntu 18.04. 
 
