@@ -84,7 +84,7 @@ When the user creates a node corresponding to a behavior, the user can write spe
 coordinates: [5, 4.2, 0.7]
 ```
 
-Behavior trees in Aerostack can use variables to communicate information between leaf nodes. For example, the user can create a query node called "Save current position" with the belief expression: 
+Behavior trees in Aerostack can use variables to communicate information between leaf nodes. For example, the user can create a query node called "Identify current position" with the belief expression: 
 
 ```
 position(self,(?X,?Y,?Z))
