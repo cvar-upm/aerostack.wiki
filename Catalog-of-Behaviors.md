@@ -20,7 +20,7 @@ This catalog shows the available behaviors provided by Aerostack. They are prese
   * [SELF_LOCALIZE_AND_MAP_WITH_LIDAR](#behavior-self_localize_and_map_with_lidar)
 - [Behaviors for communication:](#behaviors-for-communication)
   * [INFORM_OPERATOR](#behavior-inform_operator)
-  * [INFORM_ROBOT](#behavior-inform_robot)
+  * [INFORM_ROBOTS](#behavior-inform_robots)
   * [REQUEST_OPERATOR_ASSISTANCE](#behavior-request_operator_assistance)
 
 It is important to note that there are two types of behaviors: 
@@ -170,7 +170,7 @@ You can consult the following link to know how to add your own behaviors:
 | message |String with the message to show|message: "Sensors detect a low level of light intensity in the environment where the aerial robot is flying."|	
 
 
-## Behavior `INFORM_ROBOT`
+## Behavior `INFORM_ROBOTS`
 
 **Description:** This behavior sends a text message to another robot. The other robot must have activated the behavior PAY_ATTENTION_TO_ROBOT_MESSAGES. The text message must be a logic predicate according to the format of the belief memory.
 
