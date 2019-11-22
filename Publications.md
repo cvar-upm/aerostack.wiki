@@ -1,3 +1,7 @@
+If you are using Aerostack within the research for your publication, please cite:
+
+- J.L. Sanchez-Lopez, M. Molina, H. Bavle, C. Sampedro, R. A. Suarez-Fernandez, P. Campoy. (2017). [A Multi-Layered Component-Based Approach for the Development of Aerial Robotic Systems: The Aerostack Framework](http://rdcu.be/wJSX). Journal of Intelligent & Robotic Systems, 1-27.
+
 Details about the functionality of Aerostack can be found in the following papers. 
 
 ### Core Papers
