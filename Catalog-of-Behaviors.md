@@ -49,13 +49,13 @@ You can consult the following link to know how to add your own behaviors:
 
 ## Behavior `WAIT`
 
-**Description:** The robot waits until a certain condition is satisfied (e.g., timeout). 
+**Description:** The robot waits until a certain condition is satisfied (e.g., duration). 
 
 **Type:** Goal-based behavior.
 
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
-| timeout| number(seconds) | timeout: 30 |			
+| duration| number(seconds) | duration: 30 |			
 
 
 # **Behaviors using motion controllers**
