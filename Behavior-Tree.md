@@ -24,7 +24,7 @@ Intermediate nodes of the tree establish the control regime (e.g., a sequence, a
 - Succeeder. This node executes its child node and, no matter what is the result of the execution, it always succeeds.
 
 ---
-## Launching the behavior tree interpreter
+## Launching the behavior tree editor
 
 To launch the behavior tree editor, you can execute a script file with the following content (for example, for the drone drone111 and the project `basic_behavior_tree_drone_simulator`):
 
