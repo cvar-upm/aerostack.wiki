@@ -58,6 +58,11 @@ Details about the functionality of Aerostack can be found in the following paper
 
 ### Competitions
 
+MBZIRC 2020:
+
+- R. A. Suarez Fernandez, A. Rodriguez-Ramos, A. Alvarez, J. Rodriguez-Vazquez, H. Bavle,
+L. Liang, M. Fernandez, A. Rodelgo, J.A. Cobano, D. Alejo, D. Acevedo, R. Rey, S. Martinez-Rozas, M. Molina, L. Merino, F. Caballero, P. Campoy (2020). [The Skyeye Team Participation in the 2020 Mohamed Bin Zayed International Robotics Challenge](https://www.researchgate.net/publication/339725858_The_Skyeye_Team_Participation_in_the_2020_Mohamed_Bin_Zayed_International_Robotics_Challenge). Mohammad Bin Zayed International Robotics Competition (MBZIRC) Simposium. Abu Dhabi.
+
 IMAV 2016:
 
 - C. Sampedro, H. Bavle, A. Rodriguez-Ramos, A. Carrio, R. A. Suárez Fernández, J. L. Sanchez-Lopez, P. Campoy, "A fully-autonomous aerial robotic solution for the 2016 international micro air vehicle competition", Unmanned Aircraft Systems (ICUAS) 2017 International Conference on, 2017.
