@@ -18,9 +18,10 @@
 * [[Setup Communications]]
 
 **International competitions**
-* [1st prize at IMAV 2013](https://www.youtube.com/watch?v=xUff0iAjF8s)
-* [[4th place at IMAV 2016]]
+* [3rd place at MBZIRC 2020]
 * [2nd prize at IMAV 2017](https://www.youtube.com/watch?v=HOR8kDi8EDI)
+* [[4th place at IMAV 2016]]
+* [1st prize at IMAV 2013](https://www.youtube.com/watch?v=xUff0iAjF8s)
 
 **More information**
 * [[Publications]]
