@@ -92,7 +92,8 @@ The following list includes Aerostack contributors:
 Aerostack administrators:
 
 - Hriday Bavle
-- Abraham Carrera
+- Alberto Rodelgo
+- Pablo Santamaría
 
 Research professors:
 
@@ -102,23 +103,29 @@ Research professors:
 
 Research assistants (current):
 
+- Adrián Alvarez
 - Abraham Carrera
-- Adrian Carrio
-- Alejandro Rodriguez Ramos
+- Adrián Carrio
+- Miguel Fernández
+- Lu Liang
+- Alberto Rodelgo
+- Alejandro Rodríguez-Ramos
+- Javier Rodríguez-Vazquez
 - Carlos Sampedro
-- Pablo Santofimia 
-- Jose Luis Sanchez-Lopez
-- Ramon Suarez-Fernandez
+- Jose Luis Sánchez-Lopez
+- Ramon Suárez-Fernandez
 
 Research assistants (past):
 
 - Alberto Camporredondo
 - Jean-François Collumeau
 - Jesus Pestana Puerta 
+- Pablo Santofimia 
 
 Software developers:
 
-- Alberto Rodelgo [2019], Marcos Tirado [2019], Laura Colomer [2019], Pablo Santamaría [2019]
+- Javier Melero [2020], John Bradley [2020]
+- Pablo Santamaría [2019-2020], Marcos Tirado [2019], Laura Colomer [2019], Pablo Santamaría [2019], Javier Cabrera [2019], Adrián Cabrera [2019]
 - Daniel del Olmo [2018-2019], José Martín-Antequera [2018-2019], Guillermo Echegoyen [2018], Raúl Cruz [2018-2019]
 - Rafael Artiñano [2017-2018], Jorge Pascual [2017], Daniel Rabasco [2017], Jorge Sánchez [2017], Pedro Frau Amar [2017]
 - Guillermo de Fermín [2016-2017], Carlos Valencia [2016-2017], Germán Quintero [2016]
