@@ -2,6 +2,6 @@ Our group CVAR (Computer Vision and Aerial Robotics) from the “Universidad Pol
 
 <a href="https://github.com/Vision4UAV/Aerostack/wiki/Example-projects"><p align="center">[[Files/PhotoMBZIRC2020_1.png]]</p></a>
 
-Our group CVAR participated as the team leader of SkyTeam, a combined team that also integrated members from Universidad Pablo Olavide and Poznan University of Technology. The group SkyTeam was in charge of Challenge 1 and Challenge 3. The group French National Center for Scientific Research (CNRS) was in charge of Challenge 2. 
+Our group CVAR participated as the coordinator of [SkyTeam](https://vimeo.com/399137661/3aad49b2dd), a combined team that also integrated members from Universidad Pablo Olavide and Poznan University of Technology. The group SkyTeam was in charge of Challenge 1 and Challenge 3. The group French National Center for Scientific Research (CNRS) was in charge of Challenge 2. 
 
 <a href="https://github.com/Vision4UAV/Aerostack/wiki/Example-projects"><p align="center">[[Files/PhotoMBZIRC2020_2.png]]</p></a>
