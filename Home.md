@@ -4,7 +4,7 @@
 
 ##  Latest news:
 
-**[March 5, 2020]** We are very proud to announce that our group CVAR (Computer Vision and Aerial Robotics) from the “Universidad Politecnica de Madrid” [won the third place](https://vimeo.com/399137661/3aad49b2dd) of the Grand Challenge in the [International Robotic Competition MBZIRC 2020](https://www.mbzirc.com) that took place in February 25, 2020. The Aerostack software framework was successfully used for building the system architecture of aerial robots that participated in the competition as it described in [this publication](https://www.researchgate.net/publication/339725858_The_Skyeye_Team_Participation_in_the_2020_Mohamed_Bin_Zayed_International_Robotics_Challenge).
+**[March 5, 2020]** We are very proud to announce that our group CVAR (Computer Vision and Aerial Robotics) from the “Universidad Politecnica de Madrid” [won the third place](https://vimeo.com/399391178/ea9e29efa0) of the Grand Challenge in the [International Robotic Competition MBZIRC 2020](https://www.mbzirc.com) that took place in February 25, 2020. The Aerostack software framework was successfully used for building the system architecture of aerial robots that participated in the competition as it described in [this publication](https://www.researchgate.net/publication/339725858_The_Skyeye_Team_Participation_in_the_2020_Mohamed_Bin_Zayed_International_Robotics_Challenge).
 
 <a href="https://github.com/Vision4UAV/Aerostack/wiki/Example-projects"><p align="center">[[Files/PhotoMBZIRC2020_1.png]]</p></a>
 
