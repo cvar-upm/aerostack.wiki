@@ -1,12 +1,12 @@
 If you are using Aerostack within the research for your publication, please cite:
 
-- J.L. Sanchez-Lopez, M. Molina, H. Bavle, C. Sampedro, R. A. Suarez-Fernandez, P. Campoy. (2017). [A Multi-Layered Component-Based Approach for the Development of Aerial Robotic Systems: The Aerostack Framework](http://rdcu.be/wJSX). Journal of Intelligent & Robotic Systems, 1-27.
+- J.L. Sanchez-Lopez, M. Molina, H. Bavle, C. Sampedro, R. A. Suarez-Fernandez, P. Campoy. (2017). [A Multi-Layered Component-Based Approach for the Development of Aerial Robotic Systems: The Aerostack Framework](http://rdcu.be/wJSX). Journal of Intelligent & Robotic Systems, 88, 683–709.
 
 Details about the functionality of Aerostack can be found in the following papers. 
 
 ### Core Papers
 
-- J.L. Sanchez-Lopez, M. Molina, H. Bavle, C. Sampedro, R. A. Suarez-Fernandez, P. Campoy. (2017). [A Multi-Layered Component-Based Approach for the Development of Aerial Robotic Systems: The Aerostack Framework](http://rdcu.be/wJSX). Journal of Intelligent & Robotic Systems, 1-27.
+- J.L. Sanchez-Lopez, M. Molina, H. Bavle, C. Sampedro, R. A. Suarez-Fernandez, P. Campoy. (2017). [A Multi-Layered Component-Based Approach for the Development of Aerial Robotic Systems: The Aerostack Framework](http://rdcu.be/wJSX). Journal of Intelligent & Robotic Systems, 88, 683–709.
 
 - J. L. Sanchez-Lopez, R. A. Suarez-Fernandez, H. Bavle, C. Sampedro, M. Molina, J. Pestana, P. Campoy (2016). [AEROSTACK: An Architecture and Open-Source Software Framework for Aerial Robotics](http://oa.upm.es/43927/1/ICUAS16_0103_FI.pdf). ICUAS 2016, Arlington, USA.
 
