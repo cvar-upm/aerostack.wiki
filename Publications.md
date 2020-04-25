@@ -56,6 +56,11 @@ Details about the functionality of Aerostack can be found in the following paper
 
 - A. Rodríguez-Ramos, C. Sampedro, A. Carrio, H. Bavle, R. A. Suarez-Fernandez, Z. Milosevic, P. Campoy, P. Z. Peng, D. F. Lin, [A monocular pose estimation strategy for uav autonomous navigation in gnss-denied environments](http://www.imavs.org/papers/2016/22_IMAV2016_Proceedings.pdf), International Micro Air Vechicle Competition and Conference 2016, pp. 22-27, 2016.
 
+
+### Applications
+
+- Sampedro, C., Rodriguez-Ramos, A., Bavle, H., Carrio, A., de la Puente, P., Campoy, P. (2018). [A fully-autonomous aerial robot for search and rescue applications in indoor environments using learning-based techniques](https://link.springer.com/content/pdf/10.1007/s10846-018-0898-1.pdf). Journal of Intelligent & Robotic Systems 95: 601–627.
+
 ### Competitions
 
 MBZIRC 2020:
