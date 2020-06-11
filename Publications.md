@@ -12,6 +12,10 @@ Details about the functionality of Aerostack can be found in the following paper
 
 ### Mission execution control
 
+
+- M. Molina, A. Carrera, A. Camporredondo, H. Bavle, A. Rodriguez-Ramos, P. Campoy (2020): [Building the executive system of autonomous aerial robots using the Aerostack open-source framework](https://journals.sagepub.com/doi/10.1177/1729881420925000). 
+International Journal of Advanced Robotic Systems. 17(3) : 1-20.
+
 - M. Molina, A. Camporredondo, H. Bavle, A. Rodriguez-Ramos, P. Campoy (2019): [An execution control method for the Aerostack aerial robotics framework](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=2ahUKEwjggOjqgLfgAhUkxYUKHQWVDiUQFjABegQICRAC&url=http%3A%2F%2Fwww.jzus.zju.edu.cn%2Foldversion%2Fopentxt.php%3Fdoi%3D10.1631%2FFITEE.1800552&usg=AOvVaw3OputtAnh89T3piKviiEQM). Frontiers of Information Technology & Electronic Engineering. 20(1) : 60-75.
 
 - M. Molina, R. A. Suarez-Fernandez, C. Sampedro, J. L. Sanchez-Lopez, P. Campoy, (2017): [TML: a language to specify aerial robotic missions for the framework Aerostack](https://www.researchgate.net/publication/320309096_TML_a_language_to_specify_aerial_robotic_missions_for_the_framework_Aerostack). International Journal of Intelligent Computing and Cybernetics, Vol. 10 Issue: 4, pp.491-512. 
