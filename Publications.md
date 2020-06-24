@@ -11,8 +11,6 @@ Details about the functionality of Aerostack can be found in the following paper
 - J. L. Sanchez-Lopez, R. A. Suarez-Fernandez, H. Bavle, C. Sampedro, M. Molina, J. Pestana, P. Campoy (2016). [AEROSTACK: An Architecture and Open-Source Software Framework for Aerial Robotics](http://oa.upm.es/43927/1/ICUAS16_0103_FI.pdf). ICUAS 2016, Arlington, USA.
 
 ### Mission execution control
-
-
 - M. Molina, A. Carrera, A. Camporredondo, H. Bavle, A. Rodriguez-Ramos, P. Campoy (2020): [Building the executive system of autonomous aerial robots using the Aerostack open-source framework](https://journals.sagepub.com/doi/10.1177/1729881420925000). 
 International Journal of Advanced Robotic Systems. 17(3) : 1-20.
 
@@ -22,8 +20,11 @@ International Journal of Advanced Robotic Systems. 17(3) : 1-20.
 
 - M. Molina, A. Diaz-Moreno, D. Palacios, R. A. Suarez-Fernandez, J.L. Sanchez-Lopez, C. Sampedro, H. Bavle, P. Campoy (2016): [Specifying Complex Missions for Aerial Robotics in Dynamic Environments](http://www.imavs.org/papers/2016/270_IMAV2016_Proceedings.pdf). International Micro Air Vehicle Conference and Competition, IMAV 2016. Beijing, China.
 
+### Motion planning
+
 - C. Sampedro, H. Bavle, J. L. Sanchez-Lopez, R. A. Suarez-Fernandez,  A. Rodriguez-Ramos, M. Molina, and P. Campoy (2016): [A Flexible and Dynamic Mission Planning Architecture For UAV Swarm Coordination](http://oa.upm.es/43929/1/ICUAS16_0200_FI.pdf). ICUAS 2016, Arlington, USA.
 
+- Sanchez-Lopez, J. L., Pestana, J., & Campoy, P. (2017, June). [A robust real-time path planner for the collision-free navigation of multirotor aerial robots in dynamic environments](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7991354&casa_token=zbrITZq5rRcAAAAA:WUsd-DblDjTeWfFjg7dAPbs842TNUoi0C7jYUyJpB3gcu4zjvH76ecU8fV2xQRBovIcqFKVo). In 2017 International Conference on Unmanned Aircraft Systems (ICUAS) (pp. 316-325). IEEE.
 ### Human Robot Interaction
 
 - M. Molina, P. Frau, D. Maravall (2018). [A Collaborative Approach for Surface Inspection Using Aerial Robots and Computer Vision](http://www.mdpi.com/1424-8220/18/3/893). Sensors, 18(3), 893; doi:10.3390/s18030893
@@ -46,7 +47,7 @@ International Journal of Advanced Robotic Systems. 17(3) : 1-20.
 
 - J. Pestana, I. Mellado-Bataller, J. L. Sanchez-Lopez, C. Fu, I. F. Mondragon, P. Campoy. Floor Optical Flow Based Navigation Controller for Multirotor Aerial Vehicles. Robot 2013: First Iberian Robotics Conference (ROBOT 2013). Madrid (Spain). Nov. 28-29, 2013. Book title: Robot 2013: First Iberian Robotics Conference. Book subtitle: Advances in intelligent Systems and Computing. Vol. 253. Published year: 2014. Pp: 91-106. DOI: 10.1007/978-3-319-03653-3_8. Print ISBN: 978-3-319-03652-6. Online ISBN: 978-3-319-03653-3. Publisher: Springer International Publishing.
 
-- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. Fernando Mondragon, P. Campoy. A General Purpose Congurable Navigation Controller for Micro Aerial Multirotor Vehicles. 2013 International Conference on Unmanned Aircraft Systems (ICUAS’13). Atlanta, Georgia (USA). May 28-31, 2013. DOI: 10.1109/ICUAS.2013.6564733. Print ISBN: 978-1-4799-0815-8. Publisher: IEEE. Pages: 557 - 564
+- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. Fernando Mondragon, P. Campoy. A General Purpose Congurable Navigation Controller for Micro Aerial Multirotor Vehicles. 2013 International Conference on Unmanned Aircraft Systems (ICUAS’13). Atlanta, Georgia (USA). May 28-31, 2013. DOI: 10.1109/ICUAS.2013.6564733. Print ISBN: 978-1-4799-0815-8. Publisher: IEEE. Pages: 557 - 564.
 
 ### Sensoring and estimation
 
@@ -59,7 +60,6 @@ International Journal of Advanced Robotic Systems. 17(3) : 1-20.
 - Jose Luis Sanchez-Lopez, Victor Arellano-Quintana, Marco Tognon, Pascual Campoy, Antonio Franchi. [Visual Marker based Multi-Sensor Fusion State Estimation](https://hal.laas.fr/hal-01501980/document). IFAC World Congress, Jul 2017, Toulouse, France. Proceedings of the 20th IFAC World Congress, 6p., 2017.
 
 - A. Rodríguez-Ramos, C. Sampedro, A. Carrio, H. Bavle, R. A. Suarez-Fernandez, Z. Milosevic, P. Campoy, P. Z. Peng, D. F. Lin, [A monocular pose estimation strategy for uav autonomous navigation in gnss-denied environments](http://www.imavs.org/papers/2016/22_IMAV2016_Proceedings.pdf), International Micro Air Vechicle Competition and Conference 2016, pp. 22-27, 2016.
-
 
 ### Applications
 
