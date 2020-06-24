@@ -125,7 +125,7 @@ Research assistants (past):
 Software developers:
 
 - Javier Melero [2020], John Bradley [2020]
-- Pablo Santamaría [2019-2020], Marcos Tirado [2019], Laura Colomer [2019], Pablo Santamaría [2019], Javier Cabrera [2019], Adrián Cabrera [2019]
+- Pablo Santamaría [2019-2020], Javier Cabrera [2019-2020], Adrián Cabrera [2019-2020], Marcos Tirado [2019], Laura Colomer [2019] 
 - Daniel del Olmo [2018-2019], José Martín-Antequera [2018-2019], Guillermo Echegoyen [2018], Raúl Cruz [2018-2019]
 - Rafael Artiñano [2017-2018], Jorge Pascual [2017], Daniel Rabasco [2017], Jorge Sánchez [2017], Pedro Frau Amar [2017]
 - Guillermo de Fermín [2016-2017], Carlos Valencia [2016-2017], Germán Quintero [2016]
