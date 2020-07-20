@@ -4,6 +4,15 @@
 
 ##  Latest news:
 
+**[July 20, 2020]** A new version of Aerostack (version 4.0) is planned to be released in approximately one week. Compared to the previous versions , it includes the following main features:
+
+- **New robot behaviors:** MPC motion control, improved PID controllers, new EKF localization.
+- **Common interprocess communication:** A set of ROS topics for aerial robotics with standard ROS messages for interprocess communication.
+- **Meta-control:** Flexible execution control system with meta-control.
+- **Improved GUI:** Improved components for user interface with more robust operation.
+- **New example projects:** New Aerostack projects that illustrate how to use the software framework.
+- **Agile installation:** Agile installation of Aerostack using project installation, Docker and apt-get
+
 **[March 5, 2020]** We are very proud to announce that our group CVAR (Computer Vision and Aerial Robotics) from the “Universidad Politecnica de Madrid” [won the third place](https://vimeo.com/399391178/ea9e29efa0) of the Grand Challenge in the [International Robotic Competition MBZIRC 2020](https://www.mbzirc.com) that took place in February 25, 2020. The Aerostack software framework was successfully used for building the system architecture of aerial robots that participated in the competition as it described in [this publication](https://www.researchgate.net/publication/339725858_The_Skyeye_Team_Participation_in_the_2020_Mohamed_Bin_Zayed_International_Robotics_Challenge).
 
 <a href="https://github.com/Vision4UAV/Aerostack/wiki/Example-projects"><p align="center">[[Files/PhotoMBZIRC2020_1.png]]</p></a>
