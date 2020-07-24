@@ -14,38 +14,27 @@ Aerostack is versatile for building different system configurations with various
 
 - **Flexible for different applications**. Aerostack can be used by system designers to develop their own systems in a wide range of applications. Aerostack provides languages and graphical tools to configure specific aerial missions.
 
-- **Hardware independent**. Aerostack runs on conventional laptops and it has also run on onboard computers like mastermind or odroid XU3. Aerostack has been used in different aerial platforms, including, but not limited to:
-
-    - Parrot AR Drone 1.0 & 2.0
-    - Asctec Pelican
-    - Mikrokopter Oktokopter
-    - Pixhawk
-    - Parrot Bebop 2
-    - DJI Matrice 100
+- **Hardware independent**. Aerostack runs on conventional laptops and it has also run on onboard computers like mastermind or odroid XU3. Aerostack has been used in different aerial platforms, including, but not limited to: DJI platforms (Matrice 210, Matrice 100, Ryze Tello), Parrot platforms (Bebop 2, AR Drone 1.0 & 2.0), Pixhawk, Mikrokopter Oktokopter and Asctec Pelican.
 
 [[Files/BlocksDiagram.png]]
 
-### Operational features
+### Aerostack components
 
-The main operational features of Aerostack are the following:
+Aerostack provides different types of open source components (license BSD-3):
 
-- **Library of software components for aerial robotics**. Aerostack provides a library of software components for aerial robotics (mainly programmed in C++). The components are ready to use and the library is open to add new components. For example, these components use general algorithms of aerial robotics for motion control, feature extraction (e.g., with computer vision algorithms), self localization and mapping, motion planning, etc.
+- **Library of software components for aerial robotics**. These components correspond to **robot behaviors** that include general algorithms of aerial robotics (mainly programmed in C++) for motion control, feature extraction (e.g., with computer vision algorithms), self localization and mapping, motion planning, etc. In addition to that, Aerostack provides **platform interfaces** to communicate with different hardware platforms and sensors (DJI platforms, Parrot platforms, etc.)
 
-- **Compositional modeling**. Aerostack uses a reference architecture with a combination scheme, based on the composition of configurable building blocks, to develop architectures for specific aerial robotic systems.
+- **Interoperable communication method**. Aerostack is supported by the middleware ROS (Robot Operating System). Each software component can be executed in an on-board computer or in ground computers connected in a local area network (LAN) or in a wireless local area network (WLAN), communicated using ROS. Aerostack provides a set of **interprocess messages** (with a common set of ROS topics and ROS messages) for aerial robotics that facilitate interprocess communication.
 
-- **Distributed processing**. Distributed processing is supported by the middleware ROS (Robot Operating System). Each software component can be executed in an on-board computer or in ground computers connected in a local area network (LAN) or in a wireless local area network (WLAN), communicated using ROS.
-
-- **Open source**. The license of the Aerostack kernel is BSD-3.
+- **Integration mechanism**. Aerostack uses an integration method to combine software components for aerial robotics with (1) components for **integrated execution** of robot behaviors (meta-control and working memory) and (2) components for **mission control** using behavior trees, a Python API and safety management system.
 
 ### Experience of use
 
 Aerostack has been tested by real flight tests and simulations for different types of hardware platforms. Aerostack has been used as a tool in the following situations:
 
-- Develop new applications in aerial robotics in problems such as infrastructure/surface inspection and air quality analysis.
-- Create and test new methods in aerial robotics such as the following: using computer vision to track any object with an autonomous UAS, using a coordinator to accomplish high-level missions requested by the user with an autonomous swarm of UAS, experimenting with Natural User Interfaces for Human-Drone Interaction using hand gestures, speech, body movements and visual cues, etc.
-- Participate in UAS competitions such as IMAV 2013, IARC 2014, IMAV 2016, and IMAV 2017 with successful results.
-
-
+- Develop new applications in aerial robotics: Examples: airplane inspection (Airbus company), thermal power plan inspection (Company Gas Natural), air quality analysis, etc.
+- Create and test new methods in aerial robotics. Examples: using computer vision to track any object, motion planning algorithms for swarms, natural user interfaces for Human-Drone Interaction using hand gestures, speech, etc.
+- Participate in UAS competitions such as IMAV 2013, IARC 2014, IMAV 2016, IMAV 2017 and MBZIRC 2020 with successful results.
 
 <p align="center">
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=t2mJftbBHWc
@@ -59,7 +48,7 @@ alt="IMAGE ALT TEXT HERE" width="480" height="360" border="1" /></a>
 
 Developers can use Aerostack to fly UAV platforms in the following way:
 
-- Perform tele-operated flights controlled by user commands using a graphical user interface. Examples of user commands are: take off, move forward, move backward, land, etc. The user operates with the keyboard and the mouse of the ground station computer to control the flight of the UAV.
+- Perform tele-operated flights controlled by user commands using a user interface. Examples of user commands are: take off, move forward, move backward, land, etc. The user operates with the keyboard and the mouse of the ground station computer to control the flight of the UAV.
 
 - Following a specific mission plan, defined by the user as a set of waypoints or a set of tasks to be performed in a specific spatial area, with certain limits defined by the user.
 
@@ -79,7 +68,7 @@ Developers who are familiar with software programming (e.g., C++ language) can u
 
 ### Contributors
 
-The main kernel of Aerostack was initially created and [pre-released in 2013](http://www.vision4uav.eu/?q=quadrotor_stack "http://www.vision4uav.eu") by Vision4UAV (Technical University of Madrid - Spain) based on the experience of this group in aerial robotics and computer vision during more than 20 years. It was firstly introduced and demonstrated during the participation of Vision4UAV in the 2013 International Micro Air Vehicle Indoor Flight Competition [IMAV2013](http://www.imav2013.org/ "2013 International Micro Air Vehicle Indoor Flight Competition") (Toulouse, France). 
+The main kernel of Aerostack was initially created and [pre-released in 2013](http://www.vision4uav.eu/?q=quadrotor_stack "http://www.vision4uav.eu") by visionaerialrobotics (Technical University of Madrid - Spain) based on the experience of this group in aerial robotics and computer vision during more than 20 years. It was firstly introduced and demonstrated during the participation of visionaerialrobotics in the 2013 International Micro Air Vehicle Indoor Flight Competition [IMAV2013](http://www.imav2013.org/ "2013 International Micro Air Vehicle Indoor Flight Competition") (Toulouse, France). 
 
 In 2015, with the contribution of other members of the Technical University of Madrid from the Department of Artificial Intelligence, the software was redesigned and extended to create the present version with the name of Aerostack (AErial RObotics STACK). This new version was the evolution from a previous control-oriented architecture to a more structured multi-layered architecture following hybrid paradigms (e.g., with deliberative and reactive layers) and social coordination. The first release of Aerostack (Version 1.0, Gregale distribution) was in June 2016.
 
@@ -89,10 +78,8 @@ Currently, a team from the Technical University of Madrid provides support for A
 
 The following list includes Aerostack contributors:
 
-Aerostack administrators:
+Aerostack administrator:
 
-- Hriday Bavle
-- Alberto Rodelgo
 - Pablo Santamaría
 
 Research professors:
@@ -103,24 +90,24 @@ Research professors:
 
 Research assistants (current):
 
-- Adrián Alvarez
-- Abraham Carrera
 - Adrián Carrio
 - Miguel Fernández
 - Lu Liang
 - Alberto Rodelgo
 - Alejandro Rodríguez-Ramos
 - Javier Rodríguez-Vazquez
-- Carlos Sampedro
-- Jose Luis Sánchez-Lopez
 - Ramon Suárez-Fernandez
 
 Research assistants (past):
 
+- Adrián Alvarez
+- Abraham Carrera
 - Alberto Camporredondo
 - Jean-François Collumeau
 - Jesus Pestana Puerta 
 - Pablo Santofimia 
+- Carlos Sampedro
+- Jose Luis Sánchez-Lopez
 
 Software developers:
 
