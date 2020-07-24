@@ -2,6 +2,10 @@
 
 <p align="center">[[Files/CoverPageSirocco.png]]</p>
 
+## IMPORTANT: This wiki is now under construction
+
+We are working now on the new version for Aerostack 4.0 (Auster distribution). We plan to finish this work in a few days.
+
 ##  Latest news:
 
 **[July 20, 2020]** A new version of Aerostack (version 4.0) is planned to be released in approximately one week. Compared to the previous versions , it includes the following main features:
