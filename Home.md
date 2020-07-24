@@ -2,7 +2,7 @@
 
 We are working now on the new version for Aerostack 4.0 (Auster distribution). We plan to finish this work in a few days.
 
-<p align="center">[[Files/CoverPageSirocco.png]]</p>
+<p align="center">[[Files/CoverPageAuster.png]]</p>
 
 ##  Latest news:
 
