@@ -1,5 +1,6 @@
 **Getting started**
 - [Under construction]
+* [[What is Aerostack]]
 
 **Components**
 - [Under construction]
