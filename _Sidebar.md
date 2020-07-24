@@ -2,6 +2,7 @@
 - [Under construction]
 * [[What is Aerostack]]
 * [[List of Distributions]]
+* [[License]]
 
 **Components**
 - [Under construction]
