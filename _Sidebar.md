@@ -1,6 +1,7 @@
 **Getting started**
 - [Under construction]
 * [[What is Aerostack]]
+* [[List of Distributions]]
 
 **Components**
 - [Under construction]
