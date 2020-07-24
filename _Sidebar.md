@@ -1,19 +1,11 @@
 **Getting started**
-* [[What is Aerostack]]
-* [[Install Aerostack]]
-* [[License]]
-* [[List of Distributions]]
+- [Under construction]
 
 **Components**
-* [[Aerostack Architecture]]
-* [[Graphical User Interface]]
-* [[Mission Plan Languages]]
-* [[Catalog of Behaviors]] 
-* [[Memory of Beliefs]]
+- [Under construction]
 
-**Tutorials**
-* [[Example Projects]]
-* [[Program New Behaviors]]
+**Tutorials** 
+- [Under construction]
 * [[Add New Hardware]]
 * [[Setup Communications]]
 
