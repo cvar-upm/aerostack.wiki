@@ -4,6 +4,7 @@
 * [[Install Aerostack]]
 * [[List of Distributions]]
 * [[License]]
+* [[Aerostack Architecture]]
 
 **Components**
 - [Under construction]
