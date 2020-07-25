@@ -10,21 +10,18 @@ This catalog shows the available tasks that can be used in a mission. They are p
   * [MOVE_AT_SPEED](#task-move_at_speed)
   * [ROTATE](#task-rotate)
   * [FOLLOW_PATH](#task-follow-path)
-- [Navigation behaviors:](#navigation-behaviors)
-  * [GENERATE_PATH_WITH_OCCUPANCY_GRID](#behavior-generate_path_with_occupancy_grid)
-  * [GO_TO_POINT_WITH_OCCUPANCY_GRID](#behavior-go_to_point_with_occupancy_grid)
-- [Behaviors for attention control:](#behaviors-for-attention-control)
-  * [PAY_ATTENTION_TO_QR_CODE](#behavior-pay_attention_to_qr_code)
-  * [PAY_ATTENTION_TO_ROBOT_MESSAGES](#behavior-pay_attention_to_robot_messages)
-- [Behaviors for self localization:](#behaviors-for-self-localization)
-  * [SELF_LOCALIZE_BY_ODOMETRY](#behavior-self_localize_by_odometry)
-  * [SELF_LOCALIZE_AND_MAP_WITH_LIDAR](#behavior-self_localize_and_map_with_lidar)
-- [Behaviors for communication:](#behaviors-for-communication)
-  * [INFORM_OPERATOR](#behavior-inform_operator)
+- [Navigation tasks:](#navigation-tasks)
+  * [GENERATE_PATH](#task-generate_path)
+  * [CLEAR_OCCUPANCY_GRID](#task-clear_occupancy_grid)
+  * [CLEAR_SAVE_OCCUPANCY_GRID](#task-save_occupancy_grid)
+- [Tasks for attention control:](#tasks-for-attention-control)
+  * [PAY_ATTENTION_TO_QR_CODES](#task-pay_attention_to_qr_codes)
+  * [PAY_ATTENTION_TO_ROBOT_MESSAGES](#task-pay_attention_to_robot_messages)
+- [Tasks for communication:](#tasks-for-communication)
+  * [INFORM_OPERATOR](#task-inform_operator)
+  * [REQUEST_OPERATOR_ASSISTANCE](#task-request_operator_assistance)
   * [INFORM_ROBOTS](#behavior-inform_robots)
-  * [REQUEST_OPERATOR_ASSISTANCE](#behavior-request_operator_assistance)
-
-
+  * [INFORM_POSITION_TO_ROBOTS](#behavior-inform_position_to_robots)
 It is important to note that there are two types of tasks: 
 
 - **Goal-based tasks**. These tasks are defined to reach a final state (attain a goal). For example, the task TAKE_OFF ends when the drone has reached a certain height. 
@@ -105,6 +102,16 @@ It is important to note that there are two types of tasks:
 
 # **Navigation tasks**
 
+## Task `GENERATE_PATH`
+
+**Description:** This task generates a path free of obstacles between the current position of the robot and the given destination. The result of this task is stored in the belief memory in the predicates: object(X, path) and path(X, Y), where Y is a list of 3D points. For example: object(32, path), path(32, ((1.1,1.1,0.7), (2.2,2.2,0.7), (3.3,3.3,0.7))). Note that the height value of each point (z value) is a constant value because the path is planned on a horizontal surface.
+
+**Type:** Goal-based.
+
+| Arguments    |   Format  |  Example |  
+| :-----------| :---------| :--------|
+| destination | Tuple of 3 numbers x, y, z (meters)| destination: [3.3,3.3,3.3]|
+
 ## Task `CLEAR_OCCUPANCY_GRID`
 
 **Description:** This task clears the map represented as occupancy grid.
@@ -120,19 +127,6 @@ It is important to note that there are two types of tasks:
 | Arguments    |   Format  |  Example |  
 | :-----------| :---------| :--------|
 | map_name | string | map_name: "$AEROSTACK_PROJECT/maps/my_map"|
-
-> VERIFICAR QUE EL FORMATO DE ARGUMENTO ES CORRECTO
-
-## Task `GENERATE_PATH`
-
-**Description:** This task generates a path free of obstacles between the current position of the robot and the given destination. The result of this task is stored in the belief memory in the predicates: object(X, path) and path(X, Y), where Y is a list of 3D points. For example: object(32, path), path(32, ((1.1,1.1,0.7), (2.2,2.2,0.7), (3.3,3.3,0.7))). Note that the height value of each point (z value) is a constant value because the path is planned on a horizontal surface.
-
-**Type:** Goal-based.
-
-| Arguments    |   Format  |  Example |  
-| :-----------| :---------| :--------|
-| destination | Tuple of 3 numbers x, y, z (meters)| destination: [3.3,3.3,3.3]|
-
 
 # **Tasks for attention control**
 
