@@ -45,6 +45,6 @@ This method is appropriate to download an Aerostack project. The installation me
 
         $ git clone https://github.com/Vision4UAV/aerostack_installer.git ~/temp
 
-- Run the following installation script to install the specific project called `my_project` located in the folder `$AEROSTACK_STACK/projects/my_project` (IMPORTANT: the project must previously exist):
+- Run the following installation script to install the specific project called `my_project` (IMPORTANT: Instead of `my_project` you should use the name of any of the projects located in the folder `$AEROSTACK_STACK/projects`):
 
         $ ~/temp/install_project_from_source.sh projects/my_project
