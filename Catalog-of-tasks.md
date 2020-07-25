@@ -22,6 +22,7 @@ This catalog shows the available tasks that can be used in a mission. They are p
   * [REQUEST_OPERATOR_ASSISTANCE](#task-request_operator_assistance)
   * [INFORM_ROBOTS](#behavior-inform_robots)
   * [INFORM_POSITION_TO_ROBOTS](#behavior-inform_position_to_robots)
+
 It is important to note that there are two types of tasks: 
 
 - **Goal-based tasks**. These tasks are defined to reach a final state (attain a goal). For example, the task TAKE_OFF ends when the drone has reached a certain height. 
