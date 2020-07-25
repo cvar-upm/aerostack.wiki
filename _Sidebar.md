@@ -5,9 +5,13 @@
 * [[License]]
 * [[Aerostack Architecture]]
 
-**Components**
+**Tools**
 - [Under construction]
 * [[Python API]]
+
+**Components**
+- [Under construction]
+* [[Catalog of tasks]]
 
 **Tutorials** 
 - [Under construction]
