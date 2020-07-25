@@ -1,6 +1,7 @@
 **Getting started**
 - [Under construction]
 * [[What is Aerostack]]
+* [[Install Aerostack]]
 * [[List of Distributions]]
 * [[License]]
 
