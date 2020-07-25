@@ -11,9 +11,9 @@
 * [[Memory of Beliefs]]
 
 **Components**
-- [Under construction]
 * [[Catalog of Tasks]]
 * [[Catalog of Behaviors]]
+* [[Common ROS Topics]]
 
 **Tutorials** 
 - [Under construction]
