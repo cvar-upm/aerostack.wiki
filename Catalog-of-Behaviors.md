@@ -30,7 +30,6 @@ You can consult the following link to know how to add your own behaviors:
 | PID_MOTION_CONTROL|QUADROTOR_PID_MOTION_CONTROL|[Pestana et al., 2014]|
 | THRUST_CONTROL|QUADROTOR_PID_THRUST_CONTROL||
 | GENERATE_PATH|GENERATE_PATH_WITH_OCCUPANCY_GRID|[Marder-Eppstein et al. 2010] [Navigation stack](https://github.com/ros-planning/navigation)|
-| GENERATE_PATH|GENERATE_PATH_WITH_GEOMETRY_MAP|[Sanchez-Lopez, et al., 2017]|
 | CLEAR_OCCUPANCY_GRID|CLEAR_OCCUPANCY_GRID||
 | SAVE_OCCUPANCY_GRID|SAVE_OCCUPANCY_GRID|[Kohlbrecher et al. 2011] [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam)|
 | PAY_ATTENTION_TO_QR_CODES|PAY_ATTENTION_TO_QR_CODES||
@@ -47,8 +46,7 @@ You can consult the following link to know how to add your own behaviors:
 - Lynen, S., Achtelik, M. W., Weiss, S., Chli, M., & Siegwart, R. (2013, November). A robust and modular multi-sensor fusion approach applied to mav navigation. In 2013 IEEE/RSJ international conference on intelligent robots and systems (pp. 3923-3929). IEEE.
 
 - Marder-Eppstein, E., Berger, E., Foote, T., Gerkey, B., & Konolige, K. (2010, May). The office marathon: Robust navigation in an indoor office environment. In 2010 IEEE international conference on robotics and automation (pp. 300-307). IEEE.
-- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. F. Mondragon, P. Campoy. A General Purpose Configurable Controller for Indoors and Outdoors GPS-Denied Navigation for Multirotor Unmanned Aerial Vehicles. Journal of Intelligent and Robotic Systems. Jan. 2014. Vol 73, Issue 1-4, pp. 387-400. Springer Netherlands. Print ISSN: 0921-0296. Online ISSN: 1573-0409. DOI: 10.1007/s10846-013-9953-0
 
-- Sanchez-Lopez, J. L., Pestana, J., & Campoy, P. (2017). A robust real-time path planner for the collision-free navigation of multirotor aerial robots in dynamic environments. In 2017 International Conference on Unmanned Aircraft Systems (ICUAS) (pp. 316-325). IEEE.
+- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. F. Mondragon, P. Campoy. A General Purpose Configurable Controller for Indoors and Outdoors GPS-Denied Navigation for Multirotor Unmanned Aerial Vehicles. Journal of Intelligent and Robotic Systems. Jan. 2014. Vol 73, Issue 1-4, pp. 387-400. Springer Netherlands. Print ISSN: 0921-0296. Online ISSN: 1573-0409. DOI: 10.1007/s10846-013-9953-0
 
 - S. Kohlbrecher, J. Meyer, O. von Stryk, U. Klingauf (2011). A Flexible and Scalable SLAM System with Full 3D Motion Estimation. Proc. IEEE International Symposium on Safety, Security and Rescue Robotics (SSRR).IEEE
