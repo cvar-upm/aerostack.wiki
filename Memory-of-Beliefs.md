@@ -36,10 +36,10 @@ In this belief expression, X, Y, and Z are variables that store the coordinates 
 
 # Belief memory viewer
 
-This window shows the content of the memory of beliefs. It also offers the option of modifying the existing beliefs.
-
-To launch the execution viewer the command is:
+The content of the memory of beliefs can be visualized with the help of the belief memory viewer. To launch the execution viewer the command is:
 
      $ roslaunch belief_memory_viewer belief_memory_viewer.launch --wait robot_namespace:=drone$NUMID_DRONE drone_id:=$NUMID_DRONE
+
+The next image shows an example of how the belief memory is presented by the viewer.
 
 [[Files/BeliefMemoryViewer.png]]
