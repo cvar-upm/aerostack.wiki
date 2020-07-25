@@ -1,111 +1,66 @@
-The operator can specify the tasks of a mission using Python language (based on Python 2) using certain predefined functions for mission plan execution. To be used by Aerostack, the specification must follow certain conventions that are explained below.
+It is possible to specify a robot mission in Aerostack using Python language using certain predefined functions. The specification must follow certain conventions that are explained below.
 
-### 1. Simple example
+### Simple example
 
-The simplest mission one can do with the robot (taking off and landing) is the following:
-
-```python
-import executive_engine_api as api
-
-def runMission():
-  api.executeBehavior('TAKE_OFF')
-  api.executeBehavior('LAND')
-```
-
-The function `runMission()` is a special function that will get executed when the mission is started. As you can see, for this example it is necessary to import the `executive_engine_api` package in order to use its `executeBehavior()` function. This function executes any behavior and waits for it to complete. It returns a string with the termination status. The available behaviors can be found here:
-
-- [[Catalog of behaviors]]
-
-### 2. Recurrent behaviors
-
-Recurrent behaviors don't terminate until they are inhibited, so they mustn't be executed with the function `executeBehavior()`, or they will block the program with and endless loop. In order to activate a behavior without waiting for its termination, the function `activateBehavior()` is provided. To deactivate a recurrent behavior, use the function `deactivateBehavior()`. When a behavior needs to be deactivated, you should set the Unique identifier (uid) as the parameter of the function. The UID is given when a behavior is activated by using the ```activateBehavior()``` function.
+A mission that simply takes off and lands the robot is specified as follows: 
 
 ```python
-import executive_engine_api as api
+import mission_execution_control as mxc
 
-def runMission():
-  ack, uid = api.activateBehavior('SELF_LOCALIZE_BY_ODOMETRY')
+def mission():
+  mxc.executeTask('TAKE_OFF')
+  mxc.executeTask('LAND')
 
-  api.executeBehavior('TAKE_OFF')
-  api.executeBehavior('LAND')
-
-  api.deactivateBehavior(uid)
 ```
 
-### 3. Accessing the belief memory
+The function `mission()` is a special function that is executed when the mission is started. As you can see, for this example it is necessary to import the `mission_execution_control` package in order to use the `executeTask()` function. This function executes any task and waits for it to complete. It returns a string with the termination status. The available tasks performed by behaviors can be found here:
+
+- [[Catalog of tasks]]
+
+### Recurrent tasks
+
+Recurrent tasks don't terminate until they are stopped, so they mustn't be executed with the function `executeTask()`, or they will block the program with and endless loop. In order to activate a task without waiting for its termination, the function `startTask()` is provided. To deactivate a recurrent task, use the function `stopTask()`. Example:
+
+```python
+import mission_execution_control as mxc
+def mission():
+  mxc.executeTask('TAKE_OFF')
+
+  mxc.startTask('PAY_ATTENTION_TO_QR_CODES')
+
+  mxc.executeTask('FOLLOW_PATH', path = [ [0, 2, 1], [2, 2, 1] ])
+
+  mxc.executeTask('ROTATE', relative_angle = 270)
+	
+  mxc.executeTask('FOLLOW_PATH', path = [ [3, 3, 1], [3, 0, 1] ])
+
+  mxc.stopTask('PAY_ATTENTION_TO_QR_CODES')
+
+  mxc.executeTask('LAND')
+```
+
+### Accessing the belief memory
 
 In order to add and remove beliefs from the belief memory the functions `addBelief()` and `removeBelief()` are provided.
-To consult the belief memory, two functions are provided: `queryBelief()` and `trueBelief()`. The latter simply returns true or false, while the first returns a boolean and a dictionary with the variables unified if it was successful.
+To consult the belief memory, two functions are provided: `queryBelief()` and `trueBelief()`. The latter simply returns true or false, while the first returns a boolean and a dictionary with the variables unified if it was successful. Example:
 
 ```python
-import executive_engine_api as api
+import mission_execution_control as mxc
 
-def runMission():
-  api.addBelief('my_belief(something, something_else)')
-  api.addBelief('my_other_belief(something)')
+def mission():
+  mxc.addBelief('color(9, red)')
 
-  result = api.trueBelief('my_belief(?X, ?Y)') # This will return true
+  mxc.addBelief('empty(9)’)
 
-  success, unification = api.queryBelief('my_belief(?X, ?), my_other_belief(?X)')
+  result = mxc.trueBelief('color(?X, ?Y)') # This will return true
+
+  success, unification = mxc.queryBelief('color(?X, ?), empty(?X)')
+
   if success: # Always check if query was successful before trying to access the unification variables
     my_string = unification['X']
 
-    api.removeBelief('my_belief(%s, something_else)' % my_string)
-    api.removeBelief('my_other_belief(%s)' % my_string)
+    mxc.removeBelief('color(%s, red)' % my_string)
 
-```
-
-
-### 4. Complete example
-
-This example is a complete specification of a mission in Python language.
-
-```python
-import executive_engine_api as api
-import random
-
-def runMission():
-  ack, uid = api.activateBehavior('SELF_LOCALIZE_BY_ODOMETRY')
-  api.executeBehavior('TAKE_OFF')
-
-  # Memorize starting point
-  success, unification = api.queryBelief('position(self, (?X, ?Y, ?Z))')
-  if success:
-    startingPoint = [unification['X'], unification['Y'], unification['Z']]
-  else:
-    startingPoint = [0, 0, 0.7]
-
-  api.inhibitBehavior(uid)
-
-  ack, uid = api.activateBehavior('SELF_LOCALIZE_BY_VISUAL_MARKERS')
-  objectFound = False
-  # Start searching for object
-  while not objectFound:
-    nextPoint = [10*random.random(), 10*random.random(), 0.7]
-    api.executeBehavior('GO_TO_POINT', coordinates=nextPoint)
-    objectFound = api.trueBelief('position(object_1, ?)')
-
-  success, unification = api.queryBelief('position(object_1, (?X, ?Y, ?Z))')
-  if success:
-    objectPosition = [unification['X'], unification['Y'], unification['Z']]
-
-    # Set target position to 1m above object
-    targetPosition = objectPosition
-    targetPosition[2] += 1
-
-    api.executeBehavior('GO_TO_POINT', coordinates=targetPosition)
-
-    # Set object status to picked up
-    api.addBelief('picked_up(object_1)')
-
-    # Retrieve object
-    api.executeBehavior('GO_TO_POINT', coordinates=startingPoint)
-
-    # Drop object
-    api.removeBelief('picked_up(object_1)')
-
-  api.deactivateBehavior(uid)
-
-  api.executeBehavior('LAND')
+    mxc.removeBelief('empty(%s)' % my_string)
 
 ```
