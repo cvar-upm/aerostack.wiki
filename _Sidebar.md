@@ -16,6 +16,7 @@
 
 **Tutorials** 
 - [Under construction]
+* [[Program new behaviors]]
 * [[Add New Hardware]]
 * [[Setup Communications]]
 
