@@ -1,197 +1,54 @@
-This catalog shows the available behaviors provided by Aerostack. They are presented according to different categories: 
-
-- [Basic motion behaviors:](#basic-motion-behaviors)
-  * [TAKE_OFF](#behavior-take_off)
-  * [LAND](#behavior-land)   
-  * [WAIT](#behavior-wait)  
-- [Behaviors using motion controllers:](#behaviors-using-motion-controllers)
-  * [KEEP_HOVERING_WITH_PID_CONTROL](#behavior-keep_hovering_with_pid_control)
-  * [KEEP_MOVING_WITH_PID_CONTROL](#behavior-keep_moving_with_pid_control)
-  * [ROTATE_WITH_PID_CONTROL](#behavior-rotate_with_pid_control)
-  * [FOLLOW_PATH_WITH_PID_CONTROL](#behavior-follow_path_with_pid_control)
-- [Navigation behaviors:](#navigation-behaviors)
-  * [GENERATE_PATH_WITH_OCCUPANCY_GRID](#behavior-generate_path_with_occupancy_grid)
-  * [GO_TO_POINT_WITH_OCCUPANCY_GRID](#behavior-go_to_point_with_occupancy_grid)
-- [Behaviors for attention control:](#behaviors-for-attention-control)
-  * [PAY_ATTENTION_TO_QR_CODE](#behavior-pay_attention_to_qr_code)
-  * [PAY_ATTENTION_TO_ROBOT_MESSAGES](#behavior-pay_attention_to_robot_messages)
-- [Behaviors for self localization:](#behaviors-for-self-localization)
-  * [SELF_LOCALIZE_BY_ODOMETRY](#behavior-self_localize_by_odometry)
-  * [SELF_LOCALIZE_AND_MAP_WITH_LIDAR](#behavior-self_localize_and_map_with_lidar)
-- [Behaviors for communication:](#behaviors-for-communication)
-  * [INFORM_OPERATOR](#behavior-inform_operator)
-  * [INFORM_ROBOTS](#behavior-inform_robots)
-  * [REQUEST_OPERATOR_ASSISTANCE](#behavior-request_operator_assistance)
-
-It is important to note that there are two types of behaviors: 
-
-- **Goal-based behaviors**. These behaviors are defined to reach a final state (attain a goal). For example, the behavior TAKE_OFF ends when the drone has reached a certain height. 
-
-- **Recurrent behaviors**. These behaviors perform an activity recurrently or maintain a desired state (for example, the behavior PAY_ATTENTION_TO_QR_CODE).
+This catalog shows the available behaviors provided by Aerostack. Behaviors use algorithms for autonomous robots that are currently integrated as specialized software components in the public version of Aerostack. The corresponding link and/or bibliographic reference to their authors is explicitly indicated for some components. 
 
 You can consult the following link to know how to add your own behaviors:
 
 - [[Program new behaviors]]
 
-# **Basic motion behaviors**
+# Behavior catalog
 
-## Behavior `TAKE_OFF`
-
-**Description:** The robot takes off vertically from a static surface. This behavior ends when the robot reaches a default altitude.
-
-**Type:** Goal-based behavior.
-
-## Behavior `LAND`
-
-**Description:** The robot lands vertically in the current position. This behavior assumes that the ground is static.
-
-**Type:** Goal-based behavior.
-
-## Behavior `WAIT`
-
-**Description:** The robot waits until a certain condition is satisfied (e.g., duration). 
-
-**Type:** Goal-based behavior.
-
-| Arguments    |   Format  |  Example |  
+| Task   |   Behavior  |   Reference |
 | :-----------| :---------| :--------|
-| duration| number(seconds) | duration: 30 |			
+| TAKE_OFF|TAKE_OFF| |
+| LAND|LAND| |
+| WAIT|WAIT| |
+| SELF_LOCALIZE|SELF_LOCALIZE_WITH_GROUND_TRUTH||
+| SELF_LOCALIZE|SELF_LOCALIZE_WITH_EKF_SENSOR_FUSION|[Lynen et al. 2013] [ETHZ MSF](https://github.com/ethz-asl/ethzasl_msf)|
+| ESTIMATE_POSITION|ESTIMATE_POSITION_WITH_SENSOR||
+| ESTIMATE_POSITION|ESTIMATE_POSITION_WITH_LINEAR_SPEED||
+| HOVER| HOVER_WITH_MPC_CONTROL|
+| HOVER| KEEP_HOVERING_WITH_PID_CONTROL|
+| HOVER| HOVER_WITH_FLIGHT_ACTION_CONTROL||
+| MOVE_VERTICAL|MOVE_VERTICAL_WITH_PLATFORM_CONTROL||
+| MOVE_AT_SPEED|KEEP_MOVING_WITH_PID_CONTROL||
+| MOVE_AT_SPEED|MOVE_AT_SPEED_WITH_PLATFORM_CONTROL||
+| ROTATE|ROTATE_WITH_MPC_CONTROL||
+| ROTATE|ROTATE_WITH_PID_CONTROL||
+| ROTATE|ROTATE_WITH_PLATFORM_CONTROL||
+| FOLLOW_PATH|FOLLOW_PATH||
+| FOLLOW_PATH|FOLLOW_PATH_WITH_PID_CONTROL||
+| MPC_MOTION_CONTROL|QUADROTOR_MPC_MOTION_CONTROL|[Kamel et al. 2017] [ETHZ MPC](https://github.com/ethz-asl/mav_control_rw)| 
+| PID_MOTION_CONTROL|QUADROTOR_PID_MOTION_CONTROL|[Pestana et al., 2014]|
+| THRUST_CONTROL|QUADROTOR_PID_THRUST_CONTROL||
+| GENERATE_PATH|GENERATE_PATH_WITH_OCCUPANCY_GRID|[Marder-Eppstein et al. 2010] [Navigation stack](https://github.com/ros-planning/navigation)|
+| GENERATE_PATH|GENERATE_PATH_WITH_GEOMETRY_MAP|[Sanchez-Lopez, et al., 2017]|
+| CLEAR_OCCUPANCY_GRID|CLEAR_OCCUPANCY_GRID||
+| SAVE_OCCUPANCY_GRID|SAVE_OCCUPANCY_GRID|[Kohlbrecher et al. 2011] [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam)|
+| PAY_ATTENTION_TO_QR_CODES|PAY_ATTENTION_TO_QR_CODES||
+| PAY_ATTENTION_TO_ROBOT_MESSAGES|PAY_ATTENTION_TO_ROBOT_MESSAGES||
+| INFORM_ROBOTS|INFORM_ROBOTS||
+| INFORM_OPERATOR|INFORM_OPERATOR||
+| REQUEST_OPERATOR_ASSISTANCE|REQUEST_OPERATOR_ASSISTANCE||
 
 
-# **Behaviors using motion controllers**
+# References
 
-## Behavior `KEEP_HOVERING_WITH_PID_CONTROL`
+- Kamel, M., Stastny, T., Alexis, K., & Siegwart, R. (2017). Model predictive control for trajectory tracking of unmanned aerial vehicles using robot operating system. In Robot operating system (ROS) (pp. 3-39). Springer, Cham.
 
-**Description:** The robot keeps hovering. Hovering is a maneuver in which the robot is maintained in nearly motionless flight over a reference point at a constant altitude and on a constant heading. This behavior does not avoid moving obstacles. 
+- Lynen, S., Achtelik, M. W., Weiss, S., Chli, M., & Siegwart, R. (2013, November). A robust and modular multi-sensor fusion approach applied to mav navigation. In 2013 IEEE/RSJ international conference on intelligent robots and systems (pp. 3923-3929). IEEE.
 
-**Type:** Recurrent behavior.
+- Marder-Eppstein, E., Berger, E., Foote, T., Gerkey, B., & Konolige, K. (2010, May). The office marathon: Robust navigation in an indoor office environment. In 2010 IEEE international conference on robotics and automation (pp. 300-307). IEEE.
+- J. Pestana, I. Mellado-Bataller, C. Fu, J. L. Sanchez-Lopez, I. F. Mondragon, P. Campoy. A General Purpose Configurable Controller for Indoors and Outdoors GPS-Denied Navigation for Multirotor Unmanned Aerial Vehicles. Journal of Intelligent and Robotic Systems. Jan. 2014. Vol 73, Issue 1-4, pp. 387-400. Springer Netherlands. Print ISSN: 0921-0296. Online ISSN: 1573-0409. DOI: 10.1007/s10846-013-9953-0
 
-## Behavior `KEEP_MOVING_WITH_PID_CONTROL`
+- Sanchez-Lopez, J. L., Pestana, J., & Campoy, P. (2017). A robust real-time path planner for the collision-free navigation of multirotor aerial robots in dynamic environments. In 2017 International Conference on Unmanned Aircraft Systems (ICUAS) (pp. 316-325). IEEE.
 
-**Description:** The robot keeps moving at a constant speed in some direction (forward, backward, left,right). If the speed value is not given a default value is considered. This behavior does not avoid obstacles. 
-
-**Type:** Recurrent behavior.
-
-| Arguments    |   Format  |  Example |  
-| :-----------| :---------| :--------|
-| direction |{FORWARD, BACKWARD, LEFT, RIGHT}|direction: FORWARD |			
-| speed |number (m/sec)|speed: 12|
-
-## Behavior `ROTATE_WITH_PID_CONTROL`
-
-**Description:** The robot rotates left or right a certain number of degrees (angle) on the vertical axis (yaw). The number of degrees can be expressed as an absolute value (argument “angle”) or relative to the robot (argument “relative_angle”).
-
-**Type:** Goal-based behavior.
-
-| Arguments    |   Format  |  Example |  
-| :-----------| :---------| :--------|			
-| angle |number (degrees)|angle: 90|
-| relative_angle |number (degrees)|relative_angle: 90|
-
-## Behavior `FOLLOW_PATH_WITH_PID_CONTROL`
-
-**Description:** The robot tries to follow a path that is defined as a sequence of points. The robot assumes that there are not moving or unknown obstacles.
-
-**Type:** Goal-based behavior. 	
-
-| Arguments    |   Format  |  Example |  
-| :-----------| :---------| :--------|
-| path: |sequence of 3D points (x,y,z) in meters| path: [ [1.1,1.1,0.7], [2.2,2.2,0.7], [3.3,3.3,2.5] ]|
-
-
-# **Navigation behaviors**
-
-## Behavior `GENERATE_PATH_WITH_OCCUPANCY_GRID`
-
-**Description:** This behavior generates a path free of obstacles between the current position of the robot and the given destination. This behavior uses a representation of the environment as an occupancy grid. The result of this task is stored in the belief memory in the predicates: object(X, path) and path(X, Y), where Y is a list of 3D points. For example: object(32, path), path(32, ((1.1,1.1,0.7), (2.2,2.2,0.7), (3.3,3.3,0.7))). Note that the height value of each point (z value) is a constant value because the path is planned on a horizontal surface.
-
-**Type:** Goal-based behavior.
-
-| Arguments    |   Format  |  Example |  
-| :-----------| :---------| :--------|
-| destination | Tuple of 3 numbers x, y, z (meters)| destination: [3.3,3.3,3.3]|
-
-
-**Note:** This behavior is especially useful when used in companion with the Behavior SELF_LOCALIZE_AND_MAP_WITH_LIDAR
-
-
-## Behavior `GO_TO_POINT_WITH_OCCUPANCY_GRID`
-
-**Description:** The robot goes to a destination point avoiding obstacles. The point can be expressed in absolute coordinates (argument “coordinates”) or coordinates relative to the robot (argument “relative coordinates”). To reach the target point, the robot vertically changes the altitude to be at the same altitude as the target point and, then, follows a two-dimensional (2D) movement in the horizontal plane avoiding existing obstacles. During the movement, the robot can dynamically change the planned path if a new obstacle (e.g., another robot) is detected.
-
-**Type:** Goal-based behavior.
-
-| Arguments    |   Format  |  Example |  
-| :-----------| :---------| :--------|
-| coordinates |Tuple of 3 numbers x, y, z (meters)|coordinates: [1.23, 2, 0.5]|	
-| relative_coordinates |Tuple of 3 numbers x, y, z (meters)|relative_coordinates: [1.23, 2, 0.5]|
- 
-
-# **Behaviors for attention control**
-
-## Behavior `PAY_ATTENTION_TO_QR_CODE`
-
-**Description:** The robot pays attention to QR codes. Each recognized code is stored as a belief with the following format: object(X, qr_code), code(X, Y), visible(X) where X is the object identifier (generated automatically) and Y is the recognized QR code (string). The predicate visible(X) is deleted when the QR code is not observed. We assume that the objects with QR codes are static (they don't move in the environment). We assume that there are not different objects with the same QR code.
-
-**Type:** Recurrent behavior.
-
-## Behavior `PAY_ATTENTION_TO_ROBOT_MESSAGES`
-
-**Description**: This behavior pays attention to messages sent by other robots. When the name of the message's receiver is the name of the own robot, the message is added to the belief memory. Each message must be written as a logic predicate according to the format of the belief memory.
-
-**Type:** Recurrent behavior
-
-# **Behaviors for self localization**
-
-## Behavior `SELF_LOCALIZE_BY_ODOMETRY`
-
-**Description:** The robot self localizes using odometry. To obtain good trajectories with visual odometry it is necessary to fly in a controlled environment (e.g., good illumination without reflections and a non visually uniform ground). 
-
-**Type:** Recurrent behavior.
-
-## Behavior `SELF_LOCALIZE_AND_MAP_WITH_LIDAR`
-
-**Description:** The robot self localizes and maps the environment using lidar. The resulting map is represented with an occupancy grid. 
-
-**Type:** Recurrent behavior.
-
-# **Behaviors for communication**
-
-## Behavior `INFORM_OPERATOR`
-
-**Description:** This behavior presents through a pop-up window a text message that the robot sends to the operator.
-
-[[Files/MessageToOperator.png]]
-
-**Type:** Goal-based behavior.
-
-| Name    |   Format  |  Example |  
-| :-----------| :---------| :--------|
-| message |String with the message to show|message: "Sensors detect a low level of light intensity in the environment where the aerial robot is flying."|	
-
-
-## Behavior `INFORM_ROBOTS`
-
-**Description:** This behavior sends a text message to another robot. The other robot must have activated the behavior PAY_ATTENTION_TO_ROBOT_MESSAGES. The text message must be a logic predicate according to the format of the belief memory.
-
-**Type:** Goal-based behavior.
-
-| Arguments    |   Format  |  Example | 
-| :-----------| :---------| :--------|
-| source |String with the name of the sender | source: "drone1"|
-| destination |String with the name of the receiver| destination: "drone2"|
-| text | String with the text of the message as a logic predicate | text: "found(item07)"|
-
-## Behavior `REQUEST_OPERATOR_ASSISTANCE`
-
-**Description:** This behavior shows a pop-up window with a question for the operator and several options to be selected as the answer. The robot will save the selected answer in its belief memory.
-
-[[Files/OperatorAssistanceRequest.png]]
-
-**Type:** Goal-based behavior.
-
-| Name    |   Format  |  Example |  
-| :-----------| :---------| :--------|
-| question |String with the question for the operator | question: "What is the level of light intensity in the environment where the aerial robot is flying?"|
-| belief_predicate_name |String with the name of the predicate to be saved in the belief memory| belief_predicate_name: "light_intensity"|
-| options | Array of strings with the possible answers to the question| options: ["Too low","Adequate","Too high"]|
+- S. Kohlbrecher, J. Meyer, O. von Stryk, U. Klingauf (2011). A Flexible and Scalable SLAM System with Full 3D Motion Estimation. Proc. IEEE International Symposium on Safety, Security and Rescue Robotics (SSRR).IEEE
