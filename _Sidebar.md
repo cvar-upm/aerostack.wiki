@@ -8,10 +8,11 @@
 **Tools**
 - [Under construction]
 * [[Python API]]
+* [[Memory of Beliefs]]
 
 **Components**
 - [Under construction]
-* [[Catalog of tasks]]
+* [[Catalog of Tasks]]
 
 **Tutorials** 
 - [Under construction]
