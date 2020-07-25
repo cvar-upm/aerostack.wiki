@@ -13,6 +13,7 @@
 **Components**
 - [Under construction]
 * [[Catalog of Tasks]]
+* [[Catalog of Behaviors]]
 
 **Tutorials** 
 - [Under construction]
