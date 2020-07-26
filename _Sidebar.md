@@ -12,12 +12,12 @@
 
 **Components**
 * [[Catalog of Behaviors]]
-* [[Behavior methods]]
+* [[Behavior Methods]]
 * [[Common ROS Topics]]
 
 **Tutorials** 
 - [Under construction]
-* [[Program new behaviors]]
+* [[Program New Behaviors]]
 * [[Add New Hardware]]
 * [[Setup Communications]]
 
