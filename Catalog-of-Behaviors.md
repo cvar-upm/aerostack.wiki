@@ -144,7 +144,7 @@ It is important to note that there are two types of behaviors:
 
 # **Tasks for communication**
 
-## Behavior `INFORM_OPERATOR`
+## `INFORM_OPERATOR`
 
 **Description:** This behavior presents through a pop-up window a text message that the robot sends to the operator.
 
