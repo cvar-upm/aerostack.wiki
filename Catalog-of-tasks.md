@@ -1,4 +1,4 @@
-This catalog shows the available tasks that can be used in a mission. They are provided by robot behaviors of Aerostack. They are presented according to different categories: 
+This catalog shows the available robot behaviors of Aerostack that can be used in a mission. They are presented according to the task that they perform: 
 
 
 - [Motion tasks:](#motion-tasks)
