@@ -11,8 +11,8 @@
 * [[Memory of Beliefs]]
 
 **Components**
-* [[Catalog of Tasks]]
 * [[Catalog of Behaviors]]
+* [[Catalog of Behavior methods]]
 * [[Common ROS Topics]]
 
 **Tutorials** 
