@@ -1,4 +1,4 @@
-This catalog shows the available behaviors provided by Aerostack. Behaviors use algorithms for autonomous robots that are currently integrated as specialized software components in the public version of Aerostack. The corresponding link and/or bibliographic reference to their authors is explicitly indicated for some components. 
+This catalog shows the available behavior methods provided by Aerostack. Behaviors use algorithms for autonomous robots that are currently integrated as specialized software components in the public version of Aerostack. The corresponding link and/or bibliographic reference to their authors is explicitly indicated for some components. 
 
 You can consult the following link to know how to add your own behaviors:
 
@@ -6,7 +6,7 @@ You can consult the following link to know how to add your own behaviors:
 
 # Behavior catalog
 
-| Behavior task   |   Behavior name |   Reference |
+| Behavior task   |   Behavior method |   Reference |
 | :-----------| :---------| :--------|
 | TAKE_OFF|TAKE_OFF| |
 | LAND|LAND| |
