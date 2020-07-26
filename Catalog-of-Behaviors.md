@@ -6,7 +6,7 @@ You can consult the following link to know how to add your own behaviors:
 
 # Behavior catalog
 
-| Task   |   Behavior  |   Reference |
+| Behavior task   |   Behavior method |   Reference |
 | :-----------| :---------| :--------|
 | TAKE_OFF|TAKE_OFF| |
 | LAND|LAND| |
