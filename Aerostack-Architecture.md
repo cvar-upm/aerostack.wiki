@@ -2,9 +2,9 @@ The figure below shows the main components of the Aerostack architecture. In the
 
 - **Interfaces**. Interfaces include (1) sensor-actuator interfaces to receive data from sensors and send commands to robot actuators, and (2) interaction interfaces to communicate the robot with human operators and other robots. 
 
-- **Communication channel**. The Aerostack architecture uses a communication channel that contains shared dynamic information between processes. This channel facilitates process interoperability and helps to reuse components across different types of aerial platforms. The channel is implemented with a set of ROS topics and ROS messages.
+- **Communication channel**. The Aerostack architecture uses a common communication channel that contains shared dynamic information between processes. This channel facilitates process interoperability and helps to reuse components across different types of aerial platforms. The channel is implemented with a set of ROS topics and standard ROS messages.
 
-- **Robot behaviors**. Robot behaviors implement functional abilities such as state estimation, feature extraction, motion control, etc. A behavior management system controls the execution of multiple robot behaviors that operate in parallel, avoiding consistency conflicts.
+- **Robot behaviors**. Robot behaviors implement functional abilities such as state estimation, feature extraction, motion control, motion planning, or swarm interaction. A behavior management system controls the execution of multiple robot behaviors that operate in parallel, avoiding consistency conflicts.
 
 - **Belief memory**. A belief generation system abstracts relevant states of the world. These beliefs are stored in a memory keeping their consistency. Beliefs are used, for example, to make decisions about what is the next task to do during a mission execution. 
 
