@@ -4,7 +4,7 @@ You can consult the following link to know how to add your own behaviors:
 
 - [[Program new behaviors]]
 
-# Behavior catalog
+## Behavior methods
 
 | Behavior task   |   Behavior method |   Reference |
 | :-----------| :---------| :--------|
@@ -39,7 +39,7 @@ You can consult the following link to know how to add your own behaviors:
 | REQUEST_OPERATOR_ASSISTANCE|REQUEST_OPERATOR_ASSISTANCE||
 
 
-# References
+## References
 
 - Kamel, M., Stastny, T., Alexis, K., & Siegwart, R. (2017). Model predictive control for trajectory tracking of unmanned aerial vehicles using robot operating system. In Robot operating system (ROS) (pp. 3-39). Springer, Cham.
 
