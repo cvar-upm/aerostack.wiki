@@ -12,7 +12,7 @@
 
 **Components**
 * [[Catalog of Behaviors]]
-* [[Catalog of Behavior methods]]
+* [[Behavior methods]]
 * [[Common ROS Topics]]
 
 **Tutorials** 
