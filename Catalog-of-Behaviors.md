@@ -1,5 +1,6 @@
-This catalog shows the available robot behaviors of Aerostack that can be used in a mission. They are presented according to the task that they perform: 
+This catalog shows the available robot behaviors of Aerostack that can be used in a mission. 
 
+In general, the particular task performed by a behavior (e.g., FOLLOW_PATH) can be performed by different methods (e.g., using PID motion control or MPC motion control). This page presents the list of behaviors according to the tasks that they perform: 
 
 - [Motion tasks:](#motion-tasks)
   * [TAKE_OFF](#task-take_off)
