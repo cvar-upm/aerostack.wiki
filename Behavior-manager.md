@@ -49,4 +49,4 @@ To launch the behavior execution viewer (for example, for the robot namespace dr
 
      $ roslaunch behavior_execution_viewer behavior_execution_viewer.launch --wait robot_namespace:=drone7 drone_id:=7 catalog_path:=AEROSTACK_STACK/config/mission/behavior_catalog.yaml
 
-![BehaviorExecutionViewer.png](https://bitbucket.org/repo/gyj77jk/images/4091243785-BehaviorExecutionViewer.png)
+[[Files/BehaviorExecutionViewer.png]]
