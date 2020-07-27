@@ -74,7 +74,7 @@ When the operator clicks the right mouse button on any of the nodes, a context m
 - Delete this node: Deletes a node from the tree.
 - Modify this node: Allows to modify the characteristics of the node.
 
-[[Files/BehaviorTreeNodeOptions.png]]
+[[Files/BehaviorTreeNodeOpotions.png]]
 
 ## Arguments, belief expressions and variables
 
