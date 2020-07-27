@@ -8,6 +8,7 @@
 **Tools**
 - [Under construction]
 * [[Python API]]
+* [[Behavior Tree]]
 * [[Memory of Beliefs]]
 
 **Components**
