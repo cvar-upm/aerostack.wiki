@@ -1,14 +1,24 @@
-A behavior tree is a visual modelling language that uses a graphical notation to represent the behavior of a system. Aerostack provides a graphical editor to create a mission plan as a behavior tree. 
+A mission plan can be specified in Aerostack using behavior tree. A behavior tree is a visual modelling language that uses a graphical notation to represent the behavior of a system. Aerostack provides two different tools related to behavior trees: (1) a behavior tree editor and (2) a behavior tree interpreter.
 
-[[Files/GUIBehaviorTree.png]]
+[[Files/BehaviorTreeEditor.png]]
 
-## Node types
+# Behavior tree editor
+
+The user can specify a mission plan using the behavior tree editor. Aerostack presents graphically the behavior tree using a hierarchy browser. The operator can use this editor to create or import and change a mission plan represented as a behavior tree.
+
+To launch the behavior tree editor (for example, for the robot namespace `drone7` and the mission configuration folder $AEROSTACK_STACK/projects/my_project/configs/mission), the command is:
+
+        $ roslaunch behavior_tree_editor behavior_tree_editor.launch --wait robot_namespace:=drone7 drone_id:=7  mission_config_path:=$AEROSTACK_STACK/projects/my_project/configs/mission catalog_path:=$AEROSTACK_STACK/config/mission/behavior_catalog.yaml
+
+The editor uses standard edition mechanisms to allow users create a behavior tree by adding, modifying or deleting nodes of the tree. The editor provides guidance and assistance to users presenting valid options on menu bars and checking the presence of user errors in texts describing parameter values or belief expressions. The created behavior tree is stored in yaml file (with the name behavior_tree_mission_file.yaml).
+
+### Types of tree nodes
 
 Each behavior tree is represented with a hierarchy of executable nodes. Nodes can succeed or fail during the execution of the mission plan. When the operator creates a behavior tree, the operator gives a name to each node and associates a particular type.
 
 Leaf nodes are used to execute simple actions. The types of leaf nodes are the following:
 
-- Behavior. A behavior node specifies a particular behavior that Aerostack can execute, such as TAKE_OFF, LAND or GO_TO_POINT. To know the available list of behaviors, consult the following link: [[catalog of behaviors]]. If the behavior type is goal-based, this node succeeds when the behavior goal is accomplished. If the behavior type is recurrent, this node succeeds if the behavior is correctly initiated (or if it is correctly deactivated).
+- Task. A task node specifies a particular task that Aerostack can execute with a robot behavior, such as TAKE_OFF, LAND or FOLLOW_PATH. To know the available list of behavior tasks, consult the following link: [[catalog of behaviors]]. If the type is goal-based, this node succeeds when the goal is accomplished. If the type is recurrent, this node succeeds if the task is correctly started (or if it is correctly stopped).
 - Add belief. This node adds a belief expression to the [[memory of beliefs]]. It succeeds if the belief is correctly added, otherwise fails.
 - Remove belief. This node removes a belief expression from the [[memory of beliefs]]. It succeeds if the belief is correctly removed, otherwise fails.
 - Query. A query node corresponds to a question that is verified in the [[memory of beliefs]]. The question is formulated with a belief expression with a set of predicates that, optionally, can include variables. This node succeeds if the belief expression is true, otherwise it fails. Queries are useful to help control the mission workflow. 
@@ -23,41 +33,6 @@ Intermediate nodes of the tree establish the control regime (e.g., a sequence, a
 - Inverter. This node returns failure if the child node succeeds. Otherwise it succeeds.
 - Succeeder. This node executes its child node and, no matter what is the result of the execution, it always succeeds.
 
----
-## Launching the behavior tree editor
-
-To launch the behavior tree editor, you can execute a script file with the following content (for example, for the drone drone111 and the project `basic_behavior_tree_drone_simulator`):
-
-````
-#!/bin/bash
-
-NUMID_DRONE=111
-export AEROSTACK_PROJECT=${AEROSTACK_STACK}/projects/basic_behavior_tree_drone_simulator
-
-. ${AEROSTACK_STACK}/setup.sh
-
-gnome-terminal \
---tab --title "Executive Coordinator" --command "bash -c \"
-roslaunch behavior_coordinator_process behavior_coordinator_process.launch --wait \
-  drone_id_namespace:=drone$NUMID_DRONE \
-  behavior_catalog_path:=${AEROSTACK_PROJECT}/configs/mission/behavior_catalog.yaml \
-  drone_id:=$NUMID_DRONE \
-  my_stack_directory:=${AEROSTACK_PROJECT};
-exec bash\"" \
---tab --title "Behavior Tree Editor" --command "bash -c \"
-roslaunch behavior_tree_editor behavior_tree_editor.launch --wait \
-  robot_namespace:=drone$NUMID_DRONE \
-  drone_id:=$NUMID_DRONE \
-  my_stack_directory:=${AEROSTACK_PROJECT} \
-  mission_config_path:=${AEROSTACK_PROJECT}/configs/drone$NUMID_DRONE;
-exec bash\""  &
-````
-## Editing a behavior tree
-
-The operator can specify a mission plan using the behavior tree editor of Aerostack. Aerostack presents graphically the behavior tree using a hierarchy browser. The editor uses standard edition mechanisms to allow users create a behavior tree by adding, modifying or deleting nodes of the tree. The editor provides guidance and assistance to users presenting valid options on menu bars and checking the presence of user errors in texts describing parameter values or belief expressions. The created behavior tree is stored in yaml file (with the name behavior_tree_mission_file.yaml).
-
-[[Files/BehaviorTreeEditor.png]]
-
 The editor window has a set of buttons at the bottom with the following functionality:
 
 - New: Creates the root node of a new behavior tree with a name given by the user.
@@ -69,43 +44,53 @@ The editor window has a set of buttons at the bottom with the following function
 
 When the operator clicks the right mouse button on any of the nodes, a context menu is displayed showing a list of possible actions:
 
-- Add child: Adds a new child node.
-- Add sibling: Adds a new sibling node.
-- Delete this node: Deletes a node from the tree.
-- Modify this node: Allows to modify the characteristics of the node.
+- Copy tree: Copy a behavior tree
+- Cut tree: Cuts a behavior tree
+- Add sibling: Add a new sibling node.
+- Delete this node: Delete a node from the tree.
+- Modify this node: Edit the characteristics of the node.
 
-[[Files/BehaviorTreeNodeOpotions.png]]
+[[Files/BehaviorTreeNodeOptions.png]]
 
-## Arguments, belief expressions and variables
+## Belief expressions and variables
 
-When the user creates a node corresponding to a behavior, the user can write specific arguments. For example, if the user creates a node corresponding to the behavior GO_TO_POINT, the user can write the arguments in the corresponding box of the window as follows: 
+When the user creates a node corresponding to a behavior task, the user can write specific parameters. For example, if the user creates a node corresponding to the task GENERATE_PATH, the user can write the parameters in the corresponding box of the window as follows: 
 
 ```
-coordinates: [5, 4.2, 0.7]
+destination: [7.5, 8.5, 3.5]
 ```
 
 Behavior trees in Aerostack can use variables to communicate information between leaf nodes. For example, the user can create a query node called "Identify current position" with the belief expression: 
 
 ```
-position(self,(?X,?Y,?Z))
+self(?R), position(?R,(?X,?Y,?Z))
 ```
 
-In this expression, X, Y, and Z are preceded by a question mark (?) to represent that they are variables. When this node is executed, the expression matches the corresponding predicate in the belief memory. For example, if the belief memory has the predicate `position(self, (3.3, 8.7, 0.6))`, the variables get the values X = 3.3, Y = 8.7, Z = 0.6.
+In this expression, R, X, Y, and Z are preceded by a question mark (?) to represent that they are variables. When this node is executed, the expression matches the corresponding predicates in the belief memory. For example, if the belief memory has the predicates `self(1), position(1, (3.3, 8.7, 0.6))`, the variables get the values R = 1, X = 3.3, Y = 8.7, Z = 0.6.
 
-The values of these variables can be used by other nodes of the mission plan. For instance, there may be an operation node in another place of the same mission plan that uses the behavior GO_TO_POINT with the following argument: 
+The values of these variables can be used by other nodes of the mission plan. For instance, there may be an operation node in another place of the same mission plan that uses the behavior GENERATE_PATH with the following argument: 
 
 ```
-coordinates: [+X, +Y, +Z]
+destination: [+X, +Y, +Z]
 ```
 
 The sign plus (+) as a prefix of the variable name indicates that the variable will be substituted during the execution by the value that the variable has in this moment. Considering the previous example, this means that the robot will requested to go to a destination with the coordinates (3.3, 8.7, 0.6).
 
-The GUI shows a specific window box (below the behavior tree) with the list of variables used by the behavior tree and the values. 
 
-[[Files/BehaviorTreeVariables.png]]
+# Behavior tree interpreter
 
-## Complete example
+The goal of the behavior tree interpreter is to execute a mission formulated as a behavior tree. 
 
-Here's an example of a complex mission with different types of intermediate nodes.
+To launch the behavior tree interpreter (for example, for the robot namespace `drone7` and the mission configuration folder $AEROSTACK_STACK/projects/my_project/configs/mission), the command is:
 
-[[Files/GUIComplexBTExample.png]]
+    $ roslaunch behavior_tree_interpreter behavior_tree_interpreter.launch --wait robot_namespace:=drone7 drone_id:=7 mission_configuration_folder:=$AEROSTACK_STACK/projects/my_project/configs/mission catalog_path:=$AEROSTACK_STACK/config/mission/behavior_catalog.yaml
+
+The interpreter loads a behavior tree from a yaml file and presents it graphically using a hierarchy browser. 
+
+[[Files/BehaviorTreeInterpreter.png]]
+
+When the user press the button 'start mission', the interpreter starts executing the behavior tree and shows graphically the dynamic evolution of the execution. The interpreter can show in an additional window the values of variables used by the behavior tree. 
+
+The interpreter also facilitates preemptive interaction between the user and the robot. Users can interrupt the mission at any point and they can continue the execution in another node of the behavior tree or can teleoperate the drone manually.
+
+[[Files/BehaviorTreeInterpreterRunning.png]]
