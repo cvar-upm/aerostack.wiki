@@ -14,6 +14,7 @@
 **Components**
 * [[Catalog of Behaviors]]
 * [[Behavior Methods]]
+* [[Behavior Manager]]
 * [[Common ROS Topics]]
 
 **Tutorials** 
