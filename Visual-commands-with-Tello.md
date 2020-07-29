@@ -1,6 +1,4 @@
-##  Behavior tree Tello
-
-Perform the following steps:
+This project allows the user to create a mission with QR codes (qr_codes/ folder). These QR codes execute some behaviors for a basic mission.
 
 - Connect your computer with Tello drone via WIFI.
 
@@ -10,11 +8,15 @@ Perform the following steps:
 
 - Change directory to this project:
 
-        $ cd $AEROSTACK_STACK/projects/behavior_tree_tello
+        $ cd $AEROSTACK_STACK/projects/visual_commands_tello
 
 - Execute the script that launches the Aerostack components for this project:
  
         $ ./main_launcher.sh
+
+- Execute the following command to run the mission:
+
+        $ rosservice call /drone0/python_based_mission_interpreter_process/start      
 
 - To stop the processes execute the following script:
 
@@ -26,4 +28,4 @@ Perform the following steps:
 
 ## Video demo:
 
-[ ![Behavior tree Tello Mission](https://i.ibb.co/q1yFWcr/behavior-tree-tello.png)](https://streamable.com/q2d0k0)
+[ ![Basic Tello Mission](https://i.ibb.co/DY1TdHz/image.png)](https://streamable.com/dgm7r7)
