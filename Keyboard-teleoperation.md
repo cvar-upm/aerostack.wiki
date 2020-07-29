@@ -6,8 +6,8 @@ To launch the keyboard teleoperation viewer (for example, for the robot namespac
 
 This interface is presented in a window terminal and admits three different control modes: ground speed, pose and attitude. These modes can be selected by pressing respectively the keys 1, 2 or 3. The meaning of the pressed keys change according to the control mode as it is described by each screen as it is presented below:
 
-[[KeyboardTeleoperationSpeed]]
+[[Files/KeyboardTeleoperationSpeed.png]]
 
-[[KeyboardTeleoperationPose]]
+[[Files/KeyboardTeleoperationPose.png]]
 
-[[KeyboardTeleoperationAttitude]]
+[[Files/KeyboardTeleoperationAttitude.png]]
