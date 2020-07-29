@@ -1,14 +1,48 @@
-Here you can find a list of example projects that show how to use Aerostack for different missions. To install a particular project, please follow the instructions described in the following page using the name of the desired project:
+Here you can find a list of example projects that show how to use Aerostack for different aerial platforms and missions. To install a particular project, please follow the instructions described in the following page using the name of the desired project:
 
 - [[Install Aerostack]]
 
-| Project name    |  Aerial platform | Link 
-| :-----------| :---------| :---------| 
-| teleoperation_drone_simulator| Drone-simulator | [[Teleoperation with "Drone simulator"]]| 
-| basic_mission_drone_simulator| Drone-simulator | [[Basic mission with "Drone simulator"]] |
-| basic_behavior_tree_drone_simulator| Drone-simulator |[[Behavior tree mission with "Drone simulator"]]|
-| teleoperation_rotors_simulator| Rotors simulator |[[Teleoperation with Rotors simulator]]| 
-| basic_mission_rotors_simulator| Rotors simulator |[[Basic mission with Rotors simulator]] |
-| basic_lidar_rotors_simulator| Rotors simulator | [[Basic use of lidar with Rotors simulator]]|
-| warehouse_rotors_simulator| Rotors simulator |[[Warehouse inventory with Rotors simulator]]| 
-| bridge_inspection_rotors_simulator| Rotors simulator |[[Bridge inspection with Rotors simulator]]| 
+To create or modify a project, please follow the instructions described in the following page:
+
+- [Edit modules of an Aerostack project](https://bitbucket.org/visionaerialrobotics/aerostack/wiki/Aerostack%204%20-%20Create%20Aerostack%20Project)
+
+# Projects using Ryze DJI Tello
+
+There are two Aerostack projects using the aerial platform Ryze DJI Tello. This inexpensive platform is useful, for example, for basic indoor missions and education purposes.
+
+| Project name    | Link |
+| :-----------| :---------| 
+| visual_commands_tello| [[Aerostack 4 - Visual commands with Tello]]|
+| behavior_tree_tello| [[Aerostack 4 - Behavior tree mission with Tello]]|
+
+[[Files/Tello.png]]
+
+
+# Projects using Gazebo simulator
+
+Here you can find several Aerostack projects using Gazebo simulator and the simulated aerial platform Hummingbird. On the one hand, there are basic projects that illustrate how to use Aerostack with Gazebo (e.g., a basic mission written in Python). On the other hand, there are other more complex missions using for example behavior trees, lidar sensor, or multiple drones.
+
+[[Files/HummingbirdGazebo.png]]
+
+| Project name    | Link |
+| :-----------| :---------| 
+| teleoperation_gazebo| [[Aerostack 4 - Teleoperation with Gazebo simulator]]| 
+| basic_mission_gazebo| [[Aerostack 4 - Basic mission with Gazebo simulator]]|
+| fast_drone_gazebo| [[Aerostack 4 - Fast drone with Gazebo simulator]]|
+| airplane_inspection_gazebo| [[Aerostack 4 - Airplane inspection with Gazebo simulator]]|
+| warehouse_inventory_gazebo| [[Aerostack 4 - Warehouse inventory with Gazebo simulator]]| 
+| bridge_inspection_gazebo| [[Aerostack 4 - Bridge inspection with Gazebo simulator]]|
+| rooms_exploration_gazebo| [[Aerostack 4 - Room exploration with Gazebo simulator]]|
+| tower_inspection_gazebo| [[Aerostack 4 - Tower inspection with Gazebo simulator]]|
+
+# Projects using Quadrotor Simulator
+
+"Quadrotor simulator" is a basic program of the Aerostack project that simulates the dynamics of a quadrotor. Its motion is visualized with the help of RViz. This option is adequate to create simple missions that use motion controllers. 
+
+[[Files/QuadrotorRViz.png]]
+
+| Project name    | Link |
+| :-----------| :---------| 
+| teleoperation_quadrotor_simulator| [[Aerostack 4 - Teleoperation with Quadrotor Simulator]]| 
+| basic_mission_quadrotor_simulator| [[Aerostack 4 - Basic mission with Quadrotor Simulator]] |
+| behavior_tree_quadrotor_simulator| [[Aerostack 4 - Behavior tree mission with Quadrotor Simulator]]|
