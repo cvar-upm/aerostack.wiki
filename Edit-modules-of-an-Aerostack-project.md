@@ -8,6 +8,10 @@ This page describes the required steps to modify the modules of an Aerostack pro
       
         $ ~/temp/edit_project_modules.sh projects/my_project
 
+- If the folder projects/my_project does not exist, this script will ask for confirmation to create it with the following message:
+      
+        The project "projects/my_project" does not exist in Aerostack. Do you want to create it? (y/n)
+
 - Then, a window is presented to select Aerostack modules for this project. The next image shows an example of this window.
 
 [[Files/ProjectModulesEditor.png]]
