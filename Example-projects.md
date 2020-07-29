@@ -4,7 +4,7 @@ Here you can find a list of example projects that show how to use Aerostack for 
 
 To create or modify a project, please follow the instructions described in the following page:
 
-- [Edit modules of an Aerostack project](https://bitbucket.org/visionaerialrobotics/aerostack/wiki/Aerostack%204%20-%20Create%20Aerostack%20Project)
+- [[Edit modules of an Aerostack project]]
 
 # Projects using Ryze DJI Tello
 
