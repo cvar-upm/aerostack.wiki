@@ -12,11 +12,10 @@ There are two Aerostack projects using the aerial platform Ryze DJI Tello. This 
 
 | Project name    | Link |
 | :-----------| :---------| 
-| visual_commands_tello| [[Aerostack 4 - Visual commands with Tello]]|
-| behavior_tree_tello| [[Aerostack 4 - Behavior tree mission with Tello]]|
+| behavior_tree_tello| [[Behavior tree mission with Tello]]|
+| visual_commands_tello| [[Visual commands with Tello]]|
 
 [[Files/Tello.png]]
-
 
 # Projects using Gazebo simulator
 
