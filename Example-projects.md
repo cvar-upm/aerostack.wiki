@@ -25,14 +25,14 @@ Here you can find several Aerostack projects using Gazebo simulator and the simu
 
 | Project name    | Link |
 | :-----------| :---------| 
-| teleoperation_gazebo| [[Aerostack 4 - Teleoperation with Gazebo simulator]]| 
-| basic_mission_gazebo| [[Aerostack 4 - Basic mission with Gazebo simulator]]|
-| fast_drone_gazebo| [[Aerostack 4 - Fast drone with Gazebo simulator]]|
-| airplane_inspection_gazebo| [[Aerostack 4 - Airplane inspection with Gazebo simulator]]|
-| warehouse_inventory_gazebo| [[Aerostack 4 - Warehouse inventory with Gazebo simulator]]| 
-| bridge_inspection_gazebo| [[Aerostack 4 - Bridge inspection with Gazebo simulator]]|
-| rooms_exploration_gazebo| [[Aerostack 4 - Room exploration with Gazebo simulator]]|
-| tower_inspection_gazebo| [[Aerostack 4 - Tower inspection with Gazebo simulator]]|
+| teleoperation_gazebo| [[Teleoperation with Gazebo simulator]]| 
+| basic_mission_gazebo| [[Basic mission with Gazebo simulator]]|
+| fast_drone_gazebo| [[Fast drone with Gazebo simulator]]|
+| airplane_inspection_gazebo| [[Airplane inspection with Gazebo simulator]]|
+| warehouse_inventory_gazebo| [[Warehouse inventory with Gazebo simulator]]| 
+| bridge_inspection_gazebo| [[Bridge inspection with Gazebo simulator]]|
+| rooms_exploration_gazebo| [[Room exploration with Gazebo simulator]]|
+| tower_inspection_gazebo| [[Tower inspection with Gazebo simulator]]|
 
 # Projects using Quadrotor Simulator
 
@@ -42,6 +42,6 @@ Here you can find several Aerostack projects using Gazebo simulator and the simu
 
 | Project name    | Link |
 | :-----------| :---------| 
-| teleoperation_quadrotor_simulator| [[Aerostack 4 - Teleoperation with Quadrotor Simulator]]| 
-| basic_mission_quadrotor_simulator| [[Aerostack 4 - Basic mission with Quadrotor Simulator]] |
-| behavior_tree_quadrotor_simulator| [[Aerostack 4 - Behavior tree mission with Quadrotor Simulator]]|
+| teleoperation_quadrotor_simulator| [[Teleoperation with Quadrotor Simulator]]| 
+| basic_mission_quadrotor_simulator| [[Basic mission with Quadrotor Simulator]] |
+| behavior_tree_quadrotor_simulator| [[Behavior tree mission with Quadrotor Simulator]]|
