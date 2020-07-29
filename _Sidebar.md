@@ -10,6 +10,7 @@
 * [[Python API]]
 * [[Behavior Tree]]
 * [[Memory of Beliefs]]
+* [[Alphanumeric viewer]]
 
 **Components**
 * [[Catalog of Behaviors]]
