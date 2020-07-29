@@ -10,7 +10,7 @@
 
 - Wait until the following window is presented:
 
-![[Files/GazeboFirstScreen.png]]
+[[Files/GazeboFirstScreen.png]]
 
 - Open a new terminal and change directory to the project:
 
@@ -22,7 +22,7 @@
 
 - Click on the window corresponding to the keyboard teleoperation interface and teleoperate the drone using the appropriate keys.
 
-[[KeyboardTeleoperationPIDInitial.png]
+[[Files/KeyboardTeleoperationPIDInitial.png]
 
 - To stop the processes execute the following script:
 
