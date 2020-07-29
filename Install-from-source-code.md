@@ -41,6 +41,10 @@ In order to update Aerostack, execute the following commands:
 
 This method is appropriate to download an Aerostack project. The installation method only downloads the Aerostack modules that are needed for a project. This installation option is quicker that the full installation because it avoids downloading and compiling Aerostack modules that are not required for the project. The user has to provide the name of an existing project. 
 
+Some examples of Aerostack projects can be found in the following link:
+
+- [[Example projects]]
+
 - Download the installation files:
 
         $ git clone https://github.com/Vision4UAV/aerostack_installer.git ~/temp
