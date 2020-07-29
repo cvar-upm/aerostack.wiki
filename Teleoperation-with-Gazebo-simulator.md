@@ -22,7 +22,7 @@
 
 - Click on the window corresponding to the keyboard teleoperation interface and teleoperate the drone using the appropriate keys.
 
-[[Files/KeyboardTeleoperationPIDInitial.png]
+[[Files/KeyboardTeleoperationPIDInitial.png]]
 
 - To stop the processes execute the following script:
 
