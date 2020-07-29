@@ -2,7 +2,7 @@ This page describes common ROS topics and messages for interprocess communicatio
 
 The content of part of these messages can be visualized with the help of the following tool:
 
--[[Alphanumeric viewer]]
+- [[Alphanumeric viewer]]
 
 ## Sensor Measurements
 
