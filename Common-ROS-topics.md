@@ -1,5 +1,9 @@
 This page describes common ROS topics and messages for interprocess communication used by Aerostack. The goal of this set of topics is to facilitate the interoperability of the ROS nodes in Aerostack.
 
+The content of part of these messages can be visualized with the help of the following tool:
+
+-[[Alphanumeric viewer]]
+
 ## Sensor Measurements
 
 Sensor measurements are values corresponding to direct measurements recorded by sensors. 
