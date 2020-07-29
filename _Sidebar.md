@@ -10,7 +10,8 @@
 * [[Python API]]
 * [[Behavior Tree]]
 * [[Memory of Beliefs]]
-* [[Alphanumeric viewer]]
+* [[Alphanumeric Viewer]]
+* [[Keyboard Teleoperation]]
 
 **Components**
 * [[Catalog of Behaviors]]
