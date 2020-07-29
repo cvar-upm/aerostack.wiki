@@ -18,7 +18,6 @@
 * [[Common ROS Topics]]
 
 **Tutorials** 
-- [Under construction]
 * [[Example Projects]]
 * [[Program New Behaviors]]
 * [[Add New Hardware]]
