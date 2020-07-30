@@ -7,5 +7,5 @@ Before the installation, you must [read and accept the conditions defined by the
 You can install Aerostack using one of these alternative methods:
 
 - [[Install from source code]]
-- [[Install Docker image]] (Under construction)
 - [[Install from binary packages using apt-get]]
+- [[Install Docker image]]
