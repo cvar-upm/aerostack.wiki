@@ -2,7 +2,7 @@
 
 ##  Latest news:
 
-**[July 30, 2020]** We are happy to announce the release of Aerostack. Compared to the previous versions, it includes the following main features:
+**[July 30, 2020]** We are happy to announce the release of Aerostack 4.0 (Auster distribution). Compared to the previous versions, it includes the following main features:
 
 - **New robot behaviors:** MPC motion control, improved PID controllers, and new EKF localization.
 - **Common interprocess communication:** A set of ROS topics for aerial robotics with standard ROS messages for interprocess communication.
