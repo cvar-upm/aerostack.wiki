@@ -1,19 +1,15 @@
-# IMPORTANT: This wiki is now under construction
-
-We are working now on the new version for Aerostack 4.0 (Auster distribution). We plan to finish this work in a few days.
-
 <p align="center">[[Files/CoverPageAuster.png]]</p>
 
 ##  Latest news:
 
-**[July 20, 2020]** A new version of Aerostack (version 4.0) is planned to be released in approximately one week. Compared to the previous versions , it includes the following main features:
+**[July 30, 2020]** We are happy to announce the release of Aerostack. Compared to the previous versions, it includes the following main features:
 
 - **New robot behaviors:** MPC motion control, improved PID controllers, and new EKF localization.
 - **Common interprocess communication:** A set of ROS topics for aerial robotics with standard ROS messages for interprocess communication.
 - **Meta-control:** Flexible execution control system with meta-control.
-- **Improved GUI:** Improved components for user interface with more robust operation.
+- **Improved GUI:** Improved components for user interface with more robust operation (e.g., behavior trees).
 - **New example projects:** New Aerostack projects that illustrate how to use the software framework.
-- **Agile installation:** Agile installation of Aerostack using project installation, Docker and apt-get.
+- **Agile installation:** Agile installation of Aerostack using Docker and apt-get.
 
 
 ------
