@@ -12,8 +12,6 @@ This installation method downloads the built modules of Aerostack. This installa
 
         $ wget -O - https://drive.upm.es/index.php/s/XLOZT2jqh77rvf7/download?path=public | sudo apt-key add -
 
----
-
 ## Installation method (full version)
 
 This method downloads **all the components** of Aerostack.
@@ -25,9 +23,6 @@ This method downloads **all the components** of Aerostack.
 - Install full Aerostack (all aerostack modules and dependencies will be installed)
 
         $ sudo apt-get install aerostack-melodic
-
-----
-
 
 ## Installation method (for an Aerostack project)
 
@@ -58,8 +53,6 @@ This method downloads one or several selected modules of Aerostack.
 - Instead of installing just one module, you can also install a group of modules that are in a particular folder. For example, the following command will install all the modules that are in the folder `motioncontrolsystem`:
 
         $ sudo apt-get install aerostack-melodic-stack-behaviors
-
-----
 
 ## Removing installation
 
