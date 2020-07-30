@@ -1,4 +1,4 @@
-In this project, there are two drones that inspect the surface of a bridge. 
+In this project, there are two drones that inspect the surface of a bridge. This mission illustrates how to formulate a mission with multiple drones that perform a tasks that are part of the global mission. Drones also communicate messages between them when they complete their tasks and share their spatial position.
 
 To execute this project, perform the following steps:
 
@@ -20,8 +20,8 @@ To execute this project, perform the following steps:
 
 As a result of this command, a set of windows are presented to monitor the execution of the mission. These windows include:
 - Behavior execution viewer
-- Belief viewer 
-- Image view of the front camera
+- Belief viewers 
+- Image view of the front cameras
 
 The mission starts automatically, following the instructions described in the phyton files `configs/mission/mission1.py` and `configs/mission/mission2.py`.
 
