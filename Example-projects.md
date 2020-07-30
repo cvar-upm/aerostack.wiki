@@ -23,6 +23,8 @@ Here you can find several Aerostack projects using Gazebo simulator and the simu
 
 [[Files/HummingbirdGazebo.png]]
 
+**NOTE: The documentation about these project is under construction.**
+
 | Project name    | Link |
 | :-----------| :---------| 
 | teleoperation_gazebo| [[Teleoperation with Gazebo simulator]]| 
@@ -34,14 +36,19 @@ Here you can find several Aerostack projects using Gazebo simulator and the simu
 | rooms_exploration_gazebo| [[Room exploration with Gazebo simulator]]|
 | tower_inspection_gazebo| [[Tower inspection with Gazebo simulator]]|
 
+
+
 # Projects using Quadrotor Simulator
 
 "Quadrotor simulator" is a basic program of the Aerostack project that simulates the dynamics of a quadrotor. Its motion is visualized with the help of RViz. This option is adequate to create simple missions that use motion controllers. 
 
 [[Files/QuadrotorRViz.png]]
 
+**NOTE: The documentation about these project is now under construction.**
+
 | Project name    | Link |
 | :-----------| :---------| 
 | teleoperation_quadrotor_simulator| [[Teleoperation with Quadrotor Simulator]]| 
 | basic_mission_quadrotor_simulator| [[Basic mission with Quadrotor Simulator]] |
 | behavior_tree_quadrotor_simulator| [[Behavior tree mission with Quadrotor Simulator]]|
+
