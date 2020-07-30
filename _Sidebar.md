@@ -7,7 +7,7 @@
 
 **Tools**
 * [[Python API]]
-* [[Behavior Tree]]
+* [[Behavior Trees]]
 * [[Memory of Beliefs]]
 * [[Alphanumeric Viewer]]
 * [[Keyboard Teleoperation]]
