@@ -36,8 +36,6 @@ This method is appropriate to download an Aerostack project. The installation me
 
         $ sudo apt-get install aerostack-melodic-projects-basicmissiongazebo
 
-----
-
 ## Installation method (separate Aerostack modules)
 
 This method downloads one or several selected modules of Aerostack.
