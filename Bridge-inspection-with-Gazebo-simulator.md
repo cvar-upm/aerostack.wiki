@@ -33,6 +33,6 @@ The following video shows the image of the front camera of one of the drones:
 
 [ ![interfaces execution](https://i.ibb.co/R2R6Lff/ima.png)](https://www.youtube.com/watch?v=5hp2BpnL5xk)
 
-The following shows the content of belief memory viewers and behavior execution viewers during the mission execution. For example, the content of the belief memory viewers illustrate how each drone knows the local position of the other drone and the messages that they receive at the end of the mission when they complete their tasks:
+The following video shows the content of belief memory viewers and behavior execution viewers during the mission execution. For example, the content of the belief memory viewers illustrate how each drone knows the local position of the other drone and the messages that they receive at the end of the mission when they complete their tasks:
 
 [ ![interfaces execution](https://i.ibb.co/Vphnn87/page1-3-video.png)](https://www.youtube.com/watch?v=0o5rYh4K2kw)
