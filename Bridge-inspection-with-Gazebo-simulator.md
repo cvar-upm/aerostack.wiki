@@ -12,7 +12,7 @@ To execute this project, perform the following steps:
 
 - Wait until the following window is presented:
 
-[[Files/BridgeInspectionFirstImage]]
+[[Files/BridgeInspectionFirstImage.png]]
 
 - Execute the script that launches the Aerostack components for this project:
 
