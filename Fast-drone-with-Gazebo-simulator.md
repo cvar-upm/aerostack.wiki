@@ -33,11 +33,11 @@ To execute this mission, perform the following steps:
 
 The following video illustrates how to launch the project:
 
-[ ![Launch](https://i.ibb.co/Qb7w8Rc/fast-drone-launch-Moment.jpg)](https://streamable.com/52joms)
+[ ![Launch](https://i.ibb.co/Qb7w8Rc/fast-drone-launch-Moment.jpg)](https://youtu.be/EAQKkF_K-Fs)
 
 The following video shows the mission execution:
 
-[ ![Launch](https://i.ibb.co/TqyPKMs/fast-drone-gazebo-v2-Moment.jpg)](https://streamable.com/uwm5hw)
+[ ![Launch](https://i.ibb.co/TqyPKMs/fast-drone-gazebo-v2-Moment.jpg)](https://youtu.be/lsRX_rzEJEw)
 
 # 2. Teleoperation
 
