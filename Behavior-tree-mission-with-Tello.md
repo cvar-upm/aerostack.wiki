@@ -26,4 +26,4 @@ Perform the following steps:
 
 ## Video demo:
 
-[ ![Behavior tree Tello Mission](https://i.ibb.co/q1yFWcr/behavior-tree-tello.png)](https://streamable.com/q2d0k0)
+[ ![Behavior tree Tello Mission](https://i.ibb.co/q1yFWcr/behavior-tree-tello.png)](https://www.youtube.com/watch?v=gK_7cAHpd8U)
