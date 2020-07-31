@@ -1,6 +1,4 @@
-##  Warehouse_inventory_gazebo
-
-This test verifies the correct execution of a mission (written in Python) with Gazebo simulator while using self localization, mapping and path generation with Lidar, as well as the QR recognizer. It can only run in Ubuntu 18 with ROS melodic.
+This project executes a mission (written in Python) with Gazebo simulator while using self localization, mapping and path generation with Lidar, as well as the QR recognizer.
 
 In order to execute this test, perform the following steps:
 
