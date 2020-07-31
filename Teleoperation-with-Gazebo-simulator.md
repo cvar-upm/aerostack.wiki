@@ -1,4 +1,4 @@
-##  Teleoperation with Gazebo
+In this project, the user can use the keyboard to teleoperate a drone using the simulator Gazebo.
 
 - Change directory to this project:
 
