@@ -2,10 +2,6 @@ In this project, there are two drones that inspect the surface of a bridge. This
 
 To execute this project, perform the following steps:
 
-- Execute roscore:
-
-        $ roscore
-
 - Execute the script that launches Gazebo for this project.
 
         $ ./launcher_gazebo.sh
@@ -14,20 +10,20 @@ To execute this project, perform the following steps:
 
 [[Files/BridgeInspectionFirstImage.png]]
 
-- Execute the script that launches the Aerostack components for this project:
+- Execute the following script that launches the Aerostack components for this project. As a result of this command, a set of windows are presented to monitor the execution of the mission. These windows include: behavior execution viewers, belief viewers and image of the front camera.
 
         $ ./main_launcher.sh
 
-As a result of this command, a set of windows are presented to monitor the execution of the mission. These windows include:
-- Behavior execution viewer
-- Belief viewers 
-- Image view of the front cameras
+- Execute the scripts that launch the missions for each drone:
 
-The mission starts automatically, following the instructions described in the phyton files `configs/mission/mission1.py` and `configs/mission/mission2.py`.
+        $ rosservice call /drone111/python_based_mission_interpreter_process/start 
+        $ rosservice call /drone112/python_based_mission_interpreter_process/start
+
+The mission performs the tasks described in the phyton files `configs/mission/mission1.py` and `configs/mission/mission2.py`.
 
 The following video illustrates how to launch the project:
 
-[ ![Launch project](https://i.ibb.co/P6djt0m/1-page-short.png)](https://www.youtube.com/watch?v=mCx1PFb22vg)
+[ ![Launch project](https://i.ibb.co/P6djt0m/1-page-short.png)](https://www.youtube.com/watch?v=fvxGUAZuNGA)
 
 The following video shows the image of the front camera of one of the drones:
 
