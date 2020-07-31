@@ -31,3 +31,5 @@ In this project, the user can use the keyboard to teleoperate a drone using the 
 - To close the inactive terminals:
 
         $ killall bash
+
+[ ![Basic Tello Mission](https://img.youtube.com/vi/AlS3xT3kDOM/0.jpg)](https://youtu.be/AlS3xT3kDOM)
