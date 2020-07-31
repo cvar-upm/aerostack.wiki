@@ -23,8 +23,6 @@ Here you can find several Aerostack projects using Gazebo simulator and the simu
 
 [[Files/HummingbirdGazebo.png]]
 
-**NOTE: The documentation about these project is under construction.**
-
 | Project name    | Link |
 | :-----------| :---------| 
 | teleoperation_gazebo| [[Teleoperation with Gazebo simulator]]| 
