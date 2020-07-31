@@ -28,4 +28,4 @@ This project allows the user to create a mission with QR codes (qr_codes/ folder
 
 ## Video demo:
 
-[ ![Basic Tello Mission](https://i.ibb.co/DY1TdHz/image.png)](https://streamable.com/dgm7r7)
+[ ![Basic Tello Mission](https://i.ibb.co/DY1TdHz/image.png)](https://www.youtube.com/watch?v=KsveIYo_G2Q)
