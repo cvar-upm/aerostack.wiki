@@ -16,8 +16,8 @@ In order to launch this mission, follow the steps below.
 
 - The following video shows how to launch this project:
 
-[ ![Launch](https://i.ibb.co/CKzKzNf/behavior-tree-quadrotor-simulator-launch-Moment.jpg)](https://streamable.com/5jjw66)
+[ ![Launch](https://i.ibb.co/CKzKzNf/behavior-tree-quadrotor-simulator-launch-Moment.jpg)](https://youtu.be/J4Nd9Srkh4c)
 
 - This video shows the mission execution:
 
-[ ![Launch](https://i.ibb.co/8N9TGYj/behavior-tree-quadrotor-simulator-v2-Moment.jpg)](https://streamable.com/mzp1xq)
+[ ![Launch](https://i.ibb.co/8N9TGYj/behavior-tree-quadrotor-simulator-v2-Moment.jpg)](https://youtu.be/GnWH1eaGNW0)
