@@ -35,4 +35,4 @@ The following video shows the content of belief memory viewer and behavior execu
 
 The following video shows the execution of the mission with subtitles while using teleoperation:
 
-[ ![Airplane inspection gazebo with subtitles](https://i.ibb.co/PTXRx99/capavion-800.png)](https://youtu.be/jrClSc-ImVc)
+[ ![Airplane inspection gazebo with subtitles](https://i.ibb.co/DRQKPw2/capiavion2-800.png](https://youtu.be/3l02MxyfGow)
