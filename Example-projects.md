@@ -31,8 +31,8 @@ Here you can find several Aerostack projects using Gazebo simulator and the simu
 | basic_mission_gazebo| [[Basic mission with Gazebo simulator]]|
 | fast_drone_gazebo| [[Fast drone with Gazebo simulator]]|
 | airplane_inspection_gazebo| [[Airplane inspection with Gazebo simulator]]|
-| warehouse_inventory_gazebo| [[Warehouse inventory with Gazebo simulator]]| 
 | bridge_inspection_gazebo| [[Bridge inspection with Gazebo simulator]]|
+| warehouse_inventory_gazebo| [[Warehouse inventory with Gazebo simulator]]| 
 | rooms_exploration_gazebo| [[Room exploration with Gazebo simulator]]|
 | tower_inspection_gazebo| [[Tower inspection with Gazebo simulator]]|
 
