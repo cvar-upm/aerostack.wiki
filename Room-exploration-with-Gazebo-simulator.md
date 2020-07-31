@@ -36,3 +36,7 @@ The following video illustrates how to launch the project:
 Here there is a video that shows the correct execution of the mission, with a fixed aerial view and the lidar map:
 
 [ ![Execution Top](https://img.youtube.com/vi/aNAWik9Pwnc/0.jpg)](https://youtu.be/aNAWik9Pwnc)
+
+Here there is a video that shows the correct execution of the mission, with a following view and the lidar map:
+
+[ ![Execution Top](https://img.youtube.com/vi/lQtLpEYXowY/0.jpg)](https://youtu.be/lQtLpEYXowY)
