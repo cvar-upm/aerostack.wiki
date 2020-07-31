@@ -12,7 +12,7 @@ In order to execute this test, perform the following steps:
 
         $ ./lidar_instalation.sh
 
-- Execute the script that launches Gazebo for this project:
+- Execute the script that launches Gazebo for this project (the window presented by Gazebo displays a scenario with a set of rooms as it is shown below):
 
         $ ./launcher_gazebo.sh
 
@@ -21,9 +21,6 @@ In order to execute this test, perform the following steps:
 - Execute the script that launches the Aerostack components for this project:
 
         $ ./main_launcher.sh
-
-![main_launcherRVIZ.png](https://i.ibb.co/ZSJtDgS/Selection-027.png)
-![main_launcherExecutionViewer.png](https://i.ibb.co/F62Zn4k/Selection-028.png)
 
 - In order to run the mission you have to execute the following command:
 
