@@ -32,3 +32,7 @@ The following video shows the complete execution with the image of the front cam
 The following video shows the content of belief memory viewer and behavior execution viewer during the mission execution:
   
 [ ![Airplane inspection gazebo](https://i.ibb.co/zhwk4jB/youtubepage3-800.png)](https://youtu.be/mPCTLPO-F_A)
+
+The following video shows the execution of the mission with subtitles while using teleoperation:
+
+[ ![Airplane inspection gazebo with subtitles](https://i.ibb.co/PTXRx99/capavion-800.png)](https://youtu.be/jrClSc-ImVc)
