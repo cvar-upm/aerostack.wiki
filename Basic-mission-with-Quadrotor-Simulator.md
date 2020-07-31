@@ -14,8 +14,8 @@ In order to execute the mission, perform the following steps:
 
 The following video illustrates how to launch the project:
 
-[ ![Launch](https://i.ibb.co/D1tZgrh/basic-mission-quadrotor-simulator-launch-Moment.jpg)](https://streamable.com/12t9z5)
+[ ![Launch](https://i.ibb.co/D1tZgrh/basic-mission-quadrotor-simulator-launch-Moment.jpg)](https://youtu.be/ATZxAVit83c)
 
 The following video shows the mission execution:
 
-[ ![Launch](https://i.ibb.co/5s6Sp6F/basic-mission-quadrotor-simulator-v2-Moment.jpg)](https://streamable.com/81dlu4)
+[ ![Launch](https://i.ibb.co/5s6Sp6F/basic-mission-quadrotor-simulator-v2-Moment.jpg)](https://youtu.be/4KJG3Q64RmE)
