@@ -37,6 +37,7 @@ The following video illustrates how to launch the project:
 
 [ ![Launch](https://i.ibb.co/6Jp3shp/basic-mission-launch-Moment.jpg)](https://streamable.com/htsjqw)
 
-The following video shows mission execution:
+The following video shows the mission execution:
+
 [ ![Launch](https://i.ibb.co/K9rvDXN/basic-mission-gazebo-v2-Moment.jpg)](https://streamable.com/zx82yl)
 
