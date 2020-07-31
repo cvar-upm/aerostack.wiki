@@ -24,6 +24,15 @@ In order to execute this test, perform the following steps:
 
         $ rosservice call /drone111/python_based_mission_interpreter_process/start
 
-Here there is a video that shows the correct execution of the mission:
+The following video illustrates how to launch the project:
 
-[ ![Python Mission](https://img.youtube.com/vi/CkS9YU8LGmU/0.jpg)](https://youtu.be/3cBK611bfaA)
+[ ![Launch Project](https://img.youtube.com/vi/3cBK611bfaA/0.jpg)](https://youtu.be/3cBK611bfaA)
+
+Here there is a video that shows the correct execution of the mission, with the camera view and the lidar map:
+
+[ ![Python Mission](https://img.youtube.com/vi/XzFzubOcQTc/0.jpg)](https://youtu.be/XzFzubOcQTc)
+
+
+Here there is a video that shows the correct execution of the mission, with the content of belief memory viewers and behavior execution viewers during the mission execution.
+
+[ ![Python Mission](https://img.youtube.com/vi/6pLzlvIyTbc/0.jpg)](https://youtu.be/6pLzlvIyTbc)
