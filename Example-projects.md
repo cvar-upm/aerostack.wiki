@@ -44,8 +44,6 @@ Here you can find several Aerostack projects using Gazebo simulator and the simu
 
 [[Files/QuadrotorRViz.png]]
 
-**NOTE: The documentation about these project is now under construction.**
-
 | Project name    | Link |
 | :-----------| :---------| 
 | teleoperation_quadrotor_simulator| [[Teleoperation with Quadrotor Simulator]]| 
