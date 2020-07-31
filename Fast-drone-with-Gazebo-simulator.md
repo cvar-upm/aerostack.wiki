@@ -1,4 +1,4 @@
-This project uses a motion controller that provide higher speed. The motion controller is based on Model Prediction Control (MPC). In this project, two different missions are included:
+This project uses a motion controller that provides high speed. The motion controller is based on Model Prediction Control (MPC). In this project, two different missions are included:
 
 - Basic mission: A basic mission (formulated in a Python file) that executes simple movements.
 - Teleoperation: An execution where the user teleoperates the drone using the keyboard.
