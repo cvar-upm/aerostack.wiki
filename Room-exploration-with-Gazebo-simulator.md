@@ -1,4 +1,4 @@
-This project executes a mission (written in Python) with Gazebo simulator while using self localization, mapping and path generation with Lidar, as well as the QR recognizer.
+This project executes a mission (written in Python) with Gazebo simulator with path generation with lidar.
 
 In order to execute this test, perform the following steps:
 
