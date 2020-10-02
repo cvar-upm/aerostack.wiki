@@ -38,7 +38,7 @@ These values correspond to the robot localization in the environment together wi
 
 | Topic name      |  ROS message      | Description   |
 | :----------- | :------------- | :-------------------- |
-|self_localization/position|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html)| Estimated position (x,y,z). This information usually corresponds to position that is not refined using data from IMU |
+|self_localization/position|[geometry_msgs/PointStamped](http://docs.ros.org/melodic/api/geometry_msgs/html/msg/PointStamped.html)| Estimated position (x,y,z). This information usually corresponds to position that is not refined using data from IMU |
 |self_localization/pose|[geometry_msgs/PoseStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html)| Estimated pose |
 |self_localization/speed |[geometry_msgs/TwistStamped](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html) | Estimated speed |
 |self_localization/flight_state |[aerostack_msgs/flightState](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/7c07e4317e20a1142226d513336a06a2ff585629/msg/FlightState.msg)| Flight state (landed, hovering, ...) |
