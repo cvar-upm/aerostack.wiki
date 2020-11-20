@@ -22,7 +22,7 @@ Sensor measurements are values corresponding to direct measurements recorded by 
 |sensor_measurement/pressure|[sensor_msgs/FluidPressure](http://docs.ros.org/jade/api/sensor_msgs/html/msg/FluidPressure.html)|Pressure|
 |sensor_measurement/temperature|[sensor_msgs/Temperature](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Temperature.html)|Temperature reading|
 |sensor_measurement/battery_state|[sensor_msgs/BatteryState](http://docs.ros.org/api/sensor_msgs/html/msg/BatteryState.html)|Battery state|
-|sensor_measurement/altitude|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)|Altitude respect to the ground|
+|sensor_measurement/altitude|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)|Altitude respect to the ground (in the message PointStamped, only the z value is used)|
 |sensor_measurement/sea_level_altitude|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)|Sea level altitude|
 
 ## Ground truth
