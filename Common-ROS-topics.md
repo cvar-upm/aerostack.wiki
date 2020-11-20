@@ -11,6 +11,8 @@ Sensor measurements are values corresponding to direct measurements recorded by 
 | Topic name      |  ROS message     | Description   |
 | :----------- | :------------- | :-------------------- |
 |sensor_measurement/camera|[sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)| Raw image data received from camera.|
+|sensor_measurement/camera/front|[sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)| Raw image data received from front camera.|
+|sensor_measurement/camera/bottom|[sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)| Raw image data received from the bottom camera.|
 |sensor_measurement/rotation_angles|[geometry_msgs/Vector3Stamped](http://docs.ros.org/api/geometry_msgs/html/msg/Vector3Stamped.html)|Rotation angles yaw, pitch, roll|
 |sensor_measurement/magnetometer|[geometry_msgs/Vector3Stamped](http://docs.ros.org/api/geometry_msgs/html/msg/Vector3Stamped.html)|Magnetic field measurement|
 |sensor_measurement/imu|[sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)|Inertial Measurement Unit data|
