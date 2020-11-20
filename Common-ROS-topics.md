@@ -17,6 +17,7 @@ Sensor measurements are values corresponding to direct measurements recorded by 
 |sensor_measurement/magnetometer|[geometry_msgs/Vector3Stamped](http://docs.ros.org/api/geometry_msgs/html/msg/Vector3Stamped.html)|Magnetic field measurement|
 |sensor_measurement/imu|[sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)|Inertial Measurement Unit data|
 |sensor_measurement/position|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)| Position measured by sensor (e.g., using RTK)|
+|sensor_measurement/odometry|[nav_msgs/Odometry](http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html)| Odometry estimated by the platform|
 |sensor_measurement/linear_speed|[geometry_msgs/TwistStamped](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html)|Linear speed estimated by odometry (e.g. using visual odometry)|
 |sensor_measurement/pressure|[sensor_msgs/FluidPressure](http://docs.ros.org/jade/api/sensor_msgs/html/msg/FluidPressure.html)|Pressure|
 |sensor_measurement/temperature|[sensor_msgs/Temperature](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Temperature.html)|Temperature reading|
