@@ -84,9 +84,9 @@ System administrator:
 
 Research professors:
 
-- Martin Molina (Aerostack project coordination)
-- Pascual Campoy (head of CVAR research group)
-- Paloma de la Puente 
+- [Martin Molina](https://martinmolinagonzalez.wordpress.com) (Aerostack project coordination)
+- [Pascual Campoy](http://www.vision4uav.eu/?q=pascual) (head of CVAR research group)
+- [Paloma de la Puente](http://www.upm.es/observatorio/vi/index.jsp?pageac=investigador.jsp&idInvestigador=12067) 
 
 Research assistants:
 
