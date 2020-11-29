@@ -78,41 +78,45 @@ Currently, a team from the Technical University of Madrid provides support for A
 
 The following list includes Aerostack contributors:
 
-Aerostack administrator:
+System administrator:
 
 - Pablo Santamaría
 
 Research professors:
 
-- [Pascual Campoy](http://www.vision4uav.eu/?q=pascual)
-- [Martin Molina](https://martinmolinagonzalez.wordpress.com)
-- [Paloma de la Puente](http://www.upm.es/observatorio/vi/index.jsp?pageac=investigador.jsp&idInvestigador=12067) 
+- Martin Molina (Aerostack project coordination)
+- Pascual Campoy (head of CVAR research group)
+- Paloma de la Puente 
 
-Research assistants (current):
+Research assistants:
 
 - Adrián Carrio
 - Miguel Fernández
 - Lu Liang
-- Alberto Rodelgo
 - Alejandro Rodríguez-Ramos
 - Javier Rodríguez-Vazquez
 - Ramon Suárez-Fernandez
 
+System administrators (past)
+
+- Jose Luis Sánchez-Lopez 
+- Hriday Bavle
+- Alberto Camporredondo 
+- Abraham Carrera 
+- Alberto Rodelgo 
+
 Research assistants (past):
 
-- Adrián Alvarez
-- Abraham Carrera
-- Alberto Camporredondo
-- Jean-François Collumeau
 - Jesus Pestana Puerta 
-- Pablo Santofimia 
+- Jean-François Collumeau
 - Carlos Sampedro
-- Jose Luis Sánchez-Lopez
+- Pablo Santofimia 
+- Adrián Alvarez
 
 Software developers:
 
-- Javier Melero [2020], John Bradley [2020]
-- Pablo Santamaría [2019-2020], Javier Cabrera [2019-2020], Adrián Cabrera [2019-2020], Marcos Tirado [2019], Laura Colomer [2019] 
+- Javier Melero [2020], John Bradley [2020], Óscar Cabrera [2020], Ángel Higuera[2020]
+- Javier Cabrera [2019-2020], Adrián Cabrera [2019-2020], Marcos Tirado [2019], Laura Colomer [2019] 
 - Daniel del Olmo [2018-2019], José Martín-Antequera [2018-2019], Guillermo Echegoyen [2018], Raúl Cruz [2018-2019]
 - Rafael Artiñano [2017-2018], Jorge Pascual [2017], Daniel Rabasco [2017], Jorge Sánchez [2017], Pedro Frau Amar [2017]
 - Guillermo de Fermín [2016-2017], Carlos Valencia [2016-2017], Germán Quintero [2016]
