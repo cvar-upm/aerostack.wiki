@@ -6,7 +6,6 @@ This installation method downloads the source code of Aerostack and builds the m
 
 To install Aerostack, you need to meet these requirements:
 
-- A non-ARM architecture computer.
 - 2 GB of free disk space.
 - (Good) internet connection.
 - Linux Ubuntu 18.04 with ROS Melodic or Linux Ubuntu 16.04 with ROS Kinetic. 
