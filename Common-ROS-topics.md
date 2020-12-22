@@ -89,7 +89,7 @@ These messages are motion values to be considered as goals by quadrotor controll
 
 | ROS message |  Description   |
 | :----------- |  :-------------------- |
-| [aerostack_msgs/QuadrotorPidControllerMode.msg](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/master/msg/QuadrotorPidControllerMode.msg) |  Control mode of quadrotor PID controller |
+| [aerostack_msgs/MotionControlMode.msg](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/master/msg/MotionControlMode.msg) |  Control mode of quadrotor PID controller |
 
 
 | Topic name      |  ROS message      | Description   |
@@ -99,7 +99,7 @@ These messages are motion values to be considered as goals by quadrotor controll
 |motion_reference/path|[nav_msgs/Path.msg](http://docs.ros.org/api/nav_msgs/html/msg/Path.html)|Reference path to be tracked by the quadrotor. The path is defined as a list of points. Each point is defined with a pose <x, y, z, yaw> (the values for <pitch, roll> are discarded)|
 |motion_reference/trajectory|[trajectory_msgs/MultiDOFJointTrajectory](http://docs.ros.org/melodic/api/trajectory_msgs/html/msg/MultiDOFJointTrajectory.html)| Desired trajectory reference with points, velocities and accelerations.|
 |motion_reference/remaining_path|[nav_msgs/Path.msg](http://docs.ros.org/api/nav_msgs/html/msg/Path.html)| Remaining points of the path being followed by the multirotor. This list of points is updated each time a point is reached. When the remaining path is updated with an empty list of points, the reference path has been completed by the multirotor. Each point is defined  with a pose <x, y, z, yaw> (the values for <pitch, roll> are discarded)|
-|motion_reference/assumed_control_mode|[aerostack_msgs/FlightMotionControlMode.msg](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/6928ccc6afeb3250bc3e4b285ccfc252d213cb3e/msg/FlightMotionControlMode.msg)|Current control mode of the flight motion controller|
+|motion_reference/assumed_control_mode|[aerostack_msgs/MotionControlMode.msg](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/master/msg/MotionControlMode.msg)|Current control mode of the flight motion controller|
 |motion_reference/assumed_pose|[geometry_msgs/PoseStamped.msg](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html)|Pose reference assumed by the controller. For example, the controller can generate a variable pose to follow a particular trajectory.|
 |motion_reference/assumed_speed|[geometry_msgs/TwistStamped.msg](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html)|Speed reference assumed by the controller. For example, the controller can generate a variable speed to follow a particular trajectory.|
 
