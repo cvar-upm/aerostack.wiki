@@ -98,8 +98,8 @@ Actuator commands are messages that are accepted by the actuators of the robotic
 
 | Topic name      |  ROS message      | Description   |
 | :----------- | :------------- | :-------------------- |
-|actuator_command/motor_speed|[mav_msgs/Actuators.msg](http://docs.ros.org/api/mav_msgs/html/msg/Actuators.html)|Motor speeds of multirotor.|
-|actuator_command/roll_pitch_yaw_rate_thrust|[mav_msgs/RollPitchYawrateThrust.msg](http://docs.ros.org/api/mav_msgs/html/msg/RollPitchYawrateThrust.html)|Actuator command for the multirotor specifying roll (rad), pitch (rad), yaw rate (rad/s) and thrust (N: Newtons).|
+|actuator_command/motor_speed|[mav_msgs/Actuators.msg](http://docs.ros.org/en/melodic/api/mav_msgs/html/msg/Actuators.html)|Motor speeds of multirotor.|
+|actuator_command/roll_pitch_yaw_rate_thrust|[mav_msgs/RollPitchYawrateThrust.msg](http://docs.ros.org/en/melodic/api/mav_msgs/html/msg/RollPitchYawrateThrust.html)|Actuator command for the multirotor specifying roll (rad), pitch (rad), yaw rate (rad/s) and thrust (N: Newtons).|
 |actuator_command/roll_pitch|[geometry_msgs/PoseStamped.msg](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html)|Actuator command for the multirotor specifying roll and pitch (the rest of values for <x, y, z, yaw> are discarded)|
 |actuator_command/altitude_rate_yaw_rate|[geometry_msgs/TwistStamped.msg](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html)|Actuator command for the multirotor specifying rates for altitude (d_z) and yaw (d_yaw) (the rest of values for <d_x, d_y, d_yaw, d_pitch, d_roll> are discarded)|
 |actuator_command/gimbal_speed|[geometry_msgs/TwistStamped.msg](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html)|Actuator command for the camera gimbal|
