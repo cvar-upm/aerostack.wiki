@@ -13,7 +13,7 @@ Sensor measurements are values corresponding to direct measurements recorded by 
 |sensor_measurement/camera|[sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)| Raw image data received from camera (a general camera).|
 |sensor_measurement/camera/front|[sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)| Raw image data received from front camera.|
 |sensor_measurement/camera/bottom|[sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)| Raw image data received from the bottom camera.|
-|sensor_measurement/rotation_angles|[geometry_msgs/Vector3Stamped](http://docs.ros.org/api/geometry_msgs/html/msg/Vector3Stamped.html)|Rotation angles yaw, pitch, roll|
+|sensor_measurement/rotation_angles|[geometry_msgs/Vector3Stamped](http://docs.ros.org/api/geometry_msgs/html/msg/Vector3Stamped.html)|Rotation angles yaw (rad), pitch (rad), roll (rad)|
 |sensor_measurement/magnetometer|[geometry_msgs/Vector3Stamped](http://docs.ros.org/api/geometry_msgs/html/msg/Vector3Stamped.html)|Magnetic field measurement|
 |sensor_measurement/imu|[sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)|Inertial Measurement Unit data|
 |sensor_measurement/position|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)| Position measured by sensor (e.g., using RTK)|
