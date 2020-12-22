@@ -22,7 +22,7 @@ Sensor measurements are values corresponding to direct measurements recorded by 
 |sensor_measurement/altitude|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)|Altitude respect to the ground (in the message PointStamped, only the z value is used)|
 |sensor_measurement/sea_level_altitude|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)|Sea level altitude|
 
-Deprecated topics
+Deprecated topics:
 
 | Topic name      |  ROS message     | Description   |
 | :----------- | :------------- | :-------------------- |
@@ -37,7 +37,7 @@ Raw values corresponding to state estimation performed by the aerial platform.
 
 | Topic name      |  ROS message     | Description   |
 | :----------- | :------------- | :-------------------- |
-|raw_localization/position|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)| Position measured by sensor (e.g., using RTK)|
+|raw_localization/position|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)| Position estimated by the aerial platform|
 |raw_localization/odometry|[nav_msgs/Odometry](http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html)| Odometry estimated by the platform|
 |raw_localization/linear_speed|[geometry_msgs/TwistStamped](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html)|Linear speed estimated by odometry (e.g. using visual odometry)|
 |raw_localization/rotation_angles|[geometry_msgs/Vector3Stamped](http://docs.ros.org/api/geometry_msgs/html/msg/Vector3Stamped.html)|Rotation angles yaw (rad), pitch (rad), roll (rad)|
