@@ -13,27 +13,35 @@ Sensor measurements are values corresponding to direct measurements recorded by 
 |sensor_measurement/camera|[sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)| Raw image data received from camera (a general camera).|
 |sensor_measurement/camera/front|[sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)| Raw image data received from front camera.|
 |sensor_measurement/camera/bottom|[sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)| Raw image data received from the bottom camera.|
-|sensor_measurement/rotation_angles|[geometry_msgs/Vector3Stamped](http://docs.ros.org/api/geometry_msgs/html/msg/Vector3Stamped.html)|Rotation angles yaw (rad), pitch (rad), roll (rad)|
+
+|sensor_measurement/gps|[sensor_msgs/NavSatFix](http://docs.ros.org/en/melodic/api/sensor_msgs/html/msg/NavSatFix.html)| GPS (Global Positioning System) coordinates|
 |sensor_measurement/magnetometer|[geometry_msgs/Vector3Stamped](http://docs.ros.org/api/geometry_msgs/html/msg/Vector3Stamped.html)|Magnetic field measurement|
 |sensor_measurement/imu|[sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)|Inertial Measurement Unit data|
-|sensor_measurement/position|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)| Position measured by sensor (e.g., using RTK)|
-|sensor_measurement/odometry|[nav_msgs/Odometry](http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html)| Odometry estimated by the platform|
-|sensor_measurement/linear_speed|[geometry_msgs/TwistStamped](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html)|Linear speed estimated by odometry (e.g. using visual odometry)|
 |sensor_measurement/pressure|[sensor_msgs/FluidPressure](http://docs.ros.org/jade/api/sensor_msgs/html/msg/FluidPressure.html)|Pressure|
 |sensor_measurement/temperature|[sensor_msgs/Temperature](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Temperature.html)|Temperature reading|
 |sensor_measurement/battery_state|[sensor_msgs/BatteryState](http://docs.ros.org/api/sensor_msgs/html/msg/BatteryState.html)|Battery state|
 |sensor_measurement/altitude|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)|Altitude respect to the ground (in the message PointStamped, only the z value is used)|
 |sensor_measurement/sea_level_altitude|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)|Sea level altitude|
 
-## Raw estimations from aerial platform
-
-Sensor measurements are values corresponding to direct measurements recorded by sensors. 
+Deprecated topics
 
 | Topic name      |  ROS message     | Description   |
 | :----------- | :------------- | :-------------------- |
-|raw_estimation/position|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)| Position measured by sensor (e.g., using RTK)|
-|raw_estimation/odometry|[nav_msgs/Odometry](http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html)| Odometry estimated by the platform|
-|raw_estimation/linear_speed|[geometry_msgs/TwistStamped](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html)|Linear speed estimated by odometry (e.g. using visual odometry)|
+|sensor_measurement/position|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)| Position measured by sensor (e.g., using RTK)|
+|sensor_measurement/odometry|[nav_msgs/Odometry](http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html)| Odometry estimated by the platform|
+|sensor_measurement/linear_speed|[geometry_msgs/TwistStamped](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html)|Linear speed estimated by odometry (e.g. using visual odometry)|
+|sensor_measurement/rotation_angles|[geometry_msgs/Vector3Stamped](http://docs.ros.org/api/geometry_msgs/html/msg/Vector3Stamped.html)|Rotation angles yaw (rad), pitch (rad), roll (rad)|
+
+## Raw localization from aerial platform
+
+Raw values corresponding to state estimation performed by the aerial platform. 
+
+| Topic name      |  ROS message     | Description   |
+| :----------- | :------------- | :-------------------- |
+|raw_localization/position|[geometry_msgs/PointStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html)| Position measured by sensor (e.g., using RTK)|
+|raw_localization/odometry|[nav_msgs/Odometry](http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html)| Odometry estimated by the platform|
+|raw_localization/linear_speed|[geometry_msgs/TwistStamped](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html)|Linear speed estimated by odometry (e.g. using visual odometry)|
+|raw_localization/rotation_angles|[geometry_msgs/Vector3Stamped](http://docs.ros.org/api/geometry_msgs/html/msg/Vector3Stamped.html)|Rotation angles yaw (rad), pitch (rad), roll (rad)|
 
 ## Ground truth
 
