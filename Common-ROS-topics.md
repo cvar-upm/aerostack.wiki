@@ -13,7 +13,6 @@ Sensor measurements are values corresponding to direct measurements recorded by 
 |sensor_measurement/camera|[sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)| Raw image data received from camera (a general camera).|
 |sensor_measurement/camera/front|[sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)| Raw image data received from front camera.|
 |sensor_measurement/camera/bottom|[sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)| Raw image data received from the bottom camera.|
-
 |sensor_measurement/gps|[sensor_msgs/NavSatFix](http://docs.ros.org/en/melodic/api/sensor_msgs/html/msg/NavSatFix.html)| GPS (Global Positioning System) coordinates|
 |sensor_measurement/magnetometer|[geometry_msgs/Vector3Stamped](http://docs.ros.org/api/geometry_msgs/html/msg/Vector3Stamped.html)|Magnetic field measurement|
 |sensor_measurement/imu|[sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)|Inertial Measurement Unit data|
