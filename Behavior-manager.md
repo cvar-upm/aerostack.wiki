@@ -1,4 +1,4 @@
-Aerostack uses a behavior manager to control the execution of multiple robot behaviors that operate in parallel, avoiding consistency conflicts. 
+Aerostack uses a behavior manager to control the execution of multiple robot behaviors that operate concurrently, avoiding consistency conflicts. 
 
 The behavior manager uses a behavior catalog (file `behavior_catalog.yaml`) that includes information about each behavior (for example, the possible parameters of each behavior and incompatibility with other behaviors). The behavior catalog can be found in the folder: `config/mission` but it can be modified for a particular application and placed in other folder.
 
