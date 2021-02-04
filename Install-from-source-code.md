@@ -16,7 +16,7 @@ This method downloads and builds **all the components** of Aerostack. This is in
 
 - Download the installation script file: 
 
-        $ git clone https://github.com/Vision4UAV/aerostack_installer.git ~/temp
+        $ git clone https://github.com/cvar-upm/aerostack_installer.git ~/temp
 
 - Execute the installation script:
       
@@ -48,7 +48,7 @@ Installation procedure:
 
 - Download the installation files:
 
-        $ git clone https://github.com/Vision4UAV/aerostack_installer.git ~/temp
+        $ git clone https://github.com/cvar-upm/aerostack_installer.git ~/temp
 
 - Run the following installation script to install the specific project called `my_project` (IMPORTANT: Instead of `my_project` you should use the name of any of the projects located in the folder `$AEROSTACK_STACK/projects`):
 
