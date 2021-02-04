@@ -19,7 +19,7 @@ The drivers of the graphics card must have 3D acceleration enabled (this is need
 
 - Download the installation files:
 
-        $ git clone https://bitbucket.org/visionaerialrobotics/aerostack_installers.git ~/temp
+        $ git clone https://github.com/cvar-upm/aerostack_installer.git ~/temp
 
 - Run the following installation script to download a specific project. This script downloads the docker image from docker hub to your local repository. For example, to install the the project called `my_project` located in the folder `$AEROSTACK_STACK/projects/my_project` write the following command (IMPORTANT: the project must previously exist):
 
