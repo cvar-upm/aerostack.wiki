@@ -68,11 +68,11 @@ Developers who are familiar with software programming (e.g., C++ language) can u
 
 ### Contributors
 
-The main kernel of Aerostack was initially created and [pre-released in 2013](http://www.vision4uav.eu/?q=quadrotor_stack "http://www.vision4uav.eu") by Vision4UAV (Technical University of Madrid - Spain) based on the experience of this group in aerial robotics and computer vision during more than 20 years. It was firstly introduced and demonstrated during the participation of Vision4UAV in the 2013 International Micro Air Vehicle Indoor Flight Competition [IMAV2013](http://www.imav2013.org/ "2013 International Micro Air Vehicle Indoor Flight Competition") (Toulouse, France). 
+A preliminary kernel of Aerostack was initially created and pre-released in 2013 by members of the Research Group CVAR (Computer Vision and Aerial Robotics) at the UPM (Universidad Politécnica de Madrid - Spain) based on the experience of this group in aerial robotics and computer vision during more than 20 years. It was firstly introduced and demonstrated during the participation of Vision4UAV in the 2013 International Micro Air Vehicle Indoor Flight Competition [IMAV2013](http://www.imav2013.org/ "2013 International Micro Air Vehicle Indoor Flight Competition") (Toulouse, France). 
 
-In 2015, with the contribution of other members of the Technical University of Madrid from the Department of Artificial Intelligence, the software was redesigned and extended to create the present version with the name of Aerostack (AErial RObotics STACK). This new version was the evolution from a previous control-oriented architecture to a more structured multi-layered architecture following hybrid paradigms (e.g., with deliberative and reactive layers) and social coordination. The first release of Aerostack (Version 1.0, Gregale distribution) was in June 2016.
+In 2015, with the contribution of other members of the Universidad Politécnica de Madrid from the Department of Artificial Intelligence, the software was redesigned and extended to create the present framework with the name of Aerostack (AErial RObotics STACK). This new version was the evolution from a previous control-oriented architecture to a more structured multi-layered architecture following hybrid paradigms (e.g., with deliberative and reactive layers). The first release of Aerostack (Version 1.0, Gregale distribution) was in June 2016.
 
-Currently, a team from the Technical University of Madrid provides support for Aerostack. You can contact the team support at the following address:
+Currently, the Research Group CVAR at the UPM provides support for Aerostack. You can contact the support team at the following address:
 
 - aerostack.upm@gmail.com
 
@@ -85,7 +85,7 @@ System administrator:
 Research professors:
 
 - [Martin Molina](https://martinmolinagonzalez.wordpress.com) (Aerostack project coordination)
-- [Pascual Campoy](http://www.vision4uav.eu/?q=pascual) (head of CVAR research group)
+- [Pascual Campoy](http://www.vision4uav.eu/?q=pascual) (Head of CVAR research group)
 - [Paloma de la Puente](http://www.upm.es/observatorio/vi/index.jsp?pageac=investigador.jsp&idInvestigador=12067) 
 
 Research assistants:
