@@ -12,7 +12,7 @@ This catalog shows the available robot behaviors of Aerostack that can be used i
 - [Navigation tasks:](#navigation-tasks)
   * [GENERATE_PATH](#generate_path)
   * [CLEAR_OCCUPANCY_GRID](#clear_occupancy_grid)
-  * [CLEAR_SAVE_OCCUPANCY_GRID](#save_occupancy_grid)
+  * [SAVE_OCCUPANCY_GRID](#save_occupancy_grid)
 - [Tasks for attention control:](#tasks-for-attention-control)
   * [PAY_ATTENTION_TO_QR_CODES](#pay_attention_to_qr_codes)
   * [PAY_ATTENTION_TO_ROBOT_MESSAGES](#pay_attention_to_robot_messages)
