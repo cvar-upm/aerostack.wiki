@@ -1,6 +1,6 @@
 ## License agreement
 
-Before the installation, you must [read and accept the conditions defined by the software license](https://github.com/visionaerialrobotics/Aerostack/wiki/License)
+Before the installation, you must [read and accept the conditions defined by the software license](https://github.com/cvar-upm/Aerostack/wiki/License)
 
 ## Installation methods
 
