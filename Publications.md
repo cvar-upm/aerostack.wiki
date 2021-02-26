@@ -1,6 +1,11 @@
-If you are using Aerostack within the research for your publication, please cite:
+If you are using Aerostack within the research for your publication, please cite the following paper:
 
 - J.L. Sanchez-Lopez, M. Molina, H. Bavle, C. Sampedro, R. A. Suarez-Fernandez, P. Campoy. (2017). [A Multi-Layered Component-Based Approach for the Development of Aerial Robotic Systems: The Aerostack Framework](http://rdcu.be/wJSX). Journal of Intelligent & Robotic Systems, 88, 683–709.
+
+Video presentation of Aerostack:
+
+- M. Molina (2020): [Aerostack: A Software Framework for Aerial Robotic Systems](https://youtu.be/Y-E5zYIMEOA). 1st International Workshop Drones Software Programming (ROSEN 2020). Wageningen University & Research.
+
 
 Details about the functionality of Aerostack can be found in the following papers. 
 
@@ -11,6 +16,7 @@ Details about the functionality of Aerostack can be found in the following paper
 - J. L. Sanchez-Lopez, R. A. Suarez-Fernandez, H. Bavle, C. Sampedro, M. Molina, J. Pestana, P. Campoy (2016). [AEROSTACK: An Architecture and Open-Source Software Framework for Aerial Robotics](http://oa.upm.es/43927/1/ICUAS16_0103_FI.pdf). ICUAS 2016, Arlington, USA.
 
 ### Mission execution control
+
 - M. Molina, A. Carrera, A. Camporredondo, H. Bavle, A. Rodriguez-Ramos, P. Campoy (2020): [Building the executive system of autonomous aerial robots using the Aerostack open-source framework](https://journals.sagepub.com/doi/10.1177/1729881420925000). 
 International Journal of Advanced Robotic Systems. 17(3) : 1-20.
 
