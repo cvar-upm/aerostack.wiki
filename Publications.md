@@ -6,7 +6,6 @@ Video presentation of Aerostack:
 
 - M. Molina (2020): [Aerostack: A Software Framework for Aerial Robotic Systems](https://youtu.be/Y-E5zYIMEOA). 1st International Workshop Drones Software Programming (ROSEN 2020). Wageningen University & Research.
 
-
 Details about the functionality of Aerostack can be found in the following papers. 
 
 ### Core Papers
@@ -16,6 +15,10 @@ Details about the functionality of Aerostack can be found in the following paper
 - J. L. Sanchez-Lopez, R. A. Suarez-Fernandez, H. Bavle, C. Sampedro, M. Molina, J. Pestana, P. Campoy (2016). [AEROSTACK: An Architecture and Open-Source Software Framework for Aerial Robotics](http://oa.upm.es/43927/1/ICUAS16_0103_FI.pdf). ICUAS 2016, Arlington, USA.
 
 ### Mission execution control
+
+- Martin  Molina,  Pablo  Santamaria (2021). [Behavior coordination for self-adaptive robots using constraint-based configuration](https://arxiv.org/abs/2103.13128).  Arxiv  preprint arXiv:2103.13128.
+
+- M.  Molina,  P.  Santamaria,  and  A.  Carrera (2021). [Programming  robot  behaviors  with  execution  management  functions](https://arxiv.org/abs/2103.06545).  Arxiv  preprint arXiv:2103.06545.
 
 - M. Molina, A. Carrera, A. Camporredondo, H. Bavle, A. Rodriguez-Ramos, P. Campoy (2020): [Building the executive system of autonomous aerial robots using the Aerostack open-source framework](https://journals.sagepub.com/doi/10.1177/1729881420925000). 
 International Journal of Advanced Robotic Systems. 17(3) : 1-20.
