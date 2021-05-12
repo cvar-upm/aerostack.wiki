@@ -4,7 +4,7 @@ BY INSTALLING, COPYING OR OTHER USES OF SOFTWARE YOU ARE DECLARING THAT YOU AGRE
 
 Aerostack - A Software Framework for Aerial Robotic Systems
 
-Copyright (C) 2016-2019 Universidad Politécnica de Madrid
+Copyright (C) 2016-2020 Universidad Politécnica de Madrid
 
 <p align="center">[[Files/LogoBSD.png]]</p>
 
