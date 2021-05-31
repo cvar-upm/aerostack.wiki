@@ -86,16 +86,14 @@ Research professors:
 
 - [Martin Molina](https://martinmolinagonzalez.wordpress.com) (Aerostack project coordination)
 - [Pascual Campoy](http://www.vision4uav.eu/?q=pascual) (Head of CVAR research group)
-- [Paloma de la Puente](http://www.upm.es/observatorio/vi/index.jsp?pageac=investigador.jsp&idInvestigador=12067) 
+- [Paloma de la Puente](http://www.upm.es/observatorio/vi/index.jsp?pageac=investigador.jsp&idInvestigador=12067)
+- [Ramon Suarez Fernandez](https://es.linkedin.com/in/ramon-suarez) 
 
 Research assistants:
 
-- Adrián Carrio
 - Miguel Fernández
-- Lu Liang
-- Alejandro Rodríguez-Ramos
 - Javier Rodríguez-Vazquez
-- Ramon Suárez-Fernandez
+- Javier Melero
 
 System administrators (past)
 
@@ -107,15 +105,18 @@ System administrators (past)
 
 Research assistants (past):
 
+- Adrián Carrio
+- Alejandro Rodríguez-Ramos
+- Lu Liang
 - Jesus Pestana Puerta 
-- Jean-François Collumeau
 - Carlos Sampedro
+- Jean-François Collumeau
 - Pablo Santofimia 
 - Adrián Alvarez
 
 Software developers:
 
-- Javier Melero [2020], John Bradley [2020], Óscar Cabrera [2020], Ángel Higuera[2020]
+- Óscar Cabrera [2020-2021], Ángel Higuera[2020-2021], John Bradley [2020], 
 - Javier Cabrera [2019-2020], Adrián Cabrera [2019-2020], Marcos Tirado [2019], Laura Colomer [2019] 
 - Daniel del Olmo [2018-2019], José Martín-Antequera [2018-2019], Guillermo Echegoyen [2018], Raúl Cruz [2018-2019]
 - Rafael Artiñano [2017-2018], Jorge Pascual [2017], Daniel Rabasco [2017], Jorge Sánchez [2017], Pedro Frau Amar [2017]
