@@ -66,8 +66,6 @@ This command installs the Aerostack workspace in a default directory (the defaul
 
         $ ./install_from_source.sh $HOME/Desktop/reference_app/full_aerostack.repos /opt
 
-----
-
 # Update the code
 
 In order to update the components of an application, you can execute again the installation command `install_from_source.sh`.
