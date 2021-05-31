@@ -2,54 +2,72 @@
 
 This installation method downloads the source code of Aerostack and builds the modules in your computer. This installation method is especially appropriate for software developers who want to make changes of Aerostack components.
 
-## Hardware and software requirements
+- Requirements: Linux Ubuntu 18.04 with ROS Melodic or Linux Ubuntu 16.04 with ROS Kinetic.
 
-To install Aerostack, you need to meet these requirements:
+# Installation method (specific application)
 
-- 2 GB of free disk space.
-- (Good) internet connection.
-- Linux Ubuntu 18.04 with ROS Melodic or Linux Ubuntu 16.04 with ROS Kinetic. 
-- The code requires a compiler that is compatible with the C++11 standard.
-# Installation method (full version)
+This installation method is appropriate when a subset of Aerostack components are necessary for a particular application. The installation method only downloads the code that is needed for the application. 
 
-This method downloads and builds **all the components** of Aerostack. This is installation method may be slow in your computer because it requires the compilation of all the components. For example, the compilation of all the components may take 15 minutes in a regular computer.
-
-- Download the installation script file: 
-
-        $ git clone https://github.com/cvar-upm/aerostack_installer.git ~/temp
-
-- Execute the installation script:
-      
-        $ ~/temp/install_full_aerostack.sh
-
-- Re-open the terminal and the Aerostack is ready to be used.
-
-### Update Aerostack
-
-In order to update Aerostack, execute the following commands:
-
-        $ cd $AEROSTACK_STACK
-        $ git pull origin master 
-        $ git submodule sync
-        $ git submodule update --init
-        $ cd $AEROSTACK_STACK/installation && ./install_dependencies.sh
-
-------
-
-# Installation method (specific project)
-
-This method is appropriate to download an Aerostack project. The installation method only downloads the Aerostack modules that are needed for a project. This installation option is quicker that the full installation because it avoids downloading and compiling Aerostack modules that are not required for the project. 
-
-The user has to provide the name of an existing project. Some examples of Aerostack projects can be found in the following link:
+Some examples of Aerostack applications can be found in the following link:
 
 - [[Example projects]]
 
-Installation procedure:
+
+- Change directory where the application is going to be downloaded (for example, the directory `$HOME/Desktop`): 
+  
+        $ cd $HOME/Desktop
 
 - Download the installation files:
 
-        $ git clone https://github.com/cvar-upm/aerostack_installer.git ~/temp
+        $ git clone https://github.com/aerostack/install
 
-- Run the following installation script to install the specific project called `my_project` (IMPORTANT: Instead of `my_project` you should use the name of any of the projects located in the folder `$AEROSTACK_STACK/projects`):
+- Download the code corresponding to an Aerostack application. This code should include a file with the extension `.repos` that contains the list of repositories used by the application using the format used by [vcstool](https://github.com/dirk-thomas/vcstool). For example, if this code is in the repository https://github.com/aerostack/basic_mission_gazebo, write the following command:
 
-        $ ~/temp/install_project_from_source.sh projects/my_project
+        $ git clone https://github.com/aerostack/basic_mission_gazebo
+
+- Change directory:
+
+        $ cd install
+
+- Execute installation command. The first argument of this command is the name of the file with the extension `.repos` (with the absolute path):
+
+        $ ./install_from_source.sh $HOME/Desktop/basic_mission_gazebo/application.repos
+
+This command installs the Aerostack workspace in a default directory (the default directory is $HOME). If you want to install the code in a different directory, you can write the installation command including the name of the directory (with the absolute path) as a second argument. For example, the following command installs the Aerostack workspace in the directory `/opt`:
+
+        $ ./install_from_source.sh $HOME/Desktop/basic_mission_gazebo/application.repos /opt
+
+
+# Installation method (full version)
+
+This method downloads and builds **all the components** of Aerostack. This method is useful, for example, to verify that all components of Aerostack can be built in your computer.
+
+- Change directory where the application is going to be downloaded (for example, the directory `$HOME/Desktop`): 
+  
+        $ cd $HOME/Desktop
+
+- Download the installation files:
+
+        $ git clone https://github.com/aerostack/install
+
+- Download the code corresponding to the Aerostack reference application. This code includes a file called `full_aerostack.repos` that contains the complete list of repositories of Aerostack in the format used by [vcstool](https://github.com/dirk-thomas/vcstool):
+
+        $ git clone https://github.com/aerostack/reference_app
+
+- Change directory:
+
+        $ cd install
+
+- Execute installation command. The first argument of this command is the name of the file `full_aerostack.repos` (with the absolute path) that contains the list of repositories used by the application. 
+
+        $ ./install_from_source.sh $HOME/Desktop/reference_app/full_aerostack.repos
+
+This command installs the Aerostack workspace in a default directory (the default directory is $HOME). If you want to install the code in a different directory, you can write the installation command including the name of the directory (with the absolute path) as a second argument. For example, the following command installs the Aerostack workspace in the directory `/opt`:
+
+        $ ./install_from_source.sh $HOME/Desktop/reference_app/full_aerostack.repos /opt
+
+----
+
+# Update the code
+
+In order to update the components of an application, you can execute again the installation command `install_from_source.sh`.
