@@ -91,7 +91,7 @@ Research professors:
 Research assistants:
 
 - Adrián Carrio
-- Miguel Fernández
+- Miguel Fernández-Cortizas
 - Lu Liang
 - Alejandro Rodríguez-Ramos
 - Javier Rodríguez-Vazquez
