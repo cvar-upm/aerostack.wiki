@@ -1,6 +1,15 @@
+#   
+**IMPORTANT:** This repository is **obsolete** and it is not maintained anymore. Please, for an updated version, refer to https://github.com/aerostack/install/wiki
+# 
+
 <p align="center">[[Files/CoverPageAuster.png]]</p>
 
 ##  Latest news:
+
+**[October 1, 2021]** Aerostack has been moved to a new Github repository with a new organization. Future versions can be found here: https://github.com/aerostack/install/wiki
+
+
+------
 
 **[July 30, 2020]** We are happy to announce the release of Aerostack 4.0 (Auster distribution). Compared to the previous versions, it includes the following main features:
 
