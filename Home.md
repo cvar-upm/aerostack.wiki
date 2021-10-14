@@ -1,6 +1,3 @@
-#   
-**IMPORTANT:** This repository is **obsolete** and it is not maintained anymore. Please, for an updated version, refer to https://github.com/aerostack/install/wiki
-# 
 
 <p align="center">[[Files/CoverPageAuster.png]]</p>
 
