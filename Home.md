@@ -1,5 +1,5 @@
 
-<p align="center">[[Files/CoverPageAuster.png]]</p>
+<p><img  src="https://raw.githubusercontent.com/cvar-upm/aerostack/master/doc/wiki/CoverPageAuster.png" align="center" hspace="0px" vspace="0px"></p>
 
 ##  Latest news:
 
