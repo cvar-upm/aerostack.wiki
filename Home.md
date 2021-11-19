@@ -3,8 +3,7 @@
 
 ##  Latest news:
 
-**[October 1, 2021]** Aerostack has been moved to a new Github repository with a new organization. Future versions can be found here: https://github.com/aerostack/install/wiki
-
+**[October 1, 2021]** Future versions of Aerostack can be found here: https://github.com/aerostack/install/wiki (using a new Github organization of repositories). 
 
 ------
 
