@@ -16,7 +16,7 @@ This method downloads and builds **all the components** of Aerostack. This is in
 
 - Download the installation script file: 
 
-        $ git clone --recurse submodule https://github.com/cvar-upm/aerostack_installer.git ~/temp
+        $ git clone https://github.com/cvar-upm/aerostack_installer.git ~/temp
 
 - Execute the installation script:
       
